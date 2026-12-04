@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-03",
-  "prev_date": "2026-12-02",
+  "date": "2026-12-04",
+  "prev_date": "2026-12-03",
   "periods": {
     "7": {
       "period": "近 7 日",
       "source": "rule",
-      "summary": "近 7 日里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 玄幻脑洞、都市脑洞、抗战谍战 的新增在读更集中；新书题材上 系统、重生、修仙、空间、年代、末世 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
-      "fallback_summary": "近 7 日里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 玄幻脑洞、都市脑洞、抗战谍战 的新增在读更集中；新书题材上 系统、重生、修仙、空间、年代、末世 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "summary": "近 7 日里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 都市脑洞、玄幻脑洞、都市日常 的新增在读更集中；新书题材上 系统、重生、修仙、空间、年代、校园 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "fallback_summary": "近 7 日里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 都市脑洞、玄幻脑洞、都市日常 的新增在读更集中；新书题材上 系统、重生、修仙、空间、年代、校园 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
       "hot_genres": [
         {
           "name": "都市异能",
-          "score": 2599000,
-          "new_count": 112,
-          "dropped_count": 112,
+          "score": 2560000,
+          "new_count": 103,
+          "dropped_count": 103,
           "read_count": 105,
-          "read_growth_total": 2599000.0,
+          "read_growth_total": 2560000.0,
           "active_days": 35,
           "lead_category": "都市脑洞",
           "categories": [
@@ -27,11 +27,11 @@
         },
         {
           "name": "玄幻奇幻",
-          "score": 1541000,
-          "new_count": 71,
-          "dropped_count": 71,
-          "read_count": 84,
-          "read_growth_total": 1541000.0,
+          "score": 1399826,
+          "new_count": 66,
+          "dropped_count": 66,
+          "read_count": 83,
+          "read_growth_total": 1399826.0,
           "active_days": 28,
           "lead_category": "玄幻脑洞",
           "categories": [
@@ -43,11 +43,11 @@
         },
         {
           "name": "历史军事",
-          "score": 1328000,
-          "new_count": 57,
-          "dropped_count": 57,
+          "score": 1268000,
+          "new_count": 56,
+          "dropped_count": 56,
           "read_count": 63,
-          "read_growth_total": 1328000.0,
+          "read_growth_total": 1268000.0,
           "active_days": 21,
           "lead_category": "抗战谍战",
           "categories": [
@@ -59,11 +59,11 @@
         },
         {
           "name": "男频衍生",
-          "score": 934000,
-          "new_count": 36,
-          "dropped_count": 36,
+          "score": 904000,
+          "new_count": 34,
+          "dropped_count": 34,
           "read_count": 42,
-          "read_growth_total": 934000.0,
+          "read_growth_total": 904000.0,
           "active_days": 14,
           "lead_category": "动漫衍生",
           "categories": [
@@ -73,11 +73,11 @@
         },
         {
           "name": "游戏竞技",
-          "score": 310000,
+          "score": 283000,
           "new_count": 17,
           "dropped_count": 17,
-          "read_count": 21,
-          "read_growth_total": 310000.0,
+          "read_count": 19,
+          "read_growth_total": 283000.0,
           "active_days": 7,
           "lead_category": "游戏体育",
           "categories": [
@@ -88,64 +88,64 @@
       ],
       "hot_types": [
         {
-          "name": "玄幻脑洞",
-          "score": 719000,
-          "new_count": 24,
-          "dropped_count": 24,
-          "read_count": 21,
-          "read_growth_total": 719000.0,
-          "active_days": 7
-        },
-        {
           "name": "都市脑洞",
-          "score": 690000,
-          "new_count": 24,
-          "dropped_count": 24,
+          "score": 672000,
+          "new_count": 22,
+          "dropped_count": 22,
           "read_count": 21,
-          "read_growth_total": 690000.0,
+          "read_growth_total": 672000.0,
           "active_days": 7
         },
         {
-          "name": "抗战谍战",
-          "score": 682000,
-          "new_count": 16,
-          "dropped_count": 16,
+          "name": "玄幻脑洞",
+          "score": 669000,
+          "new_count": 21,
+          "dropped_count": 21,
           "read_count": 21,
-          "read_growth_total": 682000.0,
+          "read_growth_total": 669000.0,
           "active_days": 7
         },
         {
           "name": "都市日常",
-          "score": 660000,
-          "new_count": 20,
-          "dropped_count": 20,
+          "score": 658000,
+          "new_count": 16,
+          "dropped_count": 16,
           "read_count": 21,
-          "read_growth_total": 660000.0,
+          "read_growth_total": 658000.0,
+          "active_days": 7
+        },
+        {
+          "name": "抗战谍战",
+          "score": 636000,
+          "new_count": 17,
+          "dropped_count": 17,
+          "read_count": 21,
+          "read_growth_total": 636000.0,
           "active_days": 7
         },
         {
           "name": "都市种田",
-          "score": 572000,
-          "new_count": 29,
-          "dropped_count": 29,
+          "score": 557000,
+          "new_count": 26,
+          "dropped_count": 26,
           "read_count": 21,
-          "read_growth_total": 572000.0,
+          "read_growth_total": 557000.0,
           "active_days": 7
         },
         {
-          "name": "悬疑脑洞",
-          "score": 505000,
-          "new_count": 21,
-          "dropped_count": 21,
+          "name": "都市高武",
+          "score": 518000,
+          "new_count": 23,
+          "dropped_count": 23,
           "read_count": 21,
-          "read_growth_total": 505000.0,
+          "read_growth_total": 518000.0,
           "active_days": 7
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 116,
+          "count": 115,
           "category_count": 19
         },
         {
@@ -155,27 +155,32 @@
         },
         {
           "name": "修仙",
-          "count": 25,
-          "category_count": 11
+          "count": 24,
+          "category_count": 9
         },
         {
           "name": "空间",
-          "count": 22,
+          "count": 19,
           "category_count": 10
         },
         {
           "name": "年代",
-          "count": 17,
+          "count": 15,
+          "category_count": 5
+        },
+        {
+          "name": "校园",
+          "count": 12,
           "category_count": 5
         },
         {
           "name": "末世",
-          "count": 12,
+          "count": 11,
           "category_count": 3
         },
         {
-          "name": "校园",
-          "count": 11,
+          "name": "种田",
+          "count": 8,
           "category_count": 5
         },
         {
@@ -185,33 +190,28 @@
         },
         {
           "name": "民国",
-          "count": 7,
-          "category_count": 4
-        },
-        {
-          "name": "种田",
-          "count": 6,
-          "category_count": 4
-        },
-        {
-          "name": "战神",
-          "count": 6,
-          "category_count": 4
+          "count": 8,
+          "category_count": 5
         },
         {
           "name": "反派",
-          "count": 5,
-          "category_count": 2
+          "count": 6,
+          "category_count": 3
+        },
+        {
+          "name": "炮灰",
+          "count": 4,
+          "category_count": 4
+        },
+        {
+          "name": "天灾",
+          "count": 4,
+          "category_count": 4
         },
         {
           "name": "基建",
           "count": 4,
           "category_count": 4
-        },
-        {
-          "name": "总裁",
-          "count": 4,
-          "category_count": 3
         }
       ]
     },
@@ -223,11 +223,11 @@
       "hot_genres": [
         {
           "name": "都市异能",
-          "score": 4071000,
-          "new_count": 215,
-          "dropped_count": 215,
+          "score": 4088000,
+          "new_count": 203,
+          "dropped_count": 203,
           "read_count": 210,
-          "read_growth_total": 4071000.0,
+          "read_growth_total": 4088000.0,
           "active_days": 70,
           "lead_category": "都市脑洞",
           "categories": [
@@ -240,11 +240,11 @@
         },
         {
           "name": "玄幻奇幻",
-          "score": 2287000,
-          "new_count": 142,
-          "dropped_count": 142,
-          "read_count": 168,
-          "read_growth_total": 2287000.0,
+          "score": 2278826,
+          "new_count": 134,
+          "dropped_count": 134,
+          "read_count": 167,
+          "read_growth_total": 2278826.0,
           "active_days": 56,
           "lead_category": "玄幻脑洞",
           "categories": [
@@ -256,11 +256,11 @@
         },
         {
           "name": "历史军事",
-          "score": 2112000,
-          "new_count": 99,
-          "dropped_count": 99,
+          "score": 2052000,
+          "new_count": 100,
+          "dropped_count": 100,
           "read_count": 126,
-          "read_growth_total": 2112000.0,
+          "read_growth_total": 2052000.0,
           "active_days": 42,
           "lead_category": "抗战谍战",
           "categories": [
@@ -272,11 +272,11 @@
         },
         {
           "name": "男频衍生",
-          "score": 1599000,
-          "new_count": 76,
-          "dropped_count": 76,
+          "score": 1576000,
+          "new_count": 70,
+          "dropped_count": 70,
           "read_count": 84,
-          "read_growth_total": 1599000.0,
+          "read_growth_total": 1576000.0,
           "active_days": 28,
           "lead_category": "动漫衍生",
           "categories": [
@@ -286,11 +286,11 @@
         },
         {
           "name": "科幻末日",
-          "score": 571000,
-          "new_count": 45,
-          "dropped_count": 45,
-          "read_count": 42,
-          "read_growth_total": 571000.0,
+          "score": 540000,
+          "new_count": 43,
+          "dropped_count": 43,
+          "read_count": 40,
+          "read_growth_total": 540000.0,
           "active_days": 14,
           "lead_category": "科幻末世",
           "categories": [
@@ -302,83 +302,83 @@
       "hot_types": [
         {
           "name": "都市脑洞",
-          "score": 1188000,
-          "new_count": 44,
-          "dropped_count": 44,
+          "score": 1200000,
+          "new_count": 41,
+          "dropped_count": 41,
           "read_count": 42,
-          "read_growth_total": 1188000.0,
+          "read_growth_total": 1200000.0,
           "active_days": 14
         },
         {
           "name": "玄幻脑洞",
-          "score": 1049000,
-          "new_count": 49,
-          "dropped_count": 49,
+          "score": 1070000,
+          "new_count": 43,
+          "dropped_count": 43,
           "read_count": 42,
-          "read_growth_total": 1049000.0,
+          "read_growth_total": 1070000.0,
           "active_days": 14
         },
         {
           "name": "抗战谍战",
-          "score": 955000,
+          "score": 944000,
           "new_count": 31,
           "dropped_count": 31,
           "read_count": 42,
-          "read_growth_total": 955000.0,
+          "read_growth_total": 944000.0,
           "active_days": 14
         },
         {
           "name": "都市日常",
-          "score": 923000,
-          "new_count": 42,
-          "dropped_count": 42,
+          "score": 940000,
+          "new_count": 40,
+          "dropped_count": 40,
           "read_count": 42,
-          "read_growth_total": 923000.0,
+          "read_growth_total": 940000.0,
           "active_days": 14
         },
         {
-          "name": "动漫衍生",
-          "score": 846000,
-          "new_count": 29,
-          "dropped_count": 29,
+          "name": "都市高武",
+          "score": 856000,
+          "new_count": 42,
+          "dropped_count": 42,
           "read_count": 42,
-          "read_growth_total": 846000.0,
+          "read_growth_total": 856000.0,
           "active_days": 14
         },
         {
           "name": "悬疑脑洞",
-          "score": 843000,
-          "new_count": 40,
-          "dropped_count": 40,
+          "score": 812000,
+          "new_count": 39,
+          "dropped_count": 39,
           "read_count": 42,
-          "read_growth_total": 843000.0,
+          "read_growth_total": 812000.0,
           "active_days": 14
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 167,
+          "count": 166,
           "category_count": 19
         },
         {
           "name": "重生",
-          "count": 44,
-          "category_count": 13
+          "count": 45,
+          "category_count": 14
         },
         {
           "name": "修仙",
-          "count": 37,
+          "count": 40,
           "category_count": 11
         },
         {
           "name": "年代",
-          "count": 31,
-          "category_count": 7
+          "count": 27,
+          "category_count": 6
         },
         {
           "name": "空间",
-          "count": 26,
+          "count": 24,
           "category_count": 11
         },
         {
@@ -388,28 +388,23 @@
         },
         {
           "name": "直播",
-          "count": 17,
+          "count": 18,
           "category_count": 9
         },
         {
           "name": "校园",
-          "count": 14,
+          "count": 15,
           "category_count": 6
         },
         {
           "name": "种田",
-          "count": 12,
+          "count": 13,
           "category_count": 5
         },
         {
           "name": "异能",
-          "count": 12,
-          "category_count": 5
-        },
-        {
-          "name": "神医",
           "count": 11,
-          "category_count": 4
+          "category_count": 5
         },
         {
           "name": "反派",
@@ -417,30 +412,35 @@
           "category_count": 5
         },
         {
-          "name": "总裁",
+          "name": "神医",
           "count": 9,
-          "category_count": 4
+          "category_count": 3
         },
         {
-          "name": "豪门",
+          "name": "民国",
           "count": 8,
           "category_count": 5
+        },
+        {
+          "name": "总裁",
+          "count": 8,
+          "category_count": 4
         }
       ]
     },
     "30": {
       "period": "近 30 日",
       "source": "rule",
-      "summary": "近 30 日里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 都市脑洞、动漫衍生、玄幻脑洞 的新增在读更集中；新书题材上 系统、重生、修仙、年代、空间、末世 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
-      "fallback_summary": "近 30 日里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 都市脑洞、动漫衍生、玄幻脑洞 的新增在读更集中；新书题材上 系统、重生、修仙、年代、空间、末世 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "summary": "近 30 日里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 都市脑洞、动漫衍生、玄幻脑洞 的新增在读更集中；新书题材上 系统、重生、修仙、年代、末世、空间 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "fallback_summary": "近 30 日里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 都市脑洞、动漫衍生、玄幻脑洞 的新增在读更集中；新书题材上 系统、重生、修仙、年代、末世、空间 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
       "hot_genres": [
         {
           "name": "都市异能",
-          "score": 8192000,
-          "new_count": 399,
-          "dropped_count": 399,
+          "score": 8130000,
+          "new_count": 392,
+          "dropped_count": 392,
           "read_count": 450,
-          "read_growth_total": 8192000.0,
+          "read_growth_total": 8130000.0,
           "active_days": 150,
           "lead_category": "都市脑洞",
           "categories": [
@@ -453,11 +453,11 @@
         },
         {
           "name": "玄幻奇幻",
-          "score": 4601180,
-          "new_count": 282,
-          "dropped_count": 282,
-          "read_count": 360,
-          "read_growth_total": 4601180.0,
+          "score": 4489006,
+          "new_count": 279,
+          "dropped_count": 279,
+          "read_count": 359,
+          "read_growth_total": 4489006.0,
           "active_days": 120,
           "lead_category": "玄幻脑洞",
           "categories": [
@@ -469,11 +469,11 @@
         },
         {
           "name": "历史军事",
-          "score": 3862000,
-          "new_count": 193,
-          "dropped_count": 193,
+          "score": 3774000,
+          "new_count": 197,
+          "dropped_count": 197,
           "read_count": 270,
-          "read_growth_total": 3862000.0,
+          "read_growth_total": 3774000.0,
           "active_days": 90,
           "lead_category": "历史脑洞",
           "categories": [
@@ -485,11 +485,11 @@
         },
         {
           "name": "男频衍生",
-          "score": 3513000,
-          "new_count": 163,
-          "dropped_count": 163,
+          "score": 3470000,
+          "new_count": 158,
+          "dropped_count": 158,
           "read_count": 180,
-          "read_growth_total": 3513000.0,
+          "read_growth_total": 3470000.0,
           "active_days": 60,
           "lead_category": "动漫衍生",
           "categories": [
@@ -499,11 +499,11 @@
         },
         {
           "name": "科幻末日",
-          "score": 1131000,
-          "new_count": 78,
-          "dropped_count": 78,
-          "read_count": 90,
-          "read_growth_total": 1131000.0,
+          "score": 1104000,
+          "new_count": 77,
+          "dropped_count": 77,
+          "read_count": 88,
+          "read_growth_total": 1104000.0,
           "active_days": 30,
           "lead_category": "科幻末世",
           "categories": [
@@ -515,84 +515,79 @@
       "hot_types": [
         {
           "name": "都市脑洞",
-          "score": 2829000,
-          "new_count": 86,
-          "dropped_count": 86,
+          "score": 2796000,
+          "new_count": 84,
+          "dropped_count": 84,
           "read_count": 90,
-          "read_growth_total": 2829000.0,
+          "read_growth_total": 2796000.0,
           "active_days": 30
         },
         {
           "name": "动漫衍生",
-          "score": 2160000,
-          "new_count": 73,
-          "dropped_count": 73,
+          "score": 2122000,
+          "new_count": 72,
+          "dropped_count": 72,
           "read_count": 90,
-          "read_growth_total": 2160000.0,
+          "read_growth_total": 2122000.0,
           "active_days": 30
         },
         {
           "name": "玄幻脑洞",
-          "score": 2020000,
-          "new_count": 90,
-          "dropped_count": 90,
+          "score": 2003000,
+          "new_count": 89,
+          "dropped_count": 89,
           "read_count": 90,
-          "read_growth_total": 2020000.0,
+          "read_growth_total": 2003000.0,
           "active_days": 30
         },
         {
           "name": "悬疑脑洞",
-          "score": 2016000,
-          "new_count": 72,
-          "dropped_count": 72,
+          "score": 1923000,
+          "new_count": 74,
+          "dropped_count": 74,
           "read_count": 90,
-          "read_growth_total": 2016000.0,
+          "read_growth_total": 1923000.0,
           "active_days": 30
         },
         {
           "name": "都市日常",
-          "score": 1687000,
-          "new_count": 81,
-          "dropped_count": 81,
+          "score": 1669000,
+          "new_count": 80,
+          "dropped_count": 80,
           "read_count": 90,
-          "read_growth_total": 1687000.0,
+          "read_growth_total": 1669000.0,
           "active_days": 30
         },
         {
-          "name": "历史脑洞",
-          "score": 1619000,
-          "new_count": 73,
-          "dropped_count": 73,
+          "name": "都市高武",
+          "score": 1636000,
+          "new_count": 84,
+          "dropped_count": 84,
           "read_count": 90,
-          "read_growth_total": 1619000.0,
+          "read_growth_total": 1636000.0,
           "active_days": 30
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 233,
+          "count": 240,
           "category_count": 19
         },
         {
           "name": "重生",
-          "count": 78,
+          "count": 81,
           "category_count": 16
         },
         {
           "name": "修仙",
-          "count": 52,
+          "count": 54,
           "category_count": 14
         },
         {
           "name": "年代",
-          "count": 39,
-          "category_count": 8
-        },
-        {
-          "name": "空间",
-          "count": 33,
-          "category_count": 11
+          "count": 38,
+          "category_count": 7
         },
         {
           "name": "末世",
@@ -600,42 +595,47 @@
           "category_count": 6
         },
         {
+          "name": "空间",
+          "count": 31,
+          "category_count": 11
+        },
+        {
           "name": "直播",
-          "count": 28,
+          "count": 29,
           "category_count": 10
         },
         {
-          "name": "总裁",
-          "count": 17,
-          "category_count": 6
-        },
-        {
           "name": "种田",
-          "count": 16,
-          "category_count": 5
-        },
-        {
-          "name": "神医",
-          "count": 16,
+          "count": 19,
           "category_count": 5
         },
         {
           "name": "校园",
-          "count": 15,
+          "count": 16,
           "category_count": 6
         },
         {
           "name": "反派",
-          "count": 14,
-          "category_count": 8
+          "count": 15,
+          "category_count": 9
         },
         {
-          "name": "战神",
-          "count": 13,
+          "name": "总裁",
+          "count": 15,
           "category_count": 6
         },
         {
-          "name": "豪门",
+          "name": "神医",
+          "count": 15,
+          "category_count": 4
+        },
+        {
+          "name": "民国",
+          "count": 13,
+          "category_count": 5
+        },
+        {
+          "name": "异能",
           "count": 12,
           "category_count": 5
         }
@@ -644,17 +644,17 @@
     "all": {
       "period": "全部样本",
       "source": "rule",
-      "summary": "全部样本里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 都市脑洞、玄幻脑洞、都市日常 的新增在读更集中；新书题材上 系统、重生、修仙、末世、年代、反派 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
-      "fallback_summary": "全部样本里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 都市脑洞、玄幻脑洞、都市日常 的新增在读更集中；新书题材上 系统、重生、修仙、末世、年代、反派 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "summary": "全部样本里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 都市脑洞、玄幻脑洞、都市日常 的新增在读更集中；新书题材上 系统、重生、修仙、末世、反派、年代 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
+      "fallback_summary": "全部样本里，都市异能、玄幻奇幻 的阅读增长更强，具体分类以 都市脑洞、玄幻脑洞、都市日常 的新增在读更集中；新书题材上 系统、重生、修仙、末世、反派、年代 更高频，说明读者仍偏好强设定、强情绪钩子和明确爽点。",
       "hot_genres": [
         {
           "name": "都市异能",
-          "score": 40666000,
-          "new_count": 2125,
-          "dropped_count": 2125,
-          "read_count": 2042,
-          "read_growth_total": 40666000.0,
-          "active_days": 699,
+          "score": 40862000,
+          "new_count": 2128,
+          "dropped_count": 2128,
+          "read_count": 2057,
+          "read_growth_total": 40862000.0,
+          "active_days": 704,
           "lead_category": "都市脑洞",
           "categories": [
             "都市脑洞",
@@ -666,12 +666,12 @@
         },
         {
           "name": "玄幻奇幻",
-          "score": 22686180,
-          "new_count": 1498,
-          "dropped_count": 1468,
-          "read_count": 1644,
-          "read_growth_total": 22686180.0,
-          "active_days": 559,
+          "score": 22755006,
+          "new_count": 1500,
+          "dropped_count": 1470,
+          "read_count": 1655,
+          "read_growth_total": 22755006.0,
+          "active_days": 563,
           "lead_category": "玄幻脑洞",
           "categories": [
             "传统玄幻",
@@ -682,12 +682,12 @@
         },
         {
           "name": "男频衍生",
-          "score": 16903000,
-          "new_count": 875,
-          "dropped_count": 845,
-          "read_count": 821,
-          "read_growth_total": 16903000.0,
-          "active_days": 279,
+          "score": 16964000,
+          "new_count": 876,
+          "dropped_count": 846,
+          "read_count": 827,
+          "read_growth_total": 16964000.0,
+          "active_days": 281,
           "lead_category": "男频衍生",
           "categories": [
             "男频衍生",
@@ -696,12 +696,12 @@
         },
         {
           "name": "历史军事",
-          "score": 15927000,
-          "new_count": 1065,
-          "dropped_count": 1055,
-          "read_count": 1233,
-          "read_growth_total": 15927000.0,
-          "active_days": 419,
+          "score": 15969000,
+          "new_count": 1071,
+          "dropped_count": 1061,
+          "read_count": 1242,
+          "read_growth_total": 15969000.0,
+          "active_days": 422,
           "lead_category": "历史脑洞",
           "categories": [
             "历史古代",
@@ -712,12 +712,12 @@
         },
         {
           "name": "科幻末日",
-          "score": 5803000,
-          "new_count": 380,
-          "dropped_count": 370,
-          "read_count": 411,
-          "read_growth_total": 5803000.0,
-          "active_days": 140,
+          "score": 5808000,
+          "new_count": 381,
+          "dropped_count": 371,
+          "read_count": 412,
+          "read_growth_total": 5808000.0,
+          "active_days": 141,
           "lead_category": "科幻末世",
           "categories": [
             "科幻末世",
@@ -728,73 +728,73 @@
       "hot_types": [
         {
           "name": "都市脑洞",
-          "score": 13418000,
+          "score": 13489000,
           "new_count": 453,
           "dropped_count": 453,
-          "read_count": 411,
-          "read_growth_total": 13418000.0,
-          "active_days": 140
+          "read_count": 414,
+          "read_growth_total": 13489000.0,
+          "active_days": 141
         },
         {
           "name": "玄幻脑洞",
-          "score": 9631000,
+          "score": 9677000,
           "new_count": 447,
           "dropped_count": 447,
-          "read_count": 411,
-          "read_growth_total": 9631000.0,
-          "active_days": 140
+          "read_count": 414,
+          "read_growth_total": 9677000.0,
+          "active_days": 141
         },
         {
           "name": "都市日常",
-          "score": 8829000,
+          "score": 8876000,
           "new_count": 409,
           "dropped_count": 409,
-          "read_count": 410,
-          "read_growth_total": 8829000.0,
-          "active_days": 139
+          "read_count": 413,
+          "read_growth_total": 8876000.0,
+          "active_days": 140
         },
         {
           "name": "男频衍生",
-          "score": 8684000,
+          "score": 8723000,
           "new_count": 450,
           "dropped_count": 430,
-          "read_count": 410,
-          "read_growth_total": 8684000.0,
-          "active_days": 139
+          "read_count": 413,
+          "read_growth_total": 8723000.0,
+          "active_days": 140
         },
         {
           "name": "动漫衍生",
-          "score": 8219000,
-          "new_count": 425,
-          "dropped_count": 415,
-          "read_count": 411,
-          "read_growth_total": 8219000.0,
-          "active_days": 140
+          "score": 8241000,
+          "new_count": 426,
+          "dropped_count": 416,
+          "read_count": 414,
+          "read_growth_total": 8241000.0,
+          "active_days": 141
         },
         {
           "name": "都市高武",
-          "score": 7833000,
-          "new_count": 456,
-          "dropped_count": 456,
-          "read_count": 405,
-          "read_growth_total": 7833000.0,
-          "active_days": 140
+          "score": 7892000,
+          "new_count": 457,
+          "dropped_count": 457,
+          "read_count": 408,
+          "read_growth_total": 7892000.0,
+          "active_days": 141
         }
       ],
       "hot_themes": [
         {
           "name": "系统",
-          "count": 388,
+          "count": 396,
           "category_count": 19
         },
         {
           "name": "重生",
-          "count": 284,
+          "count": 289,
           "category_count": 18
         },
         {
           "name": "修仙",
-          "count": 166,
+          "count": 169,
           "category_count": 15
         },
         {
@@ -803,38 +803,43 @@
           "category_count": 9
         },
         {
-          "name": "年代",
-          "count": 78,
-          "category_count": 9
-        },
-        {
           "name": "反派",
-          "count": 76,
+          "count": 77,
           "category_count": 14
         },
         {
+          "name": "年代",
+          "count": 77,
+          "category_count": 8
+        },
+        {
           "name": "直播",
-          "count": 72,
+          "count": 73,
           "category_count": 14
         },
         {
           "name": "空间",
-          "count": 66,
+          "count": 64,
           "category_count": 13
         },
         {
           "name": "总裁",
-          "count": 66,
+          "count": 64,
           "category_count": 6
         },
         {
           "name": "民国",
-          "count": 52,
+          "count": 53,
           "category_count": 7
         },
         {
           "name": "战神",
-          "count": 46,
+          "count": 43,
+          "category_count": 9
+        },
+        {
+          "name": "种田",
+          "count": 40,
           "category_count": 9
         },
         {
@@ -844,13 +849,8 @@
         },
         {
           "name": "神医",
-          "count": 40,
+          "count": 39,
           "category_count": 5
-        },
-        {
-          "name": "国运",
-          "count": 38,
-          "category_count": 7
         }
       ]
     }
