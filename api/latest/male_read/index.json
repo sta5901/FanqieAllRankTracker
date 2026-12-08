@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-07",
-  "prev_date": "2026-12-06",
+  "date": "2026-12-08",
+  "prev_date": "2026-12-07",
   "types": [
     {
       "type": "all",
       "url": "api/latest/male_read/all.json",
       "category_count": 19,
-      "book_count": 570
+      "book_count": 540
     },
     {
       "type": "西方奇幻",
@@ -16,7 +16,7 @@
     {
       "type": "东方仙侠",
       "url": "api/latest/male_read/%E4%B8%9C%E6%96%B9%E4%BB%99%E4%BE%A0.json",
-      "book_count": 30
+      "book_count": 0
     },
     {
       "type": "科幻末世",
