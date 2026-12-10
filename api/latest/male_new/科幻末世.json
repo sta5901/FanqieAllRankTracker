@@ -1,105 +1,121 @@
 {
   "type": "科幻末世",
-  "date": "2026-12-09",
-  "prev_date": "2026-12-08",
+  "date": "2026-12-10",
+  "prev_date": "2026-12-09",
   "category": {
     "name": "科幻末世",
     "trend": {
-      "new_count": 3,
-      "dropped_count": 3,
+      "new_count": 4,
+      "dropped_count": 4,
       "new_books": [
-        "公寓求生：开局一只萝莉少女",
-        "末日序列：我觉醒造物者序列",
-        "全民公路求生：我开局一艘罗德岛"
+        "全民木屋求生：我开局匹配姐妹花",
+        "永夜：从一缕野火肝成旧日支配者",
+        "序列求生：我能修改题目内容！",
+        "无限求生：开局一根棍，杀穿诸天"
       ],
       "dropped_books": [
         {
-          "title": "全民木屋求生：我开局匹配姐妹花",
-          "intro": "【求生+爽文+多女主+不圣母+传说天赋+新设定】 【全民木屋求生开启，正在随机匹配初始室友】 “完了，我分到三个壮汉寝室，要累死了！” “谁运气好分到女生了，羡慕哭！” 陆舟看着眼前的大学校花戚清岚，"
+          "title": "空岛求生，万倍增幅天赋",
+          "intro": "【空岛求生】+【万倍】+【多女】 来到了一个因创世神梦乡而创造出来的空岛世界，主角陈云生觉醒万倍增幅天赋。 面包万倍量变增幅为1万个面包。 小麦种子包万倍质变增幅为亩产300万斤的小麦种子包。 铁剑质"
         },
         {
-          "title": "末世公路选择：开局吃完蟹黄堡！",
-          "intro": "【如果给你三块黑色蛋白棒，你需要选择以下中的选择一项......】 【A：战胜饥饿了三天的血蟒】 【B：跟一千万只行军蚁在一个密室之中，待满半个小时】 【C：十分钟内，在蟹堡王内吃完三个美味蟹黄堡】 "
+          "title": "列车求生：开局选择肉身成圣",
+          "intro": "列车求生降临，开局一辆列车，人人觉醒异能，闯副本，杀怪物。 秦浪发现，自己的队友竟全是极品美女。 【叮，神级选择系统已绑定，请宿主选择发展方向】 【1、肉身成圣，一力破万法。2、法系通神，修炼元素异能"
         },
         {
-          "title": "列车求生：等级无上限我选被动技",
-          "intro": "【列车求生】【无女主】【无系统】【无限流】【小队】 吴巍刚刚清醒，发现自己进入了所谓的死亡列车游戏。 列车每到一个站点，所有乘客必须下车，获取积分、装备、资源箱等等。 他们需要做的就是活下去。 吴巍抽"
+          "title": "公路求生，开局被踢出全女车队！",
+          "intro": "【公路求生+选择求生+解析天赋+全女驱逐+多女主】 “如果给你一辆载具，你需要再一下选择中选择一项，你会选择...” 　　“选项A：与一只成年脊奔旗鱼比赛游泳！” 　　“选项B：与一只B—121铁背熊"
+        },
+        {
+          "title": "全民公路求生：我开局一艘罗德岛",
+          "intro": "（明日方舟）（公路求生）（末世）（无敌流） 全民穿越公路求生世界，别人开局一辆车，陈炎武开局…… 不是哥们，什么叫你给我罗德岛本舰搬过来了？ 什么叫我开局抽到的物资都以吨为单位的？并且我刚开始就抽到了"
         }
       ],
       "top_risers": [
         {
-          "title": "极寒末世，邻居女总裁是重生者",
-          "change": "+10"
-        },
-        {
-          "title": "公路求生，开局被踢出全女车队！",
-          "change": "+9"
-        },
-        {
-          "title": "全民星际领主：开局觉醒帝皇模版",
+          "title": "序列：无限提取，我成了终极诡异",
           "change": "+8"
+        },
+        {
+          "title": "公寓求生：开局一只萝莉少女",
+          "change": "+7"
+        },
+        {
+          "title": "极寒末世，邻居女总裁是重生者",
+          "change": "+5"
         }
       ],
       "top_fallers": [
         {
-          "title": "一秒一颗子弹，我在末世无限火力",
-          "change": "-14"
-        },
-        {
-          "title": "公路求生我把破面包车炼成了仙宫",
-          "change": "-10"
-        },
-        {
-          "title": "求生游戏，我是唯一武者序列",
+          "title": "荒野求生：开局3大顶级天赋",
           "change": "-8"
+        },
+        {
+          "title": "说好木筏求生，你开星槎是什么鬼",
+          "change": "-6"
+        },
+        {
+          "title": "每晚八点，天上掉下个新世界",
+          "change": "-3"
         }
       ],
       "reads_growth": [
         {
           "title": "有丧尸请保持安静",
-          "growth": "+3.0万"
-        },
-        {
-          "title": "末世求生：本命奇物，磁悬浮列车",
-          "growth": "+1.1万"
+          "growth": "+3.1万"
         },
         {
           "title": "废土：从手搓子弹到机甲帝国",
-          "growth": "+1.0万"
+          "growth": "+1.2万"
+        },
+        {
+          "title": "公寓求生：开局一只萝莉少女",
+          "growth": "+1.2万"
         }
       ],
-      "summary": "新增3本上榜；3本掉出（《全民木屋求生：我开局匹配姐妹花》、《末世公路选择：开局吃完蟹黄堡！》、《列车求生：等级无上限我选被动技》）；《极寒末世，邻居女总裁是重生者》排名上升+10位；《有丧尸请保持安静》阅读量+3.0万。"
+      "summary": "新增4本上榜；4本掉出（《空岛求生，万倍增幅天赋》、《列车求生：开局选择肉身成圣》、《公路求生，开局被踢出全女车队！》、《全民公路求生：我开局一艘罗德岛》）；《序列：无限提取，我成了终极诡异》排名上升+8位；《有丧尸请保持安静》阅读量+3.1万。"
     },
     "books": [
       {
         "title": "全民末日：我能自选SSS级天赋",
         "author": "七月飞星",
-        "reads": "19.7万",
+        "reads": "18.7万",
         "intro": "【隐藏特权+开局无敌+无双割草+危机预告+全民求生】 2037年，末日游戏入侵了蓝星，顷刻间城市沦陷，秩序崩塌，无数人在这场浩劫中流离失所。 但苏玄却意外觉醒了金手指，得到了来自未来的危机预告，提醒他错过的各种重大机缘和死亡危机！ 别人还在末日中艰难起步挣扎时，苏玄开局就通过隐藏彩蛋解锁了唯一封弊者权限。 当其他人还在抱怨自己的天赋等级太低，高等天赋堪比中彩票时，苏玄却能在各种SSS级天赋中任意挑选！ 当其他人还在苦苦练级，获取资源时，苏玄从容启动十倍爆率特权，轻松取得旁人遥不可及的神话装备。 于是……危机四伏的末世里，苏玄闲庭信步，早已在不知不觉间登临了末日王座！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94dfb8e64210a0ef2f9746c1b7a47e7d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=Eeham9%2BtjcKdXkqewm5JrDuPaY0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94dfb8e64210a0ef2f9746c1b7a47e7d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=MbCHkHlXZjl4wsA3FfRb5KG25Mw%3D",
         "url": "https://fanqienovel.com/page/7695736623958330430",
         "keywords": [
-          "末世",
-          "无敌"
+          "无敌",
+          "末世"
         ]
       },
       {
         "title": "有丧尸请保持安静",
         "author": "心有浩然气",
-        "reads": "18.4万",
+        "reads": "21.5万",
         "intro": "【多部完本作品】【最高百万在读】周逸能在丧尸末世活下去，靠的不是枪，而是三句话：别开门、别回头、别信活人……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob5ee7f4d9f3a218d43e3730489eecfa5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=g1zxWtj17gsEj8ffVZmS2yx4BQQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob5ee7f4d9f3a218d43e3730489eecfa5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=PRsNJw67ztIK23K%2F32U0wQEtgOQ%3D",
         "url": "https://fanqienovel.com/page/7706821572236938302",
         "keywords": [
           "末世"
         ]
       },
       {
+        "title": "全民木屋求生：我开局匹配姐妹花",
+        "author": "棋行者",
+        "reads": "19.4万",
+        "intro": "【求生+爽文+多女主+不圣母+传说天赋+新设定】 【全民木屋求生开启，正在随机匹配初始室友】 “完了，我分到三个壮汉寝室，要累死了！” “谁运气好分到女生了，羡慕哭！” 陆舟看着眼前的大学校花戚清岚，以及穿着兔子睡衣的校花妹妹戚小桃。 不由得陷入沉思。 熟人开局，指挥权直接到手！ ...... 更逆天的是初始天赋抽取。 别人抽到白色普通、绿色稀有，在荒野苦苦挣扎。 陆舟开局觉醒全服唯一的金色传说天赋【天道酬勤】！ 只要专注行动就能觉醒进度条，而且技能永不倒退！ 【砍树】升到神级，随手一斧就能召唤巨斧虚影，一斧子砍一片森林的见过没有？ 【挖矿】升到神级，每次挖矿暴击万倍！挖出一颗铁锭，暴击万倍，直接变成一万颗！ 【拳法】升到神级，每次挥拳将引动天地感应，一拳轰杀顶级凶兽！ ...... 不仅如此，姐姐戚清岚觉醒史诗级近战枪术，妹妹戚小桃觉醒史诗级治疗神技。 三人组队，直接化身无敌永动机。 别人还在为了一口冷水拼命厮杀。 陆舟已经买空了商城，升级顶级堡垒，物资堆积成山。",
+        "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2od013fe69a7c35e83fad5737c37cae650~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=wCKmfF3AeRDVpBxPMQwOG11fF%2B0%3D",
+        "url": "https://fanqienovel.com/page/7695328622462110744",
+        "keywords": [
+          "无敌"
+        ]
+      },
+      {
         "title": "末日首长：开局接管一座县城",
         "author": "行雾海",
-        "reads": "18.3万",
+        "reads": "16.1万",
         "intro": "【末世+杀伐果断+无异能+收复全国+进军世界】 一场源自天外的流星雨，带来了席卷全球的生化病毒，人类文明的薪火摇摇欲坠。 就在所有人都陷入绝望的时候，一支钢铁洪流刺破黑暗，带来希望的曙光。 来不及悼念末世了，现在登场的是节制三百万海陆空三军，最高长官陆宴！ 我叫陆宴 从今天起，我将接管这里。 而文明的薪火，将从这里燎原星海！ 简介无力，请移步正文",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o295416656e8cf808d5c744933f2845fd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=bsLh1tNSgUtQl41n1YG9NkiLsOc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o295416656e8cf808d5c744933f2845fd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=FT%2BC3J1mCwDYg16uMHgnaq6iU1k%3D",
         "url": "https://fanqienovel.com/page/7504433474799946776",
         "keywords": [
           "异能",
@@ -109,15 +125,15 @@
       {
         "title": "末世求生，我有一家无敌酒店",
         "author": "香瓜贼甜",
-        "reads": "13.7万",
+        "reads": "14.4万",
         "intro": "【爽文、无敌、多女主、杀伐果断】 苏白身穿末世，激活无敌酒店系统。 只要有晶核，就能一直升级酒店。 于是，末世里唯一的净土出现了。 只要你有晶核，就能买到一切，无论是水、食物、入住酒店，甚至是觉醒异能，通通不是问题。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6e0dcada6ae2446897b5acfb5074fb67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=2vjwe3oNw0BAL67lOXDtzU6Zbfs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6e0dcada6ae2446897b5acfb5074fb67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=VUX5PapFjYwqYTawpDTtkd2OaSc%3D",
         "url": "https://fanqienovel.com/page/7703780229696736281",
         "keywords": [
+          "无敌",
           "异能",
           "系统",
-          "末世",
-          "无敌"
+          "末世"
         ]
       },
       {
@@ -125,7 +141,7 @@
         "author": "午夜幽幽",
         "reads": "12.4万",
         "intro": "【末日求生+公路+序列超凡+无女主+只杀不渡+系统+LOL技能装备海克斯+白鹤童子官将首序列】 血月降世，诡异横行 人类灭亡危机来临。 为了能够生存下去，所有人不得不在选择公路上迁移求生。 只要完成选择，就可以获得奖励。 食物、水源、超凡力量、神明的眷属！ 选择往往也伴随着死亡危机。 陈安在末世之中被病娇恶魔超凡者折磨！ 绝境之下系统激活，获得心之钢！ 与此同时选择降临！ 面对十万丧尸的生存选择，陈安顿时就笑了。 从此之后末世之中多出了一个狂人。 诡异？别跑！我先钢一下！ 序列超凡？别跑！让我钢一下！ 神明？神明也得钢！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o837ed423428e7db33c62f4cfaf6f4e78~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=N37ubcz0W%2BqqxLtd67lyO7Y%2BsxE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o837ed423428e7db33c62f4cfaf6f4e78~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=ZDKtr3ankfYtVTC2%2FVEoNPgqLpM%3D",
         "url": "https://fanqienovel.com/page/7703219533372214297",
         "keywords": [
           "系统",
@@ -135,9 +151,9 @@
       {
         "title": "废土：从手搓子弹到机甲帝国",
         "author": "公羊鱼",
-        "reads": "10.6万",
+        "reads": "11.8万",
         "intro": "【评分刚出，后面还会涨，前期经营为主，节奏适中，可耐心品尝】 人在水世界，刚穿五分钟。 原主刚被杀，催在在敲门。 欠五点船费，不给喂鲨鱼。 怎么办？在线等，急！ 叮，脑子里觉醒了【装备栏】，万物皆可化为规则奇物！ 装备奇物.染血的弹壳： 【染血的弹壳：一级弹复装率成功率直接100%，还能产出特殊功能子弹】 装备奇物·传承的工具书 【奇物·传承的工具书：掌握所有机械知识，让你成为最强机械师！】 装备奇物·残缺的机械之心 【残缺的机械之心：骚年，你想开机甲吗？】 当灾难再次降临，整个方舟面临灭顶之灾时。 叶流坐在私人机库，把最后一件终极晶核拍进槽位： “让我看看你的极限——给我装备整座工业母机！” 【装备成功！十二米暗金机甲“玄武·破界者”降临！】 去他的船费，从今天起，这废土世界，老子说了算！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaedfc41fce7596a1edbd132a63020776~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=J8vaJ0ayY%2BibkXTLMS3H5bghLXk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaedfc41fce7596a1edbd132a63020776~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=wjKxeMOG%2FhYydqvpJgXGhfEbXa8%3D",
         "url": "https://fanqienovel.com/page/7707666284552408089",
         "keywords": [
           "废土"
@@ -146,38 +162,26 @@
       {
         "title": "逃亡列车：掠夺封印师",
         "author": "极光会Z先生",
-        "reads": "8.9万",
+        "reads": "9.8万",
         "intro": "【无CP】【列车求生】【半数据化】【无限流】【不圣母】【纯手工制作】【末世求生≠纯黑暗文，喜欢不问理由随意自相残杀的可以不用进入本书】 【主角没发育前有队友，发育后单飞】 蓝毁灭了，蓝星人类因为未知原因掉入各种求生世界，觉醒个人天赋，成为星际难民。 身为蓝星online二周目玩家，许一诺选择成为列车求生的一员。 每个停靠站台都是破碎的世界，他们需要找到能够延续生命下去的一切资源。 随时都有新世界诞生，也随时会有世界死亡。 拼尽全力活着吧！不择手段活着吧！生命的意义就是活着 我们只是一群失去家园的野犬，靠着逃亡列车在世间苟且偷生。 大家晚安！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of2d80bf9ec1bbda5d20a0cf587827d32~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=CsjOI0reK%2Fu%2FbQHYPUpwNeiEQdI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of2d80bf9ec1bbda5d20a0cf587827d32~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=DaOlHbBEFV5V4hpCoieXuTzt4YY%3D",
         "url": "https://fanqienovel.com/page/7699112034578746430",
         "keywords": [
-          "末世",
           "无限流",
           "无CP",
-          "星际"
+          "星际",
+          "末世"
         ]
       },
       {
         "title": "末世求生：本命奇物，磁悬浮列车",
         "author": "笑笑笑笑",
-        "reads": "8.7万",
+        "reads": "9.8万",
         "intro": "【末世末日求生+公路逃亡+系统+爽文+多女+诡异+超凡序列+无敌+不圣母+杀伐果断】 末世降临。 诡异世界和蓝星世界融合。 世界规则发生变化，有的人可以觉醒超凡职业，有的物品则会成为神奇的奇物等。 李野则是觉醒了唯一职业——超凡本命系统。 可以绑定一个奇物，随着奇物的成长而成长，还能直接共享奇物的能力。 他开局选择了自己驾驶的雷龙号——磁悬浮列车为本命奇物。 从此每个乘客、每个小时都能给他带来一点求生值。 而求生值，可以在本命商城购买奇物所需要的装备、或者给奇物快速升级。 更爽的是，奇物升级，就等于他的职业序列升级。 从此，他带着乘客们在末世一路前行。 而乘客们。 在车外，疯狂打怪收集各种物资的求生，回到车内，则是疯狂享受着各种美好人生。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o59de351798d620ada324d02c0a4a4eca~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=BcIlclY6ndMpPRJR%2Fdwea7vOOmQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o59de351798d620ada324d02c0a4a4eca~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=qlzhpam9nXs2bZ6qt6ngBTUIJbs%3D",
         "url": "https://fanqienovel.com/page/7699444254296263705",
         "keywords": [
-          "系统",
-          "末世",
-          "无敌"
-        ]
-      },
-      {
-        "title": "全民小区求生：我家成了美女窝",
-        "author": "余火未眠",
-        "reads": "8.2万",
-        "intro": "【小区求生】【不圣母】【末世】【微群像】【天赋】 一觉醒来，全球几十亿人穿越到全新的世界。 一起穿越的还有他们所居住的 小区。 业主不管老弱病残，都以楼为单位，每栋楼系统会选出一个楼长。 楼长被赋予三个权限，额外觉醒一个天赋、选择任务、查看本楼业主信息。 何从被选为星光小区7号楼楼长，对楼内业主有生杀大权。 【楼长何从，请选择今日任务】 【任务一：周六福从32楼天台跳下去。】 【任务二：夏言脱掉衣服，围着7号楼裸奔一圈。任务失败：抹杀】 【任务三：马德钟和顾青青进行五子棋博弈，胜者奖励，败者死亡。】 何从每天都要谨慎选择任务，努力不要暴露自己楼长的身份，因为一旦暴露，很有可能引来业主们的围攻……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o96a084fb839e709ec5d650da5a5e62c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=Ae0T0Hp%2B6OPboD9crwGjsm6ehMg%3D",
-        "url": "https://fanqienovel.com/page/7698912541010824254",
-        "keywords": [
+          "无敌",
           "系统",
           "末世"
         ]
@@ -185,195 +189,140 @@
       {
         "title": "公路求生：帝王开局，万倍返还！",
         "author": "南蛮悍匪卢",
-        "reads": "8.2万",
+        "reads": "8.6万",
         "intro": "【开局无敌+无限流+多女主+纯爽不压战力】 末日降临，全人类绑定载具开启公路求生。 每个人随机天赋觉醒！ 天赋，是这场公路求生游戏的通行证。 为觉醒顶级天赋，重生归来的林墨手持传国玉玺，直奔泰山，举行封禅仪式。 觉醒SSS级天赋：帝王！ 【天赋效果一：王之统御】 【天赋效果二：帝王战车】 【天赋效果三：佳丽三千】 【天赋效果四：受命于天，既寿永昌】 开局十倍体质，碾压全场！ 佳丽获得的奖励，万倍返还！！ 【返还：10000建材】 【返还：100000矿泉水】 【返还：10000斤大闸蟹】 林墨的求生之路，车上物资怎么根本花不完呀？ ……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a9e0845f27fc78332f1d13836c345af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=Qz5NmflQUfwb3RJTiwrbV%2FrRMNI%3D",
+        "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o6a9e0845f27fc78332f1d13836c345af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=MR6udUMA9rotC8ZcRVOuDK3qFzE%3D",
         "url": "https://fanqienovel.com/page/7706767942490278937",
         "keywords": [
-          "重生",
           "无限流",
+          "重生",
           "无敌"
         ]
       },
       {
-        "title": "每晚八点，天上掉下个新世界",
-        "author": "何至七",
-        "reads": "7.5万",
-        "intro": "【公路求生+亡灵天灾+非无脑爽文+心狠手辣】 末日降临，全球食物蒸发，全民公路逃亡。 每晚八点，天上准时掉下个连接新世界的光门。 完成任务，便可得到各种奖励。 食物、装备、物资、甚至是超凡职业...... 那是活命物资的唯一来源，也是十死无生的绞肉场。 码字工林白被车队当炮灰扔进，却觉醒双重外挂： 天赋【万物强化】：不需要任何资源，只需等待时间，装备、座驾、技能、甚至自己的身体，皆可无限强化。 职业【死灵法师】：亡灵复苏，杀过的人统统跪在他脚下当兵！ 圣母拦路？宰了。 道德绑架求上车？ “活人不可信，还是死人好用。” 当别人为一瓶水拼命时，被他无限强化的骷髅军团已踏碎一辆又一辆车队。 从任人拿捏的拉车苦力，到令整条公路闻风丧胆的亡灵之主。 但真正的危机，来自于身后，那不停蔓延的灰雾深处。 终有一日，林白率亡灵大军，直面漫天灰雾。 “这么久了，我也想看看，号称触之即死的灰雾之中，究竟有什么！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob2f202abd33dc1a0483d9156d6a61fc2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=G0PMh2CLyLuVsjYzrRQuGwH8JdM%3D",
-        "url": "https://fanqienovel.com/page/7701600794168003609",
+        "title": "全民小区求生：我家成了美女窝",
+        "author": "余火未眠",
+        "reads": "8.4万",
+        "intro": "【小区求生】【不圣母】【末世】【微群像】【天赋】 一觉醒来，全球几十亿人穿越到全新的世界。 一起穿越的还有他们所居住的 小区。 业主不管老弱病残，都以楼为单位，每栋楼系统会选出一个楼长。 楼长被赋予三个权限，额外觉醒一个天赋、选择任务、查看本楼业主信息。 何从被选为星光小区7号楼楼长，对楼内业主有生杀大权。 【楼长何从，请选择今日任务】 【任务一：周六福从32楼天台跳下去。】 【任务二：夏言脱掉衣服，围着7号楼裸奔一圈。任务失败：抹杀】 【任务三：马德钟和顾青青进行五子棋博弈，胜者奖励，败者死亡。】 何从每天都要谨慎选择任务，努力不要暴露自己楼长的身份，因为一旦暴露，很有可能引来业主们的围攻……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o96a084fb839e709ec5d650da5a5e62c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=s5FFFBfwNEqg3IqB8ASZGlCg4wA%3D",
+        "url": "https://fanqienovel.com/page/7698912541010824254",
         "keywords": [
-          "炮灰",
-          "天灾"
-        ]
-      },
-      {
-        "title": "空岛求生，万倍增幅天赋",
-        "author": "菜花羹",
-        "reads": "7.9万",
-        "intro": "【空岛求生】+【万倍】+【多女】 来到了一个因创世神梦乡而创造出来的空岛世界，主角陈云生觉醒万倍增幅天赋。 面包万倍量变增幅为1万个面包。 小麦种子包万倍质变增幅为亩产300万斤的小麦种子包。 铁剑质变增幅为超级铁剑，一看属性，锋利1万，坚固1万。 “这样子质变？” 有了万倍增幅天赋，这哪里是空岛求生？这分明是来开挂玩游戏",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oee26f36f188443e7e832f46d92846309~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=a61DhtV5vQJ2QI0t%2FetnR5pVf5E%3D",
-        "url": "https://fanqienovel.com/page/7701980019324636185",
-        "keywords": []
-      },
-      {
-        "title": "末日车队：我能指定怪物掉落",
-        "author": "皆缘",
-        "reads": "7.2万",
-        "intro": "评分刚出，后面会涨！！！【末日求生＋超凡序列+车队迁徙＋指定掉落＋合成进化＋杀伐果断】​“想留在车上，就下去当诱饵！”​灰雾笼罩世界，污染兽横行，人类只能跟着车队不断迁徙。 超凡者坐在车上，普通人却只能拿命开路。 方白由于得罪超凡者身边的狗，被推到了兽群的最前面。​侥幸活下来后，他发现，自己竟然能看见怪物的掉落列表。​【无掉落：95％】 【活性基因原液：0.1％】​更重要的是，掉什么，他能自己选！​别人杀十几只怪物，一件材料都没掉。 方白摸过尸体，拿走最稀有的那份。 凑齐材料，还能直接合成基因药剂、序列魔药和各种奇物，成功率百分之百！​于是，在别人耗费大代价求药剂师出手时，他已经喝下药剂，握紧了刚合成的匕首。​别人听见兽袭警报，恨不得躲进车底。 方白却望着雾里密密麻麻的兽影，笑了。​“往这边赶，有多少来多少！” 从此，方白开启了他成为末日之王的时代……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob87e1f1d0abe90d36517e335d8e4daaf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=SS8VmYE5CkSc6%2F6T%2BpIMiwHKg0E%3D",
-        "url": "https://fanqienovel.com/page/7695792117817281598",
-        "keywords": []
-      },
-      {
-        "title": "说好木筏求生，你开星槎是什么鬼",
-        "author": "江山公",
-        "reads": "7.2万",
-        "intro": "【全民海洋求生+无敌流+囤物资+主角三观正】 一觉醒来，全体人类进入海洋生存游戏，开局一条船，材料全靠海里捞。 这里有极端天气，也有深海巨兽，更有人与人之间无情的猎杀，每个人的目标就是尽可能的活下去。 一些幸运儿拥有特殊船只，比如风帆战舰，钢铁战舰，而李华发现自己的船竟然是一艘星槎，这下可爽了。 丰饶之力，小子！ 当其他玩家还在为生存发愁的时候，李华早就驾驶仙舟飞上星空，过上了天人的生活。 残破的星槎——豪华星槎——斗舰……仙舟！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8e5f4242670de14f626458e3c350af3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=xUSJftJ3p%2BYTF4u7JwJo89BJxo4%3D",
-        "url": "https://fanqienovel.com/page/7700865158771395609",
-        "keywords": [
-          "无敌"
-        ]
-      },
-      {
-        "title": "大秦重工：从百亿负债到星舰帝国",
-        "author": "七斤流年",
-        "reads": "7.1万",
-        "intro": "又名【星舰：从欠债百亿到大秦重工】 【从欠债百亿到未婚妻求我造星舰】 【我的九位未婚妻不是人】 【星舰】【战争】【机甲】【大秦军工】【巨舰巨炮】【卖星舰】【兽耳娘】 落魄贵族秦龙，从继承小秦制造厂，负债百亿造星舰，到建立最强星际军工企业“大秦重工”！ …… 您需要星舰嘛？您正在被您的邻居领主欺负嘛？您的领地遭到海盗袭击嘛？您的舰队需要保驾护航嘛？ 请选择您忠诚的伙伴大秦重工！ 各种舰种各种需求，大秦重工应有尽有！ 火力暴君的星际导弹舰。 拦截率100%的星际护卫舰。 性价比最高的星际驱逐舰。 能治疗火力不足恐惧症的星际重炮舰。 巨舰巨炮的星际战列舰让您的敌人知道什么叫做口径即正义！ 航母星舰的星际无人机群与星际战机将统治这片星海！ 更多舰种，敬请期待。 大秦重工照亮您的未来。 秦龙：战争的走向由我们大秦重工决定！ 对喽，我们也造星门！收点过路费不过分吧。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00d8dc3ea6c5e7d8f812a422efac4dbc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=94%2FaNQpp5BZeeD9bHGIjTyzIDxM%3D",
-        "url": "https://fanqienovel.com/page/7703075351710157849",
-        "keywords": [
-          "星际"
-        ]
-      },
-      {
-        "title": "列车求生：开局选择肉身成圣",
-        "author": "倚楼听风语",
-        "reads": "7万",
-        "intro": "列车求生降临，开局一辆列车，人人觉醒异能，闯副本，杀怪物。 秦浪发现，自己的队友竟全是极品美女。 【叮，神级选择系统已绑定，请宿主选择发展方向】 【1、肉身成圣，一力破万法。2、法系通神，修炼元素异能一日千里。】 秦浪：没别的意思，我只是单纯的想做一个简单粗暴的猛男……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1c2c5c19129504a1902caf142a2eed92~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=0S2RXKhGKNpAagq6%2F%2BE4Yl8KxP0%3D",
-        "url": "https://fanqienovel.com/page/7693389986506230809",
-        "keywords": [
-          "异能",
-          "系统"
-        ]
-      },
-      {
-        "title": "公路求生，开局被踢出全女车队！",
-        "author": "了瓜",
-        "reads": "7万",
-        "intro": "【公路求生+选择求生+解析天赋+全女驱逐+多女主】 “如果给你一辆载具，你需要再一下选择中选择一项，你会选择...” 　　“选项A：与一只成年脊奔旗鱼比赛游泳！” 　　“选项B：与一只B—121铁背熊战斗！” 　　“选项C：抛硬币—正面得到载具；背面—死！！！” 【解析中...】 　　【选项A的提示：脊奔旗鱼是萨摩大陆游速最快的普通鱼类，速度可以达到200公里每小时，起肉类有增强体质和御寒的功效！】 　　【选项B的提示：B—121铁背熊是在萨摩大陆中勉强达到序列9的生物，基础属性点不足50点不建议选择！】 　　【选项C的提示：硬币的材质是有萨摩大陆中的秘银硬币，硬币正反面质量有所区别，正面朝上的概率只有25%，谨慎选择！】 陈野获得载具，并且升级成豪华房车，还获得了一只几十斤中重的大鱼。 陈野在房车肆意的吃着火锅，睡着席梦思大床，而女人们寒风中瑟瑟发抖。 女人们跪在车外，“我们知道错了，让我上车吧！” 陈野淡淡道：“臣服于我！做我的...”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o62991ee7b7d13aab22773f7fc17918db~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=TDCj4XlLShwrmWjlfe3t0dHTp9o%3D",
-        "url": "https://fanqienovel.com/page/7706583105124961304",
-        "keywords": []
-      },
-      {
-        "title": "催眠横行的末世，只有我意志坚定",
-        "author": "月桂星兰",
-        "reads": "6.4万",
-        "intro": "【评分刚出，会涨】【末日】【变百】【克苏鲁】【升级】【多女主】【贴贴（？）】 穿越了。 好消息是，熟知剧情走向，开局拿到后期隐藏道具！ 坏消息是，是里游，还是克苏鲁世界观，到处都是精神判定…… 一不小心，就会被大姐姐打出结局结算。 除了熟知剧情，道具带来的的金手指就是…… 意志坚定？ 剧情BOSS的精神能力倒是没对自己生效……但是……如果被看出来的话？ 会死的吧，绝对会死吧？ 所以…… 假装服从，乘机收集资源、提炼属性、拼凑魔法词条…… 倒计时15天！ 等我攒够素材完成仪式，看咱怎么把这只恶趣味的萝莉BOSS绑起来，报复回来啊！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1403e248bd55982ee5f5a131aac77115~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=Y2kgmsY7BNhIDI6jAEcx13LXm14%3D",
-        "url": "https://fanqienovel.com/page/7701596232459766809",
-        "keywords": [
+          "系统",
           "末世"
         ]
       },
       {
         "title": "公寓求生：开局一只萝莉少女",
         "author": "炫异幻城",
-        "reads": "6.7万",
+        "reads": "7.9万",
         "intro": "【全民求生】【多女主】【末世】【副本】 【欢迎来到求生公寓，这里是不zuo就不能出去的房间。】 叶余：“？？？” 全民穿越无限公寓，每个门后都是未知的世界。 这里物资紧缺，走廊有怪物游荡，企图破坏你的房门。 所有玩家必须依靠自己的天赋和队友进门后探索提升自己的避难所。 可随着探索深入，叶余逐渐发现事情似乎和他想的不一样......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8f271d3bf27a2a2b60bee864648a7b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=lJa4KeuYCVrXuuIcAgXAP%2BYTuB4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8f271d3bf27a2a2b60bee864648a7b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=55ljQj2AnljK5LZVrJXUXV1HExk%3D",
         "url": "https://fanqienovel.com/page/7704737371111033918",
         "keywords": [
           "末世"
         ]
       },
       {
+        "title": "末日车队：我能指定怪物掉落",
+        "author": "皆缘",
+        "reads": "7.4万",
+        "intro": "评分刚出，后面会涨！！！【末日求生＋超凡序列+车队迁徙＋指定掉落＋合成进化＋杀伐果断】​“想留在车上，就下去当诱饵！”​灰雾笼罩世界，污染兽横行，人类只能跟着车队不断迁徙。 超凡者坐在车上，普通人却只能拿命开路。 方白由于得罪超凡者身边的狗，被推到了兽群的最前面。​侥幸活下来后，他发现，自己竟然能看见怪物的掉落列表。​【无掉落：95％】 【活性基因原液：0.1％】​更重要的是，掉什么，他能自己选！​别人杀十几只怪物，一件材料都没掉。 方白摸过尸体，拿走最稀有的那份。 凑齐材料，还能直接合成基因药剂、序列魔药和各种奇物，成功率百分之百！​于是，在别人耗费大代价求药剂师出手时，他已经喝下药剂，握紧了刚合成的匕首。​别人听见兽袭警报，恨不得躲进车底。 方白却望着雾里密密麻麻的兽影，笑了。​“往这边赶，有多少来多少！” 从此，方白开启了他成为末日之王的时代……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob87e1f1d0abe90d36517e335d8e4daaf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=p%2BD1EBtKS%2FPcOMujKcvtS7osRZU%3D",
+        "url": "https://fanqienovel.com/page/7695792117817281598",
+        "keywords": []
+      },
+      {
+        "title": "每晚八点，天上掉下个新世界",
+        "author": "何至七",
+        "reads": "7.4万",
+        "intro": "【公路求生+亡灵天灾+非无脑爽文+心狠手辣】 末日降临，全球食物蒸发，全民公路逃亡。 每晚八点，天上准时掉下个连接新世界的光门。 完成任务，便可得到各种奖励。 食物、装备、物资、甚至是超凡职业...... 那是活命物资的唯一来源，也是十死无生的绞肉场。 码字工林白被车队当炮灰扔进，却觉醒双重外挂： 天赋【万物强化】：不需要任何资源，只需等待时间，装备、座驾、技能、甚至自己的身体，皆可无限强化。 职业【死灵法师】：亡灵复苏，杀过的人统统跪在他脚下当兵！ 圣母拦路？宰了。 道德绑架求上车？ “活人不可信，还是死人好用。” 当别人为一瓶水拼命时，被他无限强化的骷髅军团已踏碎一辆又一辆车队。 从任人拿捏的拉车苦力，到令整条公路闻风丧胆的亡灵之主。 但真正的危机，来自于身后，那不停蔓延的灰雾深处。 终有一日，林白率亡灵大军，直面漫天灰雾。 “这么久了，我也想看看，号称触之即死的灰雾之中，究竟有什么！”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob2f202abd33dc1a0483d9156d6a61fc2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=dkIDV7Uk9qJB%2Bc7Dl7tiQKYM80s%3D",
+        "url": "https://fanqienovel.com/page/7701600794168003609",
+        "keywords": [
+          "天灾",
+          "炮灰"
+        ]
+      },
+      {
         "title": "极寒末世，邻居女总裁是重生者",
         "author": "A我爱吃鱼香肉丝",
-        "reads": "6.5万",
+        "reads": "7.4万",
         "intro": "【非ai，纯手搓，末世，异能，杀伐果断，前期微苟中期无敌 】 　　苏然发现对门的邻居女总裁最近很不对劲，平时堪称工作狂的宋晚清居然连着请了好几天假，而且连夜装修，囤积了大量食物和物资…… 　　就在他猜测宋晚清难不成是重生者的时候，耳边忽然响起一道声音： 　　【恭喜宿主发现第一位重生者，成功解锁天命之子对抗系统】 　　开局系统奖励一万立方米储物空间。 　　为了能在末世爆发前打乱宋晚清的计划，阻止其为末世做准备，苏然举报宋晚清半夜违规施工，获得S级顶级末日安全屋一键模块改造。 　　举报宋晚清违规安装摄像头，获得全小区电子眼最高权限和超文明天蛛侦察仪。 把外出锻炼身体的宋晚清锁在楼道当中整整一天，获得人类极限身体。 　　靠着薅邻居女总裁的羊毛，苏然成功在末世来临之前获得了堡垒一般的安全屋以及海量物资…… 　　实力也水涨船高。 　　一周之后，末世如约而至。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o04880d9ddfcd01a2cd01b17f628a96f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=Y4xcN%2BNvckunbrQtmuNKaifmyI4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o04880d9ddfcd01a2cd01b17f628a96f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=tKMwV1fJYEOpGYErsnFVhO1NT60%3D",
         "url": "https://fanqienovel.com/page/7703973276032175128",
         "keywords": [
-          "异能",
-          "重生",
-          "系统",
-          "末世",
           "空间",
-          "无敌"
-        ]
-      },
-      {
-        "title": "全民星际领主：开局觉醒帝皇模版",
-        "author": "户29647638",
-        "reads": "6.4万",
-        "intro": "【战锤文+全民领主+星际高考+无限爆兵+钢铁洪流+无敌横推】 全民星际开拓时代，陈野开局抽中公认最弱的F级原始人族，却觉醒千亿分之一的唯一彩色神话天赋【战锤人类帝皇】！ 全校嘲笑：人族体魄孱弱，忠诚度拉满有什么用？天生只能挖矿种田的后勤命！ 更有世家大少暗中阻击，在星际高考中改动航道，将陈野的空投舱直接投放到危机四伏的【73号辐射禁区】！ 酸雨漫天，百万异虫围城！ 就在所有人以为陈野必败无疑时，【帝皇面板】正式激活，领地科技树全面替换为第四十千年泰拉制式！ 主考官紧急开启跨星域投影，准备前往禁区救援。 下一刻，画面曝光，举世皆惊！ 说好的人族孱弱不堪呢？那群顶着酸雨、抡着工兵铲把三阶巨虫轰飞的防毒面具兵团是什么鬼？！ 说好的必败绝境呢？那位身穿动力装甲、一剑劈开虫潮的银发战斗修女又是谁？！ 当黄金王座降临，身穿黄金甲的禁军卫队、三米高的基因原体、百万星际战士列阵星空时，万族领主彻底懵了： “疯了吧！管这叫F级最弱人族？这分明是星海霸主！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o257a5ef558db745dd380929b92ebd777~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=cHs%2FzkRhW3F7G2hnvcTK9SfMUhA%3D",
-        "url": "https://fanqienovel.com/page/7703410426888850494",
-        "keywords": [
-          "种田",
+          "重生",
+          "总裁",
           "无敌",
-          "星际"
-        ]
-      },
-      {
-        "title": "荒野求生：开局3大顶级天赋",
-        "author": "哈士奇家的猫",
-        "reads": "6.3万",
-        "intro": "【全民求生+多女主+神级天赋+庇护所升级+不圣母】 全世界人类投放荒原求生！ 木屋是唯一庇护所，地址随机分配。 林川开局直接爆出三大顶级天赋： S 级洞察之眼，遍地宝箱尽收眼底！ S级主奴契约，签下契约，女神归我所有! A级干饭之王，每天刷新顶级美食！ 别人还在啃干面包，我吃上了澳洲龙虾、佛跳墙； 别人为一口水拼命厮杀，我矿泉水多得能洗澡； 别人蜷缩木屋瑟瑟发抖，我住花园洋房享受人生； 别人孤立无援苦苦挣扎，我身边女神相伴。 这残酷的求生世界，由我主宰！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o257e9eaf1434a170d1568289c8492256~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=IM6HEo7uKdQJumb47rQ8UxNnnwI%3D",
-        "url": "https://fanqienovel.com/page/7700530032237628441",
-        "keywords": [
-          "美食"
-        ]
-      },
-      {
-        "title": "末世迁徙：每人每天给我一金币",
-        "author": "万年食铁兽",
-        "reads": "6.3万",
-        "intro": "【迁徙+序列+诡异+变异兽+天灾+逃亡】 　　 　　末世降临，全球爆发地震，海啸，台风各种灾难，人类秩序崩坏。 　　各种诡异，变异兽，凭空出现，追杀人类，人们只有不断迁徙才能活下去。 　　世界变得陌生，只有进入公路上出现的光幕副本，完成里面的任务，才能获得物资。 　　林渊穿越而来，绑定末世系统。 　　什么？每天根据所在势力人数结算金币。 　　还可以用金币升级序列品质和等阶？甚至是食物，载具，武器？ 　　新手大礼包开出序列药剂，激活S级吞噬序列？ 　　S级不够强，直接升级到SSS级噬神序列！ 　　【噬神序列：击杀其他超凡者，可以吞噬对方序列！】 　　你的序列就是我的序列，我的序列还是我的序列。 　　A级岩石序列，A级维修师序列，统统拿来吧你。 　　A级太低，升级序列品质，变成S级机械师序列！ 　　......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o35efed3de35c3684de88bee5418d75f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=1DK4kIyuTgeFCj2OGwLhVD2MxWM%3D",
-        "url": "https://fanqienovel.com/page/7703839197118860312",
-        "keywords": [
-          "系统",
-          "末世",
-          "天灾"
+          "异能",
+          "系统"
         ]
       },
       {
         "title": "序列：无限提取，我成了终极诡异",
         "author": "抱走二师姐",
-        "reads": "7万",
+        "reads": "7.3万",
         "intro": "【末世诡异+公路求生+提取序列+代价修改+古法手搓+诡器+多女。】 　　全球诡异降临，人类无法抵抗为了求生，不得已组成一支支车队踏上不断迁移的路程。在此过程，人类纷纷觉醒序列成为强大的超凡者。 　　李阳，身穿诡异复苏世界存活满一年，成功觉醒序列：提取，可无限提取各种序列，甚至就连诡异之力也能提取。 　　车队遭遇血族诡异袭击。 　　开局提取队友逆天序列：代价修改。可修改一切负面代价。 　　【序列：血之亲王。（诡异类序列）（代价：惧光，怕银，融合后，每日必须吸食10000毫升血液，否则会进入虚弱）。】 　　【修改代价：每日必须呼吸一次。】 　　【修改代价：忠诚。】 　　【诡器：深渊魔眼。代价：时效结束后，视力永久损伤且失去光明十天。】 　　【修改代价：使用必须呼吸一次。】 　　【提取序列：雷电法王。】 　　【提取序列：禁忌空间。】 　　【提取序列：时间领主。】 　　每融合一种新的序列，数值就会增加，当别人还在苦苦迁移求生之时，他早已身具万千序列，化身为最大的诡异。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o95c6efad2abdceee15a496decca14b0a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=0uZqVH20f32Dvr43d4NQ0Ej223I%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o95c6efad2abdceee15a496decca14b0a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=7gXKi8QwY7hwdpBG4bV3Sn9nfZM%3D",
         "url": "https://fanqienovel.com/page/7706732534222031897",
         "keywords": [
-          "末世",
-          "空间"
+          "空间",
+          "末世"
         ]
       },
       {
-        "title": "一秒一颗子弹，我在末世无限火力",
-        "author": "小诡在人间",
-        "reads": "8万",
-        "intro": "【全民求生】+【序列魔药】+【无敌流】+【杀伐果断】+【多女主】+【文明重建】+【随心配】 顾灿打死都想不到，自己打个车的工夫，一睁眼就被丢进了公路求生游戏。 别人开局一辆坦克、一架飞机，最不济也是辆五菱宏光。 他呢？ 两条腿儿，外加兜里一把六发弹容的小破手枪。 好在天无绝人之路，击杀第一头丧尸后，【杀戮就变强系统】成功绑定！ 第一杀，词条【子弹工厂】：每秒白嫖一颗通用子弹，任何枪械都可用！！ 第十杀，词条【电表倒转】：所有面板消耗双倍返还！打一枪回两颗子弹，掉一滴血涨回两滴血，被爆头了都能原地满血复活！ 第一百杀，词条…… 第一千杀，词条…… 第一万杀，词条…… 从此顾灿在死亡公路上横着走。 别人躲着腐尸跑，他扛着喷子往上冲。 别人攒十天物资不敢花，他拿纯净水换魔药材料当零嘴吃。 一路上顺手捡了个呆萌女大学生当欧皇吉祥物，收了个黑心女骗子当跑腿小弟，又拐了个高冷女教师当车队管家。 清纯学生妹、长腿御姐、猫耳娘、蛇尾娘、魅魔姐姐、精灵弓箭手……全都排着队往他载具上挤。 身后白雾追着撵，前头超凡怪物堵着路，顾灿叼着烟，拎着枪，一脚油门踩到底。 “别问，问就是无限火力，问就是随心配！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o50b3ffd6ab4c2107c4bd4e05f93cf3a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=KnEE7dVAAXtu5PBThD1edpzzTvQ%3D",
-        "url": "https://fanqienovel.com/page/7705286524186676249",
+        "title": "大秦重工：从百亿负债到星舰帝国",
+        "author": "七斤流年",
+        "reads": "7万",
+        "intro": "又名【星舰：从欠债百亿到大秦重工】 【从欠债百亿到未婚妻求我造星舰】 【我的九位未婚妻不是人】 【星舰】【战争】【机甲】【大秦军工】【巨舰巨炮】【卖星舰】【兽耳娘】 落魄贵族秦龙，从继承小秦制造厂，负债百亿造星舰，到建立最强星际军工企业“大秦重工”！ …… 您需要星舰嘛？您正在被您的邻居领主欺负嘛？您的领地遭到海盗袭击嘛？您的舰队需要保驾护航嘛？ 请选择您忠诚的伙伴大秦重工！ 各种舰种各种需求，大秦重工应有尽有！ 火力暴君的星际导弹舰。 拦截率100%的星际护卫舰。 性价比最高的星际驱逐舰。 能治疗火力不足恐惧症的星际重炮舰。 巨舰巨炮的星际战列舰让您的敌人知道什么叫做口径即正义！ 航母星舰的星际无人机群与星际战机将统治这片星海！ 更多舰种，敬请期待。 大秦重工照亮您的未来。 秦龙：战争的走向由我们大秦重工决定！ 对喽，我们也造星门！收点过路费不过分吧。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00d8dc3ea6c5e7d8f812a422efac4dbc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=wZVwkDN8pL6Ctam97bdbSmkFigo%3D",
+        "url": "https://fanqienovel.com/page/7703075351710157849",
         "keywords": [
-          "系统",
-          "末世",
+          "星际"
+        ]
+      },
+      {
+        "title": "全民星际领主：开局觉醒帝皇模版",
+        "author": "户29647638",
+        "reads": "6.9万",
+        "intro": "【战锤文+全民领主+星际高考+无限爆兵+钢铁洪流+无敌横推】 全民星际开拓时代，陈野开局抽中公认最弱的F级原始人族，却觉醒千亿分之一的唯一彩色神话天赋【战锤人类帝皇】！ 全校嘲笑：人族体魄孱弱，忠诚度拉满有什么用？天生只能挖矿种田的后勤命！ 更有世家大少暗中阻击，在星际高考中改动航道，将陈野的空投舱直接投放到危机四伏的【73号辐射禁区】！ 酸雨漫天，百万异虫围城！ 就在所有人以为陈野必败无疑时，【帝皇面板】正式激活，领地科技树全面替换为第四十千年泰拉制式！ 主考官紧急开启跨星域投影，准备前往禁区救援。 下一刻，画面曝光，举世皆惊！ 说好的人族孱弱不堪呢？那群顶着酸雨、抡着工兵铲把三阶巨虫轰飞的防毒面具兵团是什么鬼？！ 说好的必败绝境呢？那位身穿动力装甲、一剑劈开虫潮的银发战斗修女又是谁？！ 当黄金王座降临，身穿黄金甲的禁军卫队、三米高的基因原体、百万星际战士列阵星空时，万族领主彻底懵了： “疯了吧！管这叫F级最弱人族？这分明是星海霸主！”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o257a5ef558db745dd380929b92ebd777~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=TVCF4Om3jHc7FhpWL9tSV1XSYSM%3D",
+        "url": "https://fanqienovel.com/page/7703410426888850494",
+        "keywords": [
+          "无敌",
+          "星际",
+          "种田"
+        ]
+      },
+      {
+        "title": "催眠横行的末世，只有我意志坚定",
+        "author": "月桂星兰",
+        "reads": "6.2万",
+        "intro": "【评分刚出，会涨】【末日】【变百】【克苏鲁】【升级】【多女主】【贴贴（？）】 穿越了。 好消息是，熟知剧情走向，开局拿到后期隐藏道具！ 坏消息是，是里游，还是克苏鲁世界观，到处都是精神判定…… 一不小心，就会被大姐姐打出结局结算。 除了熟知剧情，道具带来的的金手指就是…… 意志坚定？ 剧情BOSS的精神能力倒是没对自己生效……但是……如果被看出来的话？ 会死的吧，绝对会死吧？ 所以…… 假装服从，乘机收集资源、提炼属性、拼凑魔法词条…… 倒计时15天！ 等我攒够素材完成仪式，看咱怎么把这只恶趣味的萝莉BOSS绑起来，报复回来啊！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1403e248bd55982ee5f5a131aac77115~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=BThG%2BcJ39qpyOGeKfa7hs0IrDNM%3D",
+        "url": "https://fanqienovel.com/page/7701596232459766809",
+        "keywords": [
+          "末世"
+        ]
+      },
+      {
+        "title": "说好木筏求生，你开星槎是什么鬼",
+        "author": "江山公",
+        "reads": "6.6万",
+        "intro": "【全民海洋求生+无敌流+囤物资+主角三观正】 一觉醒来，全体人类进入海洋生存游戏，开局一条船，材料全靠海里捞。 这里有极端天气，也有深海巨兽，更有人与人之间无情的猎杀，每个人的目标就是尽可能的活下去。 一些幸运儿拥有特殊船只，比如风帆战舰，钢铁战舰，而李华发现自己的船竟然是一艘星槎，这下可爽了。 丰饶之力，小子！ 当其他玩家还在为生存发愁的时候，李华早就驾驶仙舟飞上星空，过上了天人的生活。 残破的星槎——豪华星槎——斗舰……仙舟！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8e5f4242670de14f626458e3c350af3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=jyUI7vRAS6FEckm6Q%2FsAAn7YDG8%3D",
+        "url": "https://fanqienovel.com/page/7700865158771395609",
+        "keywords": [
           "无敌"
         ]
       },
       {
         "title": "末日序列：我觉醒造物者序列",
         "author": "天下小白",
-        "reads": "6.1万",
+        "reads": "6.5万",
         "intro": "末世+多女主+明星+车队求生+序列途径+诡异降临+无系统 黑雾血月，末世降临，黑雾吞噬城市，各种诡异现世，异兽横行！ 人类觉醒序列，在末世中带领车队一路逃生。 苏泽觉醒造物者序列，只要材料足够，可造万物！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc3cf2555d42094e89392b8d537675c25~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=Dvc%2BNPIUMgIhL41cUj3J2QWYv5w%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc3cf2555d42094e89392b8d537675c25~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=S2VWRAcMbV4oLcHSGH25JX86e%2Bc%3D",
         "url": "https://fanqienovel.com/page/7699787104426920984",
         "keywords": [
           "系统",
@@ -381,48 +330,107 @@
         ]
       },
       {
+        "title": "一秒一颗子弹，我在末世无限火力",
+        "author": "小诡在人间",
+        "reads": "7.7万",
+        "intro": "【全民求生】+【序列魔药】+【无敌流】+【杀伐果断】+【多女主】+【文明重建】+【随心配】 顾灿打死都想不到，自己打个车的工夫，一睁眼就被丢进了公路求生游戏。 别人开局一辆坦克、一架飞机，最不济也是辆五菱宏光。 他呢？ 两条腿儿，外加兜里一把六发弹容的小破手枪。 好在天无绝人之路，击杀第一头丧尸后，【杀戮就变强系统】成功绑定！ 第一杀，词条【子弹工厂】：每秒白嫖一颗通用子弹，任何枪械都可用！！ 第十杀，词条【电表倒转】：所有面板消耗双倍返还！打一枪回两颗子弹，掉一滴血涨回两滴血，被爆头了都能原地满血复活！ 第一百杀，词条…… 第一千杀，词条…… 第一万杀，词条…… 从此顾灿在死亡公路上横着走。 别人躲着腐尸跑，他扛着喷子往上冲。 别人攒十天物资不敢花，他拿纯净水换魔药材料当零嘴吃。 一路上顺手捡了个呆萌女大学生当欧皇吉祥物，收了个黑心女骗子当跑腿小弟，又拐了个高冷女教师当车队管家。 清纯学生妹、长腿御姐、猫耳娘、蛇尾娘、魅魔姐姐、精灵弓箭手……全都排着队往他载具上挤。 身后白雾追着撵，前头超凡怪物堵着路，顾灿叼着烟，拎着枪，一脚油门踩到底。 “别问，问就是无限火力，问就是随心配！”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o50b3ffd6ab4c2107c4bd4e05f93cf3a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=p2hdkKm%2Fze%2B68sUHWnQsMnrBPlc%3D",
+        "url": "https://fanqienovel.com/page/7705286524186676249",
+        "keywords": [
+          "无敌",
+          "系统",
+          "末世"
+        ]
+      },
+      {
         "title": "序列车队：我嚣张一点怎么了？",
         "author": "明昭家",
-        "reads": "6.6万",
+        "reads": "6.8万",
         "intro": "公路求生！末日诡异！序列超凡！无限升级！ 陈宇本来是一个二十一世纪的“三好”青年，没想到一觉醒来充满诡异的星球！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofb5e96c4d1797c0e68dd2e818ef26a38~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=Wgveebsv6GtYtQ1e8PZpL1XLwks%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofb5e96c4d1797c0e68dd2e818ef26a38~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=VGd706ZEjpPrOZ0VPJiZaMk%2BAWc%3D",
         "url": "https://fanqienovel.com/page/7694983192175971390",
         "keywords": []
       },
       {
+        "title": "永夜：从一缕野火肝成旧日支配者",
+        "author": "狗头大碑",
+        "reads": "6万",
+        "intro": "【克苏鲁＋设定世界观新颖＋永夜末世+伪人规则怪谈+神火庇护+杀伐果断+非人主角。无CP】 PS：评分刚出，后期会慢慢涨！ 太阳熄灭，电力断绝，世界坠入极寒的无尽永夜那天，规则变了： 第一，永远不要离开火光超过三小时。 第二，永远不要轻易答应门外“熟人”进入火光的请求，因为你不知道祂是不是伪人。 第三，如果看见荒野里的野生火苗突然闪烁，请立刻逃跑。 沈炼穿越了。 好消息：他不用遵守这些规则。 坏消息：他就是那簇随时会熄灭的野生火苗！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1398b8cd98726f6d09d28955c3bc7aeb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=iMm0cQecT4Gx5QndDEv00uGlBmg%3D",
+        "url": "https://fanqienovel.com/page/7709134435093842968",
+        "keywords": [
+          "无CP",
+          "末世"
+        ]
+      },
+      {
+        "title": "末世迁徙：每人每天给我一金币",
+        "author": "万年食铁兽",
+        "reads": "6万",
+        "intro": "【迁徙+序列+诡异+变异兽+天灾+逃亡】 　　 　　末世降临，全球爆发地震，海啸，台风各种灾难，人类秩序崩坏。 　　各种诡异，变异兽，凭空出现，追杀人类，人们只有不断迁徙才能活下去。 　　世界变得陌生，只有进入公路上出现的光幕副本，完成里面的任务，才能获得物资。 　　林渊穿越而来，绑定末世系统。 　　什么？每天根据所在势力人数结算金币。 　　还可以用金币升级序列品质和等阶？甚至是食物，载具，武器？ 　　新手大礼包开出序列药剂，激活S级吞噬序列？ 　　S级不够强，直接升级到SSS级噬神序列！ 　　【噬神序列：击杀其他超凡者，可以吞噬对方序列！】 　　你的序列就是我的序列，我的序列还是我的序列。 　　A级岩石序列，A级维修师序列，统统拿来吧你。 　　A级太低，升级序列品质，变成S级机械师序列！ 　　......",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o35efed3de35c3684de88bee5418d75f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=on3pXBrjCszV84dABUfIl4KL%2FgU%3D",
+        "url": "https://fanqienovel.com/page/7703839197118860312",
+        "keywords": [
+          "天灾",
+          "系统",
+          "末世"
+        ]
+      },
+      {
         "title": "公路求生我把破面包车炼成了仙宫",
         "author": "白洛大人",
-        "reads": "8.1万",
+        "reads": "8.8万",
         "intro": "【全民公路求生+炼化万物属性+唯一修仙+升级爽＋单女主】 全民公路求生，每人一个载具天赋。 周野绑定破面包车，觉醒唯一隐藏天赋——万物炼化！ 沼泽巨蟹的坚固，炼入车壳！ 断尾沼蜥的自愈，炼入外身！ 空间石炼入车厢，十几平方米化作百亩洞天！ 灵脉炼入能源，破发动机从此吞吐天地灵气！ 仙剑炼入武器模块，抬手便是万剑齐发！ 妖兽血脉、天材地宝、神兵法宝、洞天福地……世间万物，只要拥有特殊属性，统统都能炼进车里！ 别人的车辆只能选择极速、武装、堡垒、家园其中一条路线，周野却开启唯一仙道型，四条路线效果全部翻倍！ 从破面包车，到浮空堡垒、御空仙车、征天战舰，最终化作横渡诸天的无上仙宫！ …… 无人知道，觉醒SSS级天赋“全域适应”的沈清霜，其实是一名重生者。 上一世，她凭借全域适应建立顶级车队，却被最信任的同伴出卖，最终葬身兽潮。 重回游戏开始的第一天，她带着前世记忆抢机缘、寻仇人，却发现出生点出现了一个上一世从未存在的男人。 那个开着破面包车的周野，竟然抢走了本该属于我的区域第一。 “周野，你究竟是谁？” “为什么？为什么你总是比我快一步？！明明我才是重生者啊！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob04dba9e7b7166bf9b5be4606f35d672~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=M7sWPhrELOZQGloBqbYNc89hcxA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob04dba9e7b7166bf9b5be4606f35d672~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=t8bUUEQGP6jDUotAv0zv0WfjceQ%3D",
         "url": "https://fanqienovel.com/page/7696785493517683737",
         "keywords": [
-          "重生",
           "空间",
+          "重生",
           "修仙"
         ]
       },
       {
         "title": "求生游戏，我是唯一武者序列",
         "author": "鬼城崽儿",
-        "reads": "7.7万",
+        "reads": "8.7万",
         "intro": "已经穿越到古代高武的沈砚，万万没想到他等了十几年的金手在18岁时来了。当晚他被拉入求生游戏，杀狗妖、斩妖树。获取求生点在系统商城购买洗髓丹提升武道潜力，再回到大周皇朝美美的当万人追捧的武道天骄。“在求生游戏里我是带队大佬，在大周皇朝我沈砚就是横推一切的武道天骄。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0ec8192b599c0b7548f74bcce3a2ff73~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=l669xUdIK5PlkmrhgsnOsO6jlPc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0ec8192b599c0b7548f74bcce3a2ff73~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=9cBgC7CQ6lerp87JCNytMtfzGjs%3D",
         "url": "https://fanqienovel.com/page/7696117001504164888",
         "keywords": [
           "系统"
         ]
       },
       {
-        "title": "全民公路求生：我开局一艘罗德岛",
-        "author": "风起弹剑雨过濯缨",
-        "reads": "4.5万",
-        "intro": "（明日方舟）（公路求生）（末世）（无敌流） 全民穿越公路求生世界，别人开局一辆车，陈炎武开局…… 不是哥们，什么叫你给我罗德岛本舰搬过来了？ 什么叫我开局抽到的物资都以吨为单位的？并且我刚开始就抽到了令姐？ 罗德岛之后还可以升级成大型移动城市？还有泰拉文明和前文明的科技？！ 666，那还说啥了兄弟，求生游戏是吧，罗德岛的甲板好像有点脏了啊。 当其他人还在为活下去发愁的时候，罗德岛已经成为了这片大地上唯一的一座移动城市。 求生游戏的怪物：“唏……可以和解吗？” 陈炎武：“此时此刻？你莫不是在说笑吧？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9472f6e02716307a13490f7088f407a6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=HjWlGx73Db3FRy%2B4o8K4HofEi%2F0%3D",
-        "url": "https://fanqienovel.com/page/7672445562536332313",
+        "title": "序列求生：我能修改题目内容！",
+        "author": "丘比特射死你",
+        "reads": "5.6万",
+        "intro": "末世降临，诡异入侵，活着的人踏上公路，进入大逃亡时代。 人类只有通过答题获得资源与超凡，才能活下去。 苏成获得了修改能力，修改题目，修改奖励，修改游戏规则和禁忌物…… 不过，真的这么简单吗？ 来自未知存在的注视，无处不在的危险，几乎必死的选择和无法动摇的规则。 即便手握作弊级金手指，苏成依旧只能步步为营，携手伙伴才能活下去…… “欢迎来到末世游戏……”",
+        "cover": "//p1-tt.byteimg.com/origin/novel-static/5cb03bd354145bc7815a5e09d4b15cfc",
+        "url": "https://fanqienovel.com/page/7691722005057391640",
         "keywords": [
-          "末世",
-          "无敌"
+          "末世"
+        ]
+      },
+      {
+        "title": "无限求生：开局一根棍，杀穿诸天",
+        "author": "饮山海",
+        "reads": "5.6万",
+        "intro": "【评分刚出，后面会涨】【纯手搓】【无限】【求生】【爽叠】【杀伐果断不降智】 蓝星人类进入无限求生世界–归零！ 关卡无限！怪物无限！危机无限！ 每一关都是一场全民求生大考验！ 通关之后，方可享受短暂极乐！ 周全开局觉醒神鬼交易技能，获取可以无限叠加攻击力的棍子！ 杀1怪！涨1攻击！ 一棍杀穿诸天之路就此开启！ 周全：天胡开局，从第1关就开始爽叠！ 无限求生（×)无限游乐（✓） 丧尸世界如同日常度假！ 极寒末世如同冰雪大世界！ 悬崖绝境如同游乐园！ 周全：什么？还有恐怖鬼魂？贞子能接我几棍！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o767539ede8d84ad165e6c616cd303b2f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=gddPgShYkM3osqG691pundDl4co%3D",
+        "url": "https://fanqienovel.com/page/7704507347971869720",
+        "keywords": [
+          "末世"
+        ]
+      },
+      {
+        "title": "荒野求生：开局3大顶级天赋",
+        "author": "哈士奇家的猫",
+        "reads": "5.6万",
+        "intro": "【全民求生+多女主+神级天赋+庇护所升级+不圣母】 全世界人类投放荒原求生！ 木屋是唯一庇护所，地址随机分配。 林川开局直接爆出三大顶级天赋： S 级洞察之眼，遍地宝箱尽收眼底！ S级主奴契约，签下契约，女神归我所有! A级干饭之王，每天刷新顶级美食！ 别人还在啃干面包，我吃上了澳洲龙虾、佛跳墙； 别人为一口水拼命厮杀，我矿泉水多得能洗澡； 别人蜷缩木屋瑟瑟发抖，我住花园洋房享受人生； 别人孤立无援苦苦挣扎，我身边女神相伴。 这残酷的求生世界，由我主宰！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o257e9eaf1434a170d1568289c8492256~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=mTwJSDme98DL3kaiSleqOcNjtj4%3D",
+        "url": "https://fanqienovel.com/page/7700530032237628441",
+        "keywords": [
+          "美食"
         ]
       }
     ]
@@ -431,101 +439,117 @@
     {
       "name": "科幻末世",
       "trend": {
-        "new_count": 3,
-        "dropped_count": 3,
+        "new_count": 4,
+        "dropped_count": 4,
         "new_books": [
-          "公寓求生：开局一只萝莉少女",
-          "末日序列：我觉醒造物者序列",
-          "全民公路求生：我开局一艘罗德岛"
+          "全民木屋求生：我开局匹配姐妹花",
+          "永夜：从一缕野火肝成旧日支配者",
+          "序列求生：我能修改题目内容！",
+          "无限求生：开局一根棍，杀穿诸天"
         ],
         "dropped_books": [
           {
-            "title": "全民木屋求生：我开局匹配姐妹花",
-            "intro": "【求生+爽文+多女主+不圣母+传说天赋+新设定】 【全民木屋求生开启，正在随机匹配初始室友】 “完了，我分到三个壮汉寝室，要累死了！” “谁运气好分到女生了，羡慕哭！” 陆舟看着眼前的大学校花戚清岚，"
+            "title": "空岛求生，万倍增幅天赋",
+            "intro": "【空岛求生】+【万倍】+【多女】 来到了一个因创世神梦乡而创造出来的空岛世界，主角陈云生觉醒万倍增幅天赋。 面包万倍量变增幅为1万个面包。 小麦种子包万倍质变增幅为亩产300万斤的小麦种子包。 铁剑质"
           },
           {
-            "title": "末世公路选择：开局吃完蟹黄堡！",
-            "intro": "【如果给你三块黑色蛋白棒，你需要选择以下中的选择一项......】 【A：战胜饥饿了三天的血蟒】 【B：跟一千万只行军蚁在一个密室之中，待满半个小时】 【C：十分钟内，在蟹堡王内吃完三个美味蟹黄堡】 "
+            "title": "列车求生：开局选择肉身成圣",
+            "intro": "列车求生降临，开局一辆列车，人人觉醒异能，闯副本，杀怪物。 秦浪发现，自己的队友竟全是极品美女。 【叮，神级选择系统已绑定，请宿主选择发展方向】 【1、肉身成圣，一力破万法。2、法系通神，修炼元素异能"
           },
           {
-            "title": "列车求生：等级无上限我选被动技",
-            "intro": "【列车求生】【无女主】【无系统】【无限流】【小队】 吴巍刚刚清醒，发现自己进入了所谓的死亡列车游戏。 列车每到一个站点，所有乘客必须下车，获取积分、装备、资源箱等等。 他们需要做的就是活下去。 吴巍抽"
+            "title": "公路求生，开局被踢出全女车队！",
+            "intro": "【公路求生+选择求生+解析天赋+全女驱逐+多女主】 “如果给你一辆载具，你需要再一下选择中选择一项，你会选择...” 　　“选项A：与一只成年脊奔旗鱼比赛游泳！” 　　“选项B：与一只B—121铁背熊"
+          },
+          {
+            "title": "全民公路求生：我开局一艘罗德岛",
+            "intro": "（明日方舟）（公路求生）（末世）（无敌流） 全民穿越公路求生世界，别人开局一辆车，陈炎武开局…… 不是哥们，什么叫你给我罗德岛本舰搬过来了？ 什么叫我开局抽到的物资都以吨为单位的？并且我刚开始就抽到了"
           }
         ],
         "top_risers": [
           {
-            "title": "极寒末世，邻居女总裁是重生者",
-            "change": "+10"
-          },
-          {
-            "title": "公路求生，开局被踢出全女车队！",
-            "change": "+9"
-          },
-          {
-            "title": "全民星际领主：开局觉醒帝皇模版",
+            "title": "序列：无限提取，我成了终极诡异",
             "change": "+8"
+          },
+          {
+            "title": "公寓求生：开局一只萝莉少女",
+            "change": "+7"
+          },
+          {
+            "title": "极寒末世，邻居女总裁是重生者",
+            "change": "+5"
           }
         ],
         "top_fallers": [
           {
-            "title": "一秒一颗子弹，我在末世无限火力",
-            "change": "-14"
-          },
-          {
-            "title": "公路求生我把破面包车炼成了仙宫",
-            "change": "-10"
-          },
-          {
-            "title": "求生游戏，我是唯一武者序列",
+            "title": "荒野求生：开局3大顶级天赋",
             "change": "-8"
+          },
+          {
+            "title": "说好木筏求生，你开星槎是什么鬼",
+            "change": "-6"
+          },
+          {
+            "title": "每晚八点，天上掉下个新世界",
+            "change": "-3"
           }
         ],
         "reads_growth": [
           {
             "title": "有丧尸请保持安静",
-            "growth": "+3.0万"
-          },
-          {
-            "title": "末世求生：本命奇物，磁悬浮列车",
-            "growth": "+1.1万"
+            "growth": "+3.1万"
           },
           {
             "title": "废土：从手搓子弹到机甲帝国",
-            "growth": "+1.0万"
+            "growth": "+1.2万"
+          },
+          {
+            "title": "公寓求生：开局一只萝莉少女",
+            "growth": "+1.2万"
           }
         ],
-        "summary": "新增3本上榜；3本掉出（《全民木屋求生：我开局匹配姐妹花》、《末世公路选择：开局吃完蟹黄堡！》、《列车求生：等级无上限我选被动技》）；《极寒末世，邻居女总裁是重生者》排名上升+10位；《有丧尸请保持安静》阅读量+3.0万。"
+        "summary": "新增4本上榜；4本掉出（《空岛求生，万倍增幅天赋》、《列车求生：开局选择肉身成圣》、《公路求生，开局被踢出全女车队！》、《全民公路求生：我开局一艘罗德岛》）；《序列：无限提取，我成了终极诡异》排名上升+8位；《有丧尸请保持安静》阅读量+3.1万。"
       },
       "books": [
         {
           "title": "全民末日：我能自选SSS级天赋",
           "author": "七月飞星",
-          "reads": "19.7万",
+          "reads": "18.7万",
           "intro": "【隐藏特权+开局无敌+无双割草+危机预告+全民求生】 2037年，末日游戏入侵了蓝星，顷刻间城市沦陷，秩序崩塌，无数人在这场浩劫中流离失所。 但苏玄却意外觉醒了金手指，得到了来自未来的危机预告，提醒他错过的各种重大机缘和死亡危机！ 别人还在末日中艰难起步挣扎时，苏玄开局就通过隐藏彩蛋解锁了唯一封弊者权限。 当其他人还在抱怨自己的天赋等级太低，高等天赋堪比中彩票时，苏玄却能在各种SSS级天赋中任意挑选！ 当其他人还在苦苦练级，获取资源时，苏玄从容启动十倍爆率特权，轻松取得旁人遥不可及的神话装备。 于是……危机四伏的末世里，苏玄闲庭信步，早已在不知不觉间登临了末日王座！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94dfb8e64210a0ef2f9746c1b7a47e7d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=Eeham9%2BtjcKdXkqewm5JrDuPaY0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94dfb8e64210a0ef2f9746c1b7a47e7d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=MbCHkHlXZjl4wsA3FfRb5KG25Mw%3D",
           "url": "https://fanqienovel.com/page/7695736623958330430",
           "keywords": [
-            "末世",
-            "无敌"
+            "无敌",
+            "末世"
           ]
         },
         {
           "title": "有丧尸请保持安静",
           "author": "心有浩然气",
-          "reads": "18.4万",
+          "reads": "21.5万",
           "intro": "【多部完本作品】【最高百万在读】周逸能在丧尸末世活下去，靠的不是枪，而是三句话：别开门、别回头、别信活人……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob5ee7f4d9f3a218d43e3730489eecfa5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=g1zxWtj17gsEj8ffVZmS2yx4BQQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob5ee7f4d9f3a218d43e3730489eecfa5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=PRsNJw67ztIK23K%2F32U0wQEtgOQ%3D",
           "url": "https://fanqienovel.com/page/7706821572236938302",
           "keywords": [
             "末世"
           ]
         },
         {
+          "title": "全民木屋求生：我开局匹配姐妹花",
+          "author": "棋行者",
+          "reads": "19.4万",
+          "intro": "【求生+爽文+多女主+不圣母+传说天赋+新设定】 【全民木屋求生开启，正在随机匹配初始室友】 “完了，我分到三个壮汉寝室，要累死了！” “谁运气好分到女生了，羡慕哭！” 陆舟看着眼前的大学校花戚清岚，以及穿着兔子睡衣的校花妹妹戚小桃。 不由得陷入沉思。 熟人开局，指挥权直接到手！ ...... 更逆天的是初始天赋抽取。 别人抽到白色普通、绿色稀有，在荒野苦苦挣扎。 陆舟开局觉醒全服唯一的金色传说天赋【天道酬勤】！ 只要专注行动就能觉醒进度条，而且技能永不倒退！ 【砍树】升到神级，随手一斧就能召唤巨斧虚影，一斧子砍一片森林的见过没有？ 【挖矿】升到神级，每次挖矿暴击万倍！挖出一颗铁锭，暴击万倍，直接变成一万颗！ 【拳法】升到神级，每次挥拳将引动天地感应，一拳轰杀顶级凶兽！ ...... 不仅如此，姐姐戚清岚觉醒史诗级近战枪术，妹妹戚小桃觉醒史诗级治疗神技。 三人组队，直接化身无敌永动机。 别人还在为了一口冷水拼命厮杀。 陆舟已经买空了商城，升级顶级堡垒，物资堆积成山。",
+          "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2od013fe69a7c35e83fad5737c37cae650~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=wCKmfF3AeRDVpBxPMQwOG11fF%2B0%3D",
+          "url": "https://fanqienovel.com/page/7695328622462110744",
+          "keywords": [
+            "无敌"
+          ]
+        },
+        {
           "title": "末日首长：开局接管一座县城",
           "author": "行雾海",
-          "reads": "18.3万",
+          "reads": "16.1万",
           "intro": "【末世+杀伐果断+无异能+收复全国+进军世界】 一场源自天外的流星雨，带来了席卷全球的生化病毒，人类文明的薪火摇摇欲坠。 就在所有人都陷入绝望的时候，一支钢铁洪流刺破黑暗，带来希望的曙光。 来不及悼念末世了，现在登场的是节制三百万海陆空三军，最高长官陆宴！ 我叫陆宴 从今天起，我将接管这里。 而文明的薪火，将从这里燎原星海！ 简介无力，请移步正文",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o295416656e8cf808d5c744933f2845fd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=bsLh1tNSgUtQl41n1YG9NkiLsOc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o295416656e8cf808d5c744933f2845fd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=FT%2BC3J1mCwDYg16uMHgnaq6iU1k%3D",
           "url": "https://fanqienovel.com/page/7504433474799946776",
           "keywords": [
             "异能",
@@ -535,15 +559,15 @@
         {
           "title": "末世求生，我有一家无敌酒店",
           "author": "香瓜贼甜",
-          "reads": "13.7万",
+          "reads": "14.4万",
           "intro": "【爽文、无敌、多女主、杀伐果断】 苏白身穿末世，激活无敌酒店系统。 只要有晶核，就能一直升级酒店。 于是，末世里唯一的净土出现了。 只要你有晶核，就能买到一切，无论是水、食物、入住酒店，甚至是觉醒异能，通通不是问题。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6e0dcada6ae2446897b5acfb5074fb67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=2vjwe3oNw0BAL67lOXDtzU6Zbfs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6e0dcada6ae2446897b5acfb5074fb67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=VUX5PapFjYwqYTawpDTtkd2OaSc%3D",
           "url": "https://fanqienovel.com/page/7703780229696736281",
           "keywords": [
+            "无敌",
             "异能",
             "系统",
-            "末世",
-            "无敌"
+            "末世"
           ]
         },
         {
@@ -551,7 +575,7 @@
           "author": "午夜幽幽",
           "reads": "12.4万",
           "intro": "【末日求生+公路+序列超凡+无女主+只杀不渡+系统+LOL技能装备海克斯+白鹤童子官将首序列】 血月降世，诡异横行 人类灭亡危机来临。 为了能够生存下去，所有人不得不在选择公路上迁移求生。 只要完成选择，就可以获得奖励。 食物、水源、超凡力量、神明的眷属！ 选择往往也伴随着死亡危机。 陈安在末世之中被病娇恶魔超凡者折磨！ 绝境之下系统激活，获得心之钢！ 与此同时选择降临！ 面对十万丧尸的生存选择，陈安顿时就笑了。 从此之后末世之中多出了一个狂人。 诡异？别跑！我先钢一下！ 序列超凡？别跑！让我钢一下！ 神明？神明也得钢！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o837ed423428e7db33c62f4cfaf6f4e78~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=N37ubcz0W%2BqqxLtd67lyO7Y%2BsxE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o837ed423428e7db33c62f4cfaf6f4e78~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=ZDKtr3ankfYtVTC2%2FVEoNPgqLpM%3D",
           "url": "https://fanqienovel.com/page/7703219533372214297",
           "keywords": [
             "系统",
@@ -561,9 +585,9 @@
         {
           "title": "废土：从手搓子弹到机甲帝国",
           "author": "公羊鱼",
-          "reads": "10.6万",
+          "reads": "11.8万",
           "intro": "【评分刚出，后面还会涨，前期经营为主，节奏适中，可耐心品尝】 人在水世界，刚穿五分钟。 原主刚被杀，催在在敲门。 欠五点船费，不给喂鲨鱼。 怎么办？在线等，急！ 叮，脑子里觉醒了【装备栏】，万物皆可化为规则奇物！ 装备奇物.染血的弹壳： 【染血的弹壳：一级弹复装率成功率直接100%，还能产出特殊功能子弹】 装备奇物·传承的工具书 【奇物·传承的工具书：掌握所有机械知识，让你成为最强机械师！】 装备奇物·残缺的机械之心 【残缺的机械之心：骚年，你想开机甲吗？】 当灾难再次降临，整个方舟面临灭顶之灾时。 叶流坐在私人机库，把最后一件终极晶核拍进槽位： “让我看看你的极限——给我装备整座工业母机！” 【装备成功！十二米暗金机甲“玄武·破界者”降临！】 去他的船费，从今天起，这废土世界，老子说了算！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaedfc41fce7596a1edbd132a63020776~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=J8vaJ0ayY%2BibkXTLMS3H5bghLXk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oaedfc41fce7596a1edbd132a63020776~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=wjKxeMOG%2FhYydqvpJgXGhfEbXa8%3D",
           "url": "https://fanqienovel.com/page/7707666284552408089",
           "keywords": [
             "废土"
@@ -572,38 +596,26 @@
         {
           "title": "逃亡列车：掠夺封印师",
           "author": "极光会Z先生",
-          "reads": "8.9万",
+          "reads": "9.8万",
           "intro": "【无CP】【列车求生】【半数据化】【无限流】【不圣母】【纯手工制作】【末世求生≠纯黑暗文，喜欢不问理由随意自相残杀的可以不用进入本书】 【主角没发育前有队友，发育后单飞】 蓝毁灭了，蓝星人类因为未知原因掉入各种求生世界，觉醒个人天赋，成为星际难民。 身为蓝星online二周目玩家，许一诺选择成为列车求生的一员。 每个停靠站台都是破碎的世界，他们需要找到能够延续生命下去的一切资源。 随时都有新世界诞生，也随时会有世界死亡。 拼尽全力活着吧！不择手段活着吧！生命的意义就是活着 我们只是一群失去家园的野犬，靠着逃亡列车在世间苟且偷生。 大家晚安！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of2d80bf9ec1bbda5d20a0cf587827d32~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=CsjOI0reK%2Fu%2FbQHYPUpwNeiEQdI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of2d80bf9ec1bbda5d20a0cf587827d32~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=DaOlHbBEFV5V4hpCoieXuTzt4YY%3D",
           "url": "https://fanqienovel.com/page/7699112034578746430",
           "keywords": [
-            "末世",
             "无限流",
             "无CP",
-            "星际"
+            "星际",
+            "末世"
           ]
         },
         {
           "title": "末世求生：本命奇物，磁悬浮列车",
           "author": "笑笑笑笑",
-          "reads": "8.7万",
+          "reads": "9.8万",
           "intro": "【末世末日求生+公路逃亡+系统+爽文+多女+诡异+超凡序列+无敌+不圣母+杀伐果断】 末世降临。 诡异世界和蓝星世界融合。 世界规则发生变化，有的人可以觉醒超凡职业，有的物品则会成为神奇的奇物等。 李野则是觉醒了唯一职业——超凡本命系统。 可以绑定一个奇物，随着奇物的成长而成长，还能直接共享奇物的能力。 他开局选择了自己驾驶的雷龙号——磁悬浮列车为本命奇物。 从此每个乘客、每个小时都能给他带来一点求生值。 而求生值，可以在本命商城购买奇物所需要的装备、或者给奇物快速升级。 更爽的是，奇物升级，就等于他的职业序列升级。 从此，他带着乘客们在末世一路前行。 而乘客们。 在车外，疯狂打怪收集各种物资的求生，回到车内，则是疯狂享受着各种美好人生。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o59de351798d620ada324d02c0a4a4eca~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=BcIlclY6ndMpPRJR%2Fdwea7vOOmQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o59de351798d620ada324d02c0a4a4eca~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=qlzhpam9nXs2bZ6qt6ngBTUIJbs%3D",
           "url": "https://fanqienovel.com/page/7699444254296263705",
           "keywords": [
-            "系统",
-            "末世",
-            "无敌"
-          ]
-        },
-        {
-          "title": "全民小区求生：我家成了美女窝",
-          "author": "余火未眠",
-          "reads": "8.2万",
-          "intro": "【小区求生】【不圣母】【末世】【微群像】【天赋】 一觉醒来，全球几十亿人穿越到全新的世界。 一起穿越的还有他们所居住的 小区。 业主不管老弱病残，都以楼为单位，每栋楼系统会选出一个楼长。 楼长被赋予三个权限，额外觉醒一个天赋、选择任务、查看本楼业主信息。 何从被选为星光小区7号楼楼长，对楼内业主有生杀大权。 【楼长何从，请选择今日任务】 【任务一：周六福从32楼天台跳下去。】 【任务二：夏言脱掉衣服，围着7号楼裸奔一圈。任务失败：抹杀】 【任务三：马德钟和顾青青进行五子棋博弈，胜者奖励，败者死亡。】 何从每天都要谨慎选择任务，努力不要暴露自己楼长的身份，因为一旦暴露，很有可能引来业主们的围攻……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o96a084fb839e709ec5d650da5a5e62c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=Ae0T0Hp%2B6OPboD9crwGjsm6ehMg%3D",
-          "url": "https://fanqienovel.com/page/7698912541010824254",
-          "keywords": [
+            "无敌",
             "系统",
             "末世"
           ]
@@ -611,195 +623,140 @@
         {
           "title": "公路求生：帝王开局，万倍返还！",
           "author": "南蛮悍匪卢",
-          "reads": "8.2万",
+          "reads": "8.6万",
           "intro": "【开局无敌+无限流+多女主+纯爽不压战力】 末日降临，全人类绑定载具开启公路求生。 每个人随机天赋觉醒！ 天赋，是这场公路求生游戏的通行证。 为觉醒顶级天赋，重生归来的林墨手持传国玉玺，直奔泰山，举行封禅仪式。 觉醒SSS级天赋：帝王！ 【天赋效果一：王之统御】 【天赋效果二：帝王战车】 【天赋效果三：佳丽三千】 【天赋效果四：受命于天，既寿永昌】 开局十倍体质，碾压全场！ 佳丽获得的奖励，万倍返还！！ 【返还：10000建材】 【返还：100000矿泉水】 【返还：10000斤大闸蟹】 林墨的求生之路，车上物资怎么根本花不完呀？ ……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a9e0845f27fc78332f1d13836c345af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411160&x-signature=Qz5NmflQUfwb3RJTiwrbV%2FrRMNI%3D",
+          "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o6a9e0845f27fc78332f1d13836c345af~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510123&x-signature=MR6udUMA9rotC8ZcRVOuDK3qFzE%3D",
           "url": "https://fanqienovel.com/page/7706767942490278937",
           "keywords": [
-            "重生",
             "无限流",
+            "重生",
             "无敌"
           ]
         },
         {
-          "title": "每晚八点，天上掉下个新世界",
-          "author": "何至七",
-          "reads": "7.5万",
-          "intro": "【公路求生+亡灵天灾+非无脑爽文+心狠手辣】 末日降临，全球食物蒸发，全民公路逃亡。 每晚八点，天上准时掉下个连接新世界的光门。 完成任务，便可得到各种奖励。 食物、装备、物资、甚至是超凡职业...... 那是活命物资的唯一来源，也是十死无生的绞肉场。 码字工林白被车队当炮灰扔进，却觉醒双重外挂： 天赋【万物强化】：不需要任何资源，只需等待时间，装备、座驾、技能、甚至自己的身体，皆可无限强化。 职业【死灵法师】：亡灵复苏，杀过的人统统跪在他脚下当兵！ 圣母拦路？宰了。 道德绑架求上车？ “活人不可信，还是死人好用。” 当别人为一瓶水拼命时，被他无限强化的骷髅军团已踏碎一辆又一辆车队。 从任人拿捏的拉车苦力，到令整条公路闻风丧胆的亡灵之主。 但真正的危机，来自于身后，那不停蔓延的灰雾深处。 终有一日，林白率亡灵大军，直面漫天灰雾。 “这么久了，我也想看看，号称触之即死的灰雾之中，究竟有什么！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob2f202abd33dc1a0483d9156d6a61fc2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=G0PMh2CLyLuVsjYzrRQuGwH8JdM%3D",
-          "url": "https://fanqienovel.com/page/7701600794168003609",
+          "title": "全民小区求生：我家成了美女窝",
+          "author": "余火未眠",
+          "reads": "8.4万",
+          "intro": "【小区求生】【不圣母】【末世】【微群像】【天赋】 一觉醒来，全球几十亿人穿越到全新的世界。 一起穿越的还有他们所居住的 小区。 业主不管老弱病残，都以楼为单位，每栋楼系统会选出一个楼长。 楼长被赋予三个权限，额外觉醒一个天赋、选择任务、查看本楼业主信息。 何从被选为星光小区7号楼楼长，对楼内业主有生杀大权。 【楼长何从，请选择今日任务】 【任务一：周六福从32楼天台跳下去。】 【任务二：夏言脱掉衣服，围着7号楼裸奔一圈。任务失败：抹杀】 【任务三：马德钟和顾青青进行五子棋博弈，胜者奖励，败者死亡。】 何从每天都要谨慎选择任务，努力不要暴露自己楼长的身份，因为一旦暴露，很有可能引来业主们的围攻……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o96a084fb839e709ec5d650da5a5e62c9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=s5FFFBfwNEqg3IqB8ASZGlCg4wA%3D",
+          "url": "https://fanqienovel.com/page/7698912541010824254",
           "keywords": [
-            "炮灰",
-            "天灾"
-          ]
-        },
-        {
-          "title": "空岛求生，万倍增幅天赋",
-          "author": "菜花羹",
-          "reads": "7.9万",
-          "intro": "【空岛求生】+【万倍】+【多女】 来到了一个因创世神梦乡而创造出来的空岛世界，主角陈云生觉醒万倍增幅天赋。 面包万倍量变增幅为1万个面包。 小麦种子包万倍质变增幅为亩产300万斤的小麦种子包。 铁剑质变增幅为超级铁剑，一看属性，锋利1万，坚固1万。 “这样子质变？” 有了万倍增幅天赋，这哪里是空岛求生？这分明是来开挂玩游戏",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oee26f36f188443e7e832f46d92846309~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=a61DhtV5vQJ2QI0t%2FetnR5pVf5E%3D",
-          "url": "https://fanqienovel.com/page/7701980019324636185",
-          "keywords": []
-        },
-        {
-          "title": "末日车队：我能指定怪物掉落",
-          "author": "皆缘",
-          "reads": "7.2万",
-          "intro": "评分刚出，后面会涨！！！【末日求生＋超凡序列+车队迁徙＋指定掉落＋合成进化＋杀伐果断】​“想留在车上，就下去当诱饵！”​灰雾笼罩世界，污染兽横行，人类只能跟着车队不断迁徙。 超凡者坐在车上，普通人却只能拿命开路。 方白由于得罪超凡者身边的狗，被推到了兽群的最前面。​侥幸活下来后，他发现，自己竟然能看见怪物的掉落列表。​【无掉落：95％】 【活性基因原液：0.1％】​更重要的是，掉什么，他能自己选！​别人杀十几只怪物，一件材料都没掉。 方白摸过尸体，拿走最稀有的那份。 凑齐材料，还能直接合成基因药剂、序列魔药和各种奇物，成功率百分之百！​于是，在别人耗费大代价求药剂师出手时，他已经喝下药剂，握紧了刚合成的匕首。​别人听见兽袭警报，恨不得躲进车底。 方白却望着雾里密密麻麻的兽影，笑了。​“往这边赶，有多少来多少！” 从此，方白开启了他成为末日之王的时代……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob87e1f1d0abe90d36517e335d8e4daaf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=SS8VmYE5CkSc6%2F6T%2BpIMiwHKg0E%3D",
-          "url": "https://fanqienovel.com/page/7695792117817281598",
-          "keywords": []
-        },
-        {
-          "title": "说好木筏求生，你开星槎是什么鬼",
-          "author": "江山公",
-          "reads": "7.2万",
-          "intro": "【全民海洋求生+无敌流+囤物资+主角三观正】 一觉醒来，全体人类进入海洋生存游戏，开局一条船，材料全靠海里捞。 这里有极端天气，也有深海巨兽，更有人与人之间无情的猎杀，每个人的目标就是尽可能的活下去。 一些幸运儿拥有特殊船只，比如风帆战舰，钢铁战舰，而李华发现自己的船竟然是一艘星槎，这下可爽了。 丰饶之力，小子！ 当其他玩家还在为生存发愁的时候，李华早就驾驶仙舟飞上星空，过上了天人的生活。 残破的星槎——豪华星槎——斗舰……仙舟！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8e5f4242670de14f626458e3c350af3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=xUSJftJ3p%2BYTF4u7JwJo89BJxo4%3D",
-          "url": "https://fanqienovel.com/page/7700865158771395609",
-          "keywords": [
-            "无敌"
-          ]
-        },
-        {
-          "title": "大秦重工：从百亿负债到星舰帝国",
-          "author": "七斤流年",
-          "reads": "7.1万",
-          "intro": "又名【星舰：从欠债百亿到大秦重工】 【从欠债百亿到未婚妻求我造星舰】 【我的九位未婚妻不是人】 【星舰】【战争】【机甲】【大秦军工】【巨舰巨炮】【卖星舰】【兽耳娘】 落魄贵族秦龙，从继承小秦制造厂，负债百亿造星舰，到建立最强星际军工企业“大秦重工”！ …… 您需要星舰嘛？您正在被您的邻居领主欺负嘛？您的领地遭到海盗袭击嘛？您的舰队需要保驾护航嘛？ 请选择您忠诚的伙伴大秦重工！ 各种舰种各种需求，大秦重工应有尽有！ 火力暴君的星际导弹舰。 拦截率100%的星际护卫舰。 性价比最高的星际驱逐舰。 能治疗火力不足恐惧症的星际重炮舰。 巨舰巨炮的星际战列舰让您的敌人知道什么叫做口径即正义！ 航母星舰的星际无人机群与星际战机将统治这片星海！ 更多舰种，敬请期待。 大秦重工照亮您的未来。 秦龙：战争的走向由我们大秦重工决定！ 对喽，我们也造星门！收点过路费不过分吧。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00d8dc3ea6c5e7d8f812a422efac4dbc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=94%2FaNQpp5BZeeD9bHGIjTyzIDxM%3D",
-          "url": "https://fanqienovel.com/page/7703075351710157849",
-          "keywords": [
-            "星际"
-          ]
-        },
-        {
-          "title": "列车求生：开局选择肉身成圣",
-          "author": "倚楼听风语",
-          "reads": "7万",
-          "intro": "列车求生降临，开局一辆列车，人人觉醒异能，闯副本，杀怪物。 秦浪发现，自己的队友竟全是极品美女。 【叮，神级选择系统已绑定，请宿主选择发展方向】 【1、肉身成圣，一力破万法。2、法系通神，修炼元素异能一日千里。】 秦浪：没别的意思，我只是单纯的想做一个简单粗暴的猛男……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1c2c5c19129504a1902caf142a2eed92~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=0S2RXKhGKNpAagq6%2F%2BE4Yl8KxP0%3D",
-          "url": "https://fanqienovel.com/page/7693389986506230809",
-          "keywords": [
-            "异能",
-            "系统"
-          ]
-        },
-        {
-          "title": "公路求生，开局被踢出全女车队！",
-          "author": "了瓜",
-          "reads": "7万",
-          "intro": "【公路求生+选择求生+解析天赋+全女驱逐+多女主】 “如果给你一辆载具，你需要再一下选择中选择一项，你会选择...” 　　“选项A：与一只成年脊奔旗鱼比赛游泳！” 　　“选项B：与一只B—121铁背熊战斗！” 　　“选项C：抛硬币—正面得到载具；背面—死！！！” 【解析中...】 　　【选项A的提示：脊奔旗鱼是萨摩大陆游速最快的普通鱼类，速度可以达到200公里每小时，起肉类有增强体质和御寒的功效！】 　　【选项B的提示：B—121铁背熊是在萨摩大陆中勉强达到序列9的生物，基础属性点不足50点不建议选择！】 　　【选项C的提示：硬币的材质是有萨摩大陆中的秘银硬币，硬币正反面质量有所区别，正面朝上的概率只有25%，谨慎选择！】 陈野获得载具，并且升级成豪华房车，还获得了一只几十斤中重的大鱼。 陈野在房车肆意的吃着火锅，睡着席梦思大床，而女人们寒风中瑟瑟发抖。 女人们跪在车外，“我们知道错了，让我上车吧！” 陈野淡淡道：“臣服于我！做我的...”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o62991ee7b7d13aab22773f7fc17918db~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=TDCj4XlLShwrmWjlfe3t0dHTp9o%3D",
-          "url": "https://fanqienovel.com/page/7706583105124961304",
-          "keywords": []
-        },
-        {
-          "title": "催眠横行的末世，只有我意志坚定",
-          "author": "月桂星兰",
-          "reads": "6.4万",
-          "intro": "【评分刚出，会涨】【末日】【变百】【克苏鲁】【升级】【多女主】【贴贴（？）】 穿越了。 好消息是，熟知剧情走向，开局拿到后期隐藏道具！ 坏消息是，是里游，还是克苏鲁世界观，到处都是精神判定…… 一不小心，就会被大姐姐打出结局结算。 除了熟知剧情，道具带来的的金手指就是…… 意志坚定？ 剧情BOSS的精神能力倒是没对自己生效……但是……如果被看出来的话？ 会死的吧，绝对会死吧？ 所以…… 假装服从，乘机收集资源、提炼属性、拼凑魔法词条…… 倒计时15天！ 等我攒够素材完成仪式，看咱怎么把这只恶趣味的萝莉BOSS绑起来，报复回来啊！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1403e248bd55982ee5f5a131aac77115~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=Y2kgmsY7BNhIDI6jAEcx13LXm14%3D",
-          "url": "https://fanqienovel.com/page/7701596232459766809",
-          "keywords": [
+            "系统",
             "末世"
           ]
         },
         {
           "title": "公寓求生：开局一只萝莉少女",
           "author": "炫异幻城",
-          "reads": "6.7万",
+          "reads": "7.9万",
           "intro": "【全民求生】【多女主】【末世】【副本】 【欢迎来到求生公寓，这里是不zuo就不能出去的房间。】 叶余：“？？？” 全民穿越无限公寓，每个门后都是未知的世界。 这里物资紧缺，走廊有怪物游荡，企图破坏你的房门。 所有玩家必须依靠自己的天赋和队友进门后探索提升自己的避难所。 可随着探索深入，叶余逐渐发现事情似乎和他想的不一样......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8f271d3bf27a2a2b60bee864648a7b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=lJa4KeuYCVrXuuIcAgXAP%2BYTuB4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8f271d3bf27a2a2b60bee864648a7b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=55ljQj2AnljK5LZVrJXUXV1HExk%3D",
           "url": "https://fanqienovel.com/page/7704737371111033918",
           "keywords": [
             "末世"
           ]
         },
         {
+          "title": "末日车队：我能指定怪物掉落",
+          "author": "皆缘",
+          "reads": "7.4万",
+          "intro": "评分刚出，后面会涨！！！【末日求生＋超凡序列+车队迁徙＋指定掉落＋合成进化＋杀伐果断】​“想留在车上，就下去当诱饵！”​灰雾笼罩世界，污染兽横行，人类只能跟着车队不断迁徙。 超凡者坐在车上，普通人却只能拿命开路。 方白由于得罪超凡者身边的狗，被推到了兽群的最前面。​侥幸活下来后，他发现，自己竟然能看见怪物的掉落列表。​【无掉落：95％】 【活性基因原液：0.1％】​更重要的是，掉什么，他能自己选！​别人杀十几只怪物，一件材料都没掉。 方白摸过尸体，拿走最稀有的那份。 凑齐材料，还能直接合成基因药剂、序列魔药和各种奇物，成功率百分之百！​于是，在别人耗费大代价求药剂师出手时，他已经喝下药剂，握紧了刚合成的匕首。​别人听见兽袭警报，恨不得躲进车底。 方白却望着雾里密密麻麻的兽影，笑了。​“往这边赶，有多少来多少！” 从此，方白开启了他成为末日之王的时代……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob87e1f1d0abe90d36517e335d8e4daaf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=p%2BD1EBtKS%2FPcOMujKcvtS7osRZU%3D",
+          "url": "https://fanqienovel.com/page/7695792117817281598",
+          "keywords": []
+        },
+        {
+          "title": "每晚八点，天上掉下个新世界",
+          "author": "何至七",
+          "reads": "7.4万",
+          "intro": "【公路求生+亡灵天灾+非无脑爽文+心狠手辣】 末日降临，全球食物蒸发，全民公路逃亡。 每晚八点，天上准时掉下个连接新世界的光门。 完成任务，便可得到各种奖励。 食物、装备、物资、甚至是超凡职业...... 那是活命物资的唯一来源，也是十死无生的绞肉场。 码字工林白被车队当炮灰扔进，却觉醒双重外挂： 天赋【万物强化】：不需要任何资源，只需等待时间，装备、座驾、技能、甚至自己的身体，皆可无限强化。 职业【死灵法师】：亡灵复苏，杀过的人统统跪在他脚下当兵！ 圣母拦路？宰了。 道德绑架求上车？ “活人不可信，还是死人好用。” 当别人为一瓶水拼命时，被他无限强化的骷髅军团已踏碎一辆又一辆车队。 从任人拿捏的拉车苦力，到令整条公路闻风丧胆的亡灵之主。 但真正的危机，来自于身后，那不停蔓延的灰雾深处。 终有一日，林白率亡灵大军，直面漫天灰雾。 “这么久了，我也想看看，号称触之即死的灰雾之中，究竟有什么！”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob2f202abd33dc1a0483d9156d6a61fc2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=dkIDV7Uk9qJB%2Bc7Dl7tiQKYM80s%3D",
+          "url": "https://fanqienovel.com/page/7701600794168003609",
+          "keywords": [
+            "天灾",
+            "炮灰"
+          ]
+        },
+        {
           "title": "极寒末世，邻居女总裁是重生者",
           "author": "A我爱吃鱼香肉丝",
-          "reads": "6.5万",
+          "reads": "7.4万",
           "intro": "【非ai，纯手搓，末世，异能，杀伐果断，前期微苟中期无敌 】 　　苏然发现对门的邻居女总裁最近很不对劲，平时堪称工作狂的宋晚清居然连着请了好几天假，而且连夜装修，囤积了大量食物和物资…… 　　就在他猜测宋晚清难不成是重生者的时候，耳边忽然响起一道声音： 　　【恭喜宿主发现第一位重生者，成功解锁天命之子对抗系统】 　　开局系统奖励一万立方米储物空间。 　　为了能在末世爆发前打乱宋晚清的计划，阻止其为末世做准备，苏然举报宋晚清半夜违规施工，获得S级顶级末日安全屋一键模块改造。 　　举报宋晚清违规安装摄像头，获得全小区电子眼最高权限和超文明天蛛侦察仪。 把外出锻炼身体的宋晚清锁在楼道当中整整一天，获得人类极限身体。 　　靠着薅邻居女总裁的羊毛，苏然成功在末世来临之前获得了堡垒一般的安全屋以及海量物资…… 　　实力也水涨船高。 　　一周之后，末世如约而至。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o04880d9ddfcd01a2cd01b17f628a96f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411164&x-signature=Y4xcN%2BNvckunbrQtmuNKaifmyI4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o04880d9ddfcd01a2cd01b17f628a96f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=tKMwV1fJYEOpGYErsnFVhO1NT60%3D",
           "url": "https://fanqienovel.com/page/7703973276032175128",
           "keywords": [
-            "异能",
-            "重生",
-            "系统",
-            "末世",
             "空间",
-            "无敌"
-          ]
-        },
-        {
-          "title": "全民星际领主：开局觉醒帝皇模版",
-          "author": "户29647638",
-          "reads": "6.4万",
-          "intro": "【战锤文+全民领主+星际高考+无限爆兵+钢铁洪流+无敌横推】 全民星际开拓时代，陈野开局抽中公认最弱的F级原始人族，却觉醒千亿分之一的唯一彩色神话天赋【战锤人类帝皇】！ 全校嘲笑：人族体魄孱弱，忠诚度拉满有什么用？天生只能挖矿种田的后勤命！ 更有世家大少暗中阻击，在星际高考中改动航道，将陈野的空投舱直接投放到危机四伏的【73号辐射禁区】！ 酸雨漫天，百万异虫围城！ 就在所有人以为陈野必败无疑时，【帝皇面板】正式激活，领地科技树全面替换为第四十千年泰拉制式！ 主考官紧急开启跨星域投影，准备前往禁区救援。 下一刻，画面曝光，举世皆惊！ 说好的人族孱弱不堪呢？那群顶着酸雨、抡着工兵铲把三阶巨虫轰飞的防毒面具兵团是什么鬼？！ 说好的必败绝境呢？那位身穿动力装甲、一剑劈开虫潮的银发战斗修女又是谁？！ 当黄金王座降临，身穿黄金甲的禁军卫队、三米高的基因原体、百万星际战士列阵星空时，万族领主彻底懵了： “疯了吧！管这叫F级最弱人族？这分明是星海霸主！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o257a5ef558db745dd380929b92ebd777~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=cHs%2FzkRhW3F7G2hnvcTK9SfMUhA%3D",
-          "url": "https://fanqienovel.com/page/7703410426888850494",
-          "keywords": [
-            "种田",
+            "重生",
+            "总裁",
             "无敌",
-            "星际"
-          ]
-        },
-        {
-          "title": "荒野求生：开局3大顶级天赋",
-          "author": "哈士奇家的猫",
-          "reads": "6.3万",
-          "intro": "【全民求生+多女主+神级天赋+庇护所升级+不圣母】 全世界人类投放荒原求生！ 木屋是唯一庇护所，地址随机分配。 林川开局直接爆出三大顶级天赋： S 级洞察之眼，遍地宝箱尽收眼底！ S级主奴契约，签下契约，女神归我所有! A级干饭之王，每天刷新顶级美食！ 别人还在啃干面包，我吃上了澳洲龙虾、佛跳墙； 别人为一口水拼命厮杀，我矿泉水多得能洗澡； 别人蜷缩木屋瑟瑟发抖，我住花园洋房享受人生； 别人孤立无援苦苦挣扎，我身边女神相伴。 这残酷的求生世界，由我主宰！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o257e9eaf1434a170d1568289c8492256~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=IM6HEo7uKdQJumb47rQ8UxNnnwI%3D",
-          "url": "https://fanqienovel.com/page/7700530032237628441",
-          "keywords": [
-            "美食"
-          ]
-        },
-        {
-          "title": "末世迁徙：每人每天给我一金币",
-          "author": "万年食铁兽",
-          "reads": "6.3万",
-          "intro": "【迁徙+序列+诡异+变异兽+天灾+逃亡】 　　 　　末世降临，全球爆发地震，海啸，台风各种灾难，人类秩序崩坏。 　　各种诡异，变异兽，凭空出现，追杀人类，人们只有不断迁徙才能活下去。 　　世界变得陌生，只有进入公路上出现的光幕副本，完成里面的任务，才能获得物资。 　　林渊穿越而来，绑定末世系统。 　　什么？每天根据所在势力人数结算金币。 　　还可以用金币升级序列品质和等阶？甚至是食物，载具，武器？ 　　新手大礼包开出序列药剂，激活S级吞噬序列？ 　　S级不够强，直接升级到SSS级噬神序列！ 　　【噬神序列：击杀其他超凡者，可以吞噬对方序列！】 　　你的序列就是我的序列，我的序列还是我的序列。 　　A级岩石序列，A级维修师序列，统统拿来吧你。 　　A级太低，升级序列品质，变成S级机械师序列！ 　　......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o35efed3de35c3684de88bee5418d75f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=1DK4kIyuTgeFCj2OGwLhVD2MxWM%3D",
-          "url": "https://fanqienovel.com/page/7703839197118860312",
-          "keywords": [
-            "系统",
-            "末世",
-            "天灾"
+            "异能",
+            "系统"
           ]
         },
         {
           "title": "序列：无限提取，我成了终极诡异",
           "author": "抱走二师姐",
-          "reads": "7万",
+          "reads": "7.3万",
           "intro": "【末世诡异+公路求生+提取序列+代价修改+古法手搓+诡器+多女。】 　　全球诡异降临，人类无法抵抗为了求生，不得已组成一支支车队踏上不断迁移的路程。在此过程，人类纷纷觉醒序列成为强大的超凡者。 　　李阳，身穿诡异复苏世界存活满一年，成功觉醒序列：提取，可无限提取各种序列，甚至就连诡异之力也能提取。 　　车队遭遇血族诡异袭击。 　　开局提取队友逆天序列：代价修改。可修改一切负面代价。 　　【序列：血之亲王。（诡异类序列）（代价：惧光，怕银，融合后，每日必须吸食10000毫升血液，否则会进入虚弱）。】 　　【修改代价：每日必须呼吸一次。】 　　【修改代价：忠诚。】 　　【诡器：深渊魔眼。代价：时效结束后，视力永久损伤且失去光明十天。】 　　【修改代价：使用必须呼吸一次。】 　　【提取序列：雷电法王。】 　　【提取序列：禁忌空间。】 　　【提取序列：时间领主。】 　　每融合一种新的序列，数值就会增加，当别人还在苦苦迁移求生之时，他早已身具万千序列，化身为最大的诡异。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o95c6efad2abdceee15a496decca14b0a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=0uZqVH20f32Dvr43d4NQ0Ej223I%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o95c6efad2abdceee15a496decca14b0a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=7gXKi8QwY7hwdpBG4bV3Sn9nfZM%3D",
           "url": "https://fanqienovel.com/page/7706732534222031897",
           "keywords": [
-            "末世",
-            "空间"
+            "空间",
+            "末世"
           ]
         },
         {
-          "title": "一秒一颗子弹，我在末世无限火力",
-          "author": "小诡在人间",
-          "reads": "8万",
-          "intro": "【全民求生】+【序列魔药】+【无敌流】+【杀伐果断】+【多女主】+【文明重建】+【随心配】 顾灿打死都想不到，自己打个车的工夫，一睁眼就被丢进了公路求生游戏。 别人开局一辆坦克、一架飞机，最不济也是辆五菱宏光。 他呢？ 两条腿儿，外加兜里一把六发弹容的小破手枪。 好在天无绝人之路，击杀第一头丧尸后，【杀戮就变强系统】成功绑定！ 第一杀，词条【子弹工厂】：每秒白嫖一颗通用子弹，任何枪械都可用！！ 第十杀，词条【电表倒转】：所有面板消耗双倍返还！打一枪回两颗子弹，掉一滴血涨回两滴血，被爆头了都能原地满血复活！ 第一百杀，词条…… 第一千杀，词条…… 第一万杀，词条…… 从此顾灿在死亡公路上横着走。 别人躲着腐尸跑，他扛着喷子往上冲。 别人攒十天物资不敢花，他拿纯净水换魔药材料当零嘴吃。 一路上顺手捡了个呆萌女大学生当欧皇吉祥物，收了个黑心女骗子当跑腿小弟，又拐了个高冷女教师当车队管家。 清纯学生妹、长腿御姐、猫耳娘、蛇尾娘、魅魔姐姐、精灵弓箭手……全都排着队往他载具上挤。 身后白雾追着撵，前头超凡怪物堵着路，顾灿叼着烟，拎着枪，一脚油门踩到底。 “别问，问就是无限火力，问就是随心配！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o50b3ffd6ab4c2107c4bd4e05f93cf3a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=KnEE7dVAAXtu5PBThD1edpzzTvQ%3D",
-          "url": "https://fanqienovel.com/page/7705286524186676249",
+          "title": "大秦重工：从百亿负债到星舰帝国",
+          "author": "七斤流年",
+          "reads": "7万",
+          "intro": "又名【星舰：从欠债百亿到大秦重工】 【从欠债百亿到未婚妻求我造星舰】 【我的九位未婚妻不是人】 【星舰】【战争】【机甲】【大秦军工】【巨舰巨炮】【卖星舰】【兽耳娘】 落魄贵族秦龙，从继承小秦制造厂，负债百亿造星舰，到建立最强星际军工企业“大秦重工”！ …… 您需要星舰嘛？您正在被您的邻居领主欺负嘛？您的领地遭到海盗袭击嘛？您的舰队需要保驾护航嘛？ 请选择您忠诚的伙伴大秦重工！ 各种舰种各种需求，大秦重工应有尽有！ 火力暴君的星际导弹舰。 拦截率100%的星际护卫舰。 性价比最高的星际驱逐舰。 能治疗火力不足恐惧症的星际重炮舰。 巨舰巨炮的星际战列舰让您的敌人知道什么叫做口径即正义！ 航母星舰的星际无人机群与星际战机将统治这片星海！ 更多舰种，敬请期待。 大秦重工照亮您的未来。 秦龙：战争的走向由我们大秦重工决定！ 对喽，我们也造星门！收点过路费不过分吧。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00d8dc3ea6c5e7d8f812a422efac4dbc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=wZVwkDN8pL6Ctam97bdbSmkFigo%3D",
+          "url": "https://fanqienovel.com/page/7703075351710157849",
           "keywords": [
-            "系统",
-            "末世",
+            "星际"
+          ]
+        },
+        {
+          "title": "全民星际领主：开局觉醒帝皇模版",
+          "author": "户29647638",
+          "reads": "6.9万",
+          "intro": "【战锤文+全民领主+星际高考+无限爆兵+钢铁洪流+无敌横推】 全民星际开拓时代，陈野开局抽中公认最弱的F级原始人族，却觉醒千亿分之一的唯一彩色神话天赋【战锤人类帝皇】！ 全校嘲笑：人族体魄孱弱，忠诚度拉满有什么用？天生只能挖矿种田的后勤命！ 更有世家大少暗中阻击，在星际高考中改动航道，将陈野的空投舱直接投放到危机四伏的【73号辐射禁区】！ 酸雨漫天，百万异虫围城！ 就在所有人以为陈野必败无疑时，【帝皇面板】正式激活，领地科技树全面替换为第四十千年泰拉制式！ 主考官紧急开启跨星域投影，准备前往禁区救援。 下一刻，画面曝光，举世皆惊！ 说好的人族孱弱不堪呢？那群顶着酸雨、抡着工兵铲把三阶巨虫轰飞的防毒面具兵团是什么鬼？！ 说好的必败绝境呢？那位身穿动力装甲、一剑劈开虫潮的银发战斗修女又是谁？！ 当黄金王座降临，身穿黄金甲的禁军卫队、三米高的基因原体、百万星际战士列阵星空时，万族领主彻底懵了： “疯了吧！管这叫F级最弱人族？这分明是星海霸主！”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o257a5ef558db745dd380929b92ebd777~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=TVCF4Om3jHc7FhpWL9tSV1XSYSM%3D",
+          "url": "https://fanqienovel.com/page/7703410426888850494",
+          "keywords": [
+            "无敌",
+            "星际",
+            "种田"
+          ]
+        },
+        {
+          "title": "催眠横行的末世，只有我意志坚定",
+          "author": "月桂星兰",
+          "reads": "6.2万",
+          "intro": "【评分刚出，会涨】【末日】【变百】【克苏鲁】【升级】【多女主】【贴贴（？）】 穿越了。 好消息是，熟知剧情走向，开局拿到后期隐藏道具！ 坏消息是，是里游，还是克苏鲁世界观，到处都是精神判定…… 一不小心，就会被大姐姐打出结局结算。 除了熟知剧情，道具带来的的金手指就是…… 意志坚定？ 剧情BOSS的精神能力倒是没对自己生效……但是……如果被看出来的话？ 会死的吧，绝对会死吧？ 所以…… 假装服从，乘机收集资源、提炼属性、拼凑魔法词条…… 倒计时15天！ 等我攒够素材完成仪式，看咱怎么把这只恶趣味的萝莉BOSS绑起来，报复回来啊！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1403e248bd55982ee5f5a131aac77115~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=BThG%2BcJ39qpyOGeKfa7hs0IrDNM%3D",
+          "url": "https://fanqienovel.com/page/7701596232459766809",
+          "keywords": [
+            "末世"
+          ]
+        },
+        {
+          "title": "说好木筏求生，你开星槎是什么鬼",
+          "author": "江山公",
+          "reads": "6.6万",
+          "intro": "【全民海洋求生+无敌流+囤物资+主角三观正】 一觉醒来，全体人类进入海洋生存游戏，开局一条船，材料全靠海里捞。 这里有极端天气，也有深海巨兽，更有人与人之间无情的猎杀，每个人的目标就是尽可能的活下去。 一些幸运儿拥有特殊船只，比如风帆战舰，钢铁战舰，而李华发现自己的船竟然是一艘星槎，这下可爽了。 丰饶之力，小子！ 当其他玩家还在为生存发愁的时候，李华早就驾驶仙舟飞上星空，过上了天人的生活。 残破的星槎——豪华星槎——斗舰……仙舟！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8e5f4242670de14f626458e3c350af3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510126&x-signature=jyUI7vRAS6FEckm6Q%2FsAAn7YDG8%3D",
+          "url": "https://fanqienovel.com/page/7700865158771395609",
+          "keywords": [
             "无敌"
           ]
         },
         {
           "title": "末日序列：我觉醒造物者序列",
           "author": "天下小白",
-          "reads": "6.1万",
+          "reads": "6.5万",
           "intro": "末世+多女主+明星+车队求生+序列途径+诡异降临+无系统 黑雾血月，末世降临，黑雾吞噬城市，各种诡异现世，异兽横行！ 人类觉醒序列，在末世中带领车队一路逃生。 苏泽觉醒造物者序列，只要材料足够，可造万物！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc3cf2555d42094e89392b8d537675c25~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=Dvc%2BNPIUMgIhL41cUj3J2QWYv5w%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc3cf2555d42094e89392b8d537675c25~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=S2VWRAcMbV4oLcHSGH25JX86e%2Bc%3D",
           "url": "https://fanqienovel.com/page/7699787104426920984",
           "keywords": [
             "系统",
@@ -807,48 +764,107 @@
           ]
         },
         {
+          "title": "一秒一颗子弹，我在末世无限火力",
+          "author": "小诡在人间",
+          "reads": "7.7万",
+          "intro": "【全民求生】+【序列魔药】+【无敌流】+【杀伐果断】+【多女主】+【文明重建】+【随心配】 顾灿打死都想不到，自己打个车的工夫，一睁眼就被丢进了公路求生游戏。 别人开局一辆坦克、一架飞机，最不济也是辆五菱宏光。 他呢？ 两条腿儿，外加兜里一把六发弹容的小破手枪。 好在天无绝人之路，击杀第一头丧尸后，【杀戮就变强系统】成功绑定！ 第一杀，词条【子弹工厂】：每秒白嫖一颗通用子弹，任何枪械都可用！！ 第十杀，词条【电表倒转】：所有面板消耗双倍返还！打一枪回两颗子弹，掉一滴血涨回两滴血，被爆头了都能原地满血复活！ 第一百杀，词条…… 第一千杀，词条…… 第一万杀，词条…… 从此顾灿在死亡公路上横着走。 别人躲着腐尸跑，他扛着喷子往上冲。 别人攒十天物资不敢花，他拿纯净水换魔药材料当零嘴吃。 一路上顺手捡了个呆萌女大学生当欧皇吉祥物，收了个黑心女骗子当跑腿小弟，又拐了个高冷女教师当车队管家。 清纯学生妹、长腿御姐、猫耳娘、蛇尾娘、魅魔姐姐、精灵弓箭手……全都排着队往他载具上挤。 身后白雾追着撵，前头超凡怪物堵着路，顾灿叼着烟，拎着枪，一脚油门踩到底。 “别问，问就是无限火力，问就是随心配！”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o50b3ffd6ab4c2107c4bd4e05f93cf3a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=p2hdkKm%2Fze%2B68sUHWnQsMnrBPlc%3D",
+          "url": "https://fanqienovel.com/page/7705286524186676249",
+          "keywords": [
+            "无敌",
+            "系统",
+            "末世"
+          ]
+        },
+        {
           "title": "序列车队：我嚣张一点怎么了？",
           "author": "明昭家",
-          "reads": "6.6万",
+          "reads": "6.8万",
           "intro": "公路求生！末日诡异！序列超凡！无限升级！ 陈宇本来是一个二十一世纪的“三好”青年，没想到一觉醒来充满诡异的星球！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofb5e96c4d1797c0e68dd2e818ef26a38~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=Wgveebsv6GtYtQ1e8PZpL1XLwks%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofb5e96c4d1797c0e68dd2e818ef26a38~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=VGd706ZEjpPrOZ0VPJiZaMk%2BAWc%3D",
           "url": "https://fanqienovel.com/page/7694983192175971390",
           "keywords": []
         },
         {
+          "title": "永夜：从一缕野火肝成旧日支配者",
+          "author": "狗头大碑",
+          "reads": "6万",
+          "intro": "【克苏鲁＋设定世界观新颖＋永夜末世+伪人规则怪谈+神火庇护+杀伐果断+非人主角。无CP】 PS：评分刚出，后期会慢慢涨！ 太阳熄灭，电力断绝，世界坠入极寒的无尽永夜那天，规则变了： 第一，永远不要离开火光超过三小时。 第二，永远不要轻易答应门外“熟人”进入火光的请求，因为你不知道祂是不是伪人。 第三，如果看见荒野里的野生火苗突然闪烁，请立刻逃跑。 沈炼穿越了。 好消息：他不用遵守这些规则。 坏消息：他就是那簇随时会熄灭的野生火苗！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1398b8cd98726f6d09d28955c3bc7aeb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=iMm0cQecT4Gx5QndDEv00uGlBmg%3D",
+          "url": "https://fanqienovel.com/page/7709134435093842968",
+          "keywords": [
+            "无CP",
+            "末世"
+          ]
+        },
+        {
+          "title": "末世迁徙：每人每天给我一金币",
+          "author": "万年食铁兽",
+          "reads": "6万",
+          "intro": "【迁徙+序列+诡异+变异兽+天灾+逃亡】 　　 　　末世降临，全球爆发地震，海啸，台风各种灾难，人类秩序崩坏。 　　各种诡异，变异兽，凭空出现，追杀人类，人们只有不断迁徙才能活下去。 　　世界变得陌生，只有进入公路上出现的光幕副本，完成里面的任务，才能获得物资。 　　林渊穿越而来，绑定末世系统。 　　什么？每天根据所在势力人数结算金币。 　　还可以用金币升级序列品质和等阶？甚至是食物，载具，武器？ 　　新手大礼包开出序列药剂，激活S级吞噬序列？ 　　S级不够强，直接升级到SSS级噬神序列！ 　　【噬神序列：击杀其他超凡者，可以吞噬对方序列！】 　　你的序列就是我的序列，我的序列还是我的序列。 　　A级岩石序列，A级维修师序列，统统拿来吧你。 　　A级太低，升级序列品质，变成S级机械师序列！ 　　......",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o35efed3de35c3684de88bee5418d75f7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=on3pXBrjCszV84dABUfIl4KL%2FgU%3D",
+          "url": "https://fanqienovel.com/page/7703839197118860312",
+          "keywords": [
+            "天灾",
+            "系统",
+            "末世"
+          ]
+        },
+        {
           "title": "公路求生我把破面包车炼成了仙宫",
           "author": "白洛大人",
-          "reads": "8.1万",
+          "reads": "8.8万",
           "intro": "【全民公路求生+炼化万物属性+唯一修仙+升级爽＋单女主】 全民公路求生，每人一个载具天赋。 周野绑定破面包车，觉醒唯一隐藏天赋——万物炼化！ 沼泽巨蟹的坚固，炼入车壳！ 断尾沼蜥的自愈，炼入外身！ 空间石炼入车厢，十几平方米化作百亩洞天！ 灵脉炼入能源，破发动机从此吞吐天地灵气！ 仙剑炼入武器模块，抬手便是万剑齐发！ 妖兽血脉、天材地宝、神兵法宝、洞天福地……世间万物，只要拥有特殊属性，统统都能炼进车里！ 别人的车辆只能选择极速、武装、堡垒、家园其中一条路线，周野却开启唯一仙道型，四条路线效果全部翻倍！ 从破面包车，到浮空堡垒、御空仙车、征天战舰，最终化作横渡诸天的无上仙宫！ …… 无人知道，觉醒SSS级天赋“全域适应”的沈清霜，其实是一名重生者。 上一世，她凭借全域适应建立顶级车队，却被最信任的同伴出卖，最终葬身兽潮。 重回游戏开始的第一天，她带着前世记忆抢机缘、寻仇人，却发现出生点出现了一个上一世从未存在的男人。 那个开着破面包车的周野，竟然抢走了本该属于我的区域第一。 “周野，你究竟是谁？” “为什么？为什么你总是比我快一步？！明明我才是重生者啊！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob04dba9e7b7166bf9b5be4606f35d672~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=M7sWPhrELOZQGloBqbYNc89hcxA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob04dba9e7b7166bf9b5be4606f35d672~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=t8bUUEQGP6jDUotAv0zv0WfjceQ%3D",
           "url": "https://fanqienovel.com/page/7696785493517683737",
           "keywords": [
-            "重生",
             "空间",
+            "重生",
             "修仙"
           ]
         },
         {
           "title": "求生游戏，我是唯一武者序列",
           "author": "鬼城崽儿",
-          "reads": "7.7万",
+          "reads": "8.7万",
           "intro": "已经穿越到古代高武的沈砚，万万没想到他等了十几年的金手在18岁时来了。当晚他被拉入求生游戏，杀狗妖、斩妖树。获取求生点在系统商城购买洗髓丹提升武道潜力，再回到大周皇朝美美的当万人追捧的武道天骄。“在求生游戏里我是带队大佬，在大周皇朝我沈砚就是横推一切的武道天骄。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0ec8192b599c0b7548f74bcce3a2ff73~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=l669xUdIK5PlkmrhgsnOsO6jlPc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0ec8192b599c0b7548f74bcce3a2ff73~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=9cBgC7CQ6lerp87JCNytMtfzGjs%3D",
           "url": "https://fanqienovel.com/page/7696117001504164888",
           "keywords": [
             "系统"
           ]
         },
         {
-          "title": "全民公路求生：我开局一艘罗德岛",
-          "author": "风起弹剑雨过濯缨",
-          "reads": "4.5万",
-          "intro": "（明日方舟）（公路求生）（末世）（无敌流） 全民穿越公路求生世界，别人开局一辆车，陈炎武开局…… 不是哥们，什么叫你给我罗德岛本舰搬过来了？ 什么叫我开局抽到的物资都以吨为单位的？并且我刚开始就抽到了令姐？ 罗德岛之后还可以升级成大型移动城市？还有泰拉文明和前文明的科技？！ 666，那还说啥了兄弟，求生游戏是吧，罗德岛的甲板好像有点脏了啊。 当其他人还在为活下去发愁的时候，罗德岛已经成为了这片大地上唯一的一座移动城市。 求生游戏的怪物：“唏……可以和解吗？” 陈炎武：“此时此刻？你莫不是在说笑吧？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9472f6e02716307a13490f7088f407a6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797411168&x-signature=HjWlGx73Db3FRy%2B4o8K4HofEi%2F0%3D",
-          "url": "https://fanqienovel.com/page/7672445562536332313",
+          "title": "序列求生：我能修改题目内容！",
+          "author": "丘比特射死你",
+          "reads": "5.6万",
+          "intro": "末世降临，诡异入侵，活着的人踏上公路，进入大逃亡时代。 人类只有通过答题获得资源与超凡，才能活下去。 苏成获得了修改能力，修改题目，修改奖励，修改游戏规则和禁忌物…… 不过，真的这么简单吗？ 来自未知存在的注视，无处不在的危险，几乎必死的选择和无法动摇的规则。 即便手握作弊级金手指，苏成依旧只能步步为营，携手伙伴才能活下去…… “欢迎来到末世游戏……”",
+          "cover": "//p1-tt.byteimg.com/origin/novel-static/5cb03bd354145bc7815a5e09d4b15cfc",
+          "url": "https://fanqienovel.com/page/7691722005057391640",
           "keywords": [
-            "末世",
-            "无敌"
+            "末世"
+          ]
+        },
+        {
+          "title": "无限求生：开局一根棍，杀穿诸天",
+          "author": "饮山海",
+          "reads": "5.6万",
+          "intro": "【评分刚出，后面会涨】【纯手搓】【无限】【求生】【爽叠】【杀伐果断不降智】 蓝星人类进入无限求生世界–归零！ 关卡无限！怪物无限！危机无限！ 每一关都是一场全民求生大考验！ 通关之后，方可享受短暂极乐！ 周全开局觉醒神鬼交易技能，获取可以无限叠加攻击力的棍子！ 杀1怪！涨1攻击！ 一棍杀穿诸天之路就此开启！ 周全：天胡开局，从第1关就开始爽叠！ 无限求生（×)无限游乐（✓） 丧尸世界如同日常度假！ 极寒末世如同冰雪大世界！ 悬崖绝境如同游乐园！ 周全：什么？还有恐怖鬼魂？贞子能接我几棍！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o767539ede8d84ad165e6c616cd303b2f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=gddPgShYkM3osqG691pundDl4co%3D",
+          "url": "https://fanqienovel.com/page/7704507347971869720",
+          "keywords": [
+            "末世"
+          ]
+        },
+        {
+          "title": "荒野求生：开局3大顶级天赋",
+          "author": "哈士奇家的猫",
+          "reads": "5.6万",
+          "intro": "【全民求生+多女主+神级天赋+庇护所升级+不圣母】 全世界人类投放荒原求生！ 木屋是唯一庇护所，地址随机分配。 林川开局直接爆出三大顶级天赋： S 级洞察之眼，遍地宝箱尽收眼底！ S级主奴契约，签下契约，女神归我所有! A级干饭之王，每天刷新顶级美食！ 别人还在啃干面包，我吃上了澳洲龙虾、佛跳墙； 别人为一口水拼命厮杀，我矿泉水多得能洗澡； 别人蜷缩木屋瑟瑟发抖，我住花园洋房享受人生； 别人孤立无援苦苦挣扎，我身边女神相伴。 这残酷的求生世界，由我主宰！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o257e9eaf1434a170d1568289c8492256~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797510131&x-signature=mTwJSDme98DL3kaiSleqOcNjtj4%3D",
+          "url": "https://fanqienovel.com/page/7700530032237628441",
+          "keywords": [
+            "美食"
           ]
         }
       ]
