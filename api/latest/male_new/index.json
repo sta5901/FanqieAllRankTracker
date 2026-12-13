@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-12",
-  "prev_date": "2026-12-11",
+  "date": "2026-12-13",
+  "prev_date": "2026-12-12",
   "types": [
     {
       "type": "all",
       "url": "api/latest/male_new/all.json",
       "category_count": 19,
-      "book_count": 552
+      "book_count": 551
     },
     {
       "type": "西方奇幻",
@@ -101,7 +101,7 @@
     {
       "type": "男频衍生",
       "url": "api/latest/male_new/%E7%94%B7%E9%A2%91%E8%A1%8D%E7%94%9F.json",
-      "book_count": 30
+      "book_count": 29
     }
   ]
 }
