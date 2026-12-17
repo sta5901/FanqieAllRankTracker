@@ -1,78 +1,95 @@
 {
   "type": "都市种田",
-  "date": "2026-12-16",
-  "prev_date": "2026-12-15",
+  "date": "2026-12-17",
+  "prev_date": "2026-12-16",
   "category": {
     "name": "都市种田",
     "trend": {
-      "new_count": 0,
-      "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
+      "new_count": 3,
+      "dropped_count": 3,
+      "new_books": [
+        "年代：下乡后被美女知青包围了",
+        "穿越六十年代成为老登的悠闲生活",
+        "断亲下乡，从搬空黑市开始逆袭"
+      ],
+      "dropped_books": [
+        {
+          "title": "暴赚千亿美金从截胡港岛女神开始",
+          "intro": "【都市种田+重生+年代+创业暴富+系统】叶辰一觉醒来，发现枕边人居然是无数男人梦寐以求的不老女神！ 与此同时，天降截胡系统，只要截胡名人，就可以获得奖励，奖励包含但不限于：现金、超前技术、各种情报、各"
+        },
+        {
+          "title": "获得催眠术，我搬空所有仇人财富",
+          "intro": "【都市种田+囤物资+空间+80年代+两世复仇】陈卫东意外得知老婆和发小的奸情，甚至两个儿子也是他们的野种，他准备跟他们摊牌，却没想到这对狗男女先对他下手，害得他连车带人坠入悬崖，幸好他的灵魂意外与时空"
+        },
+        {
+          "title": "开局竞选村长，我把破村建成天堂",
+          "intro": "许辰大专毕业找不着工作，回村躺平一个月，被亲妈嫌弃得抬不起头。 直到他绑定了美好乡村系统，只要当选村长，全村人越幸福、回流的人越多，他每天进账越多。 修公路、建大棚、复活老茶山、搞直播…… 几年后，外"
+        }
+      ],
       "top_risers": [
         {
-          "title": "80年代，赶海还有谁？",
+          "title": "年代：和老爹进城，结果他入赘了",
+          "change": "+5"
+        },
+        {
+          "title": "重生76，带着四个前妻发家致富",
           "change": "+2"
         },
         {
-          "title": "年代：家住宁古塔，女知青夜敲门",
-          "change": "+1"
-        },
-        {
-          "title": "纵横金融市场，开启完美人生！",
+          "title": "狩猎七零，开局捡漏绝美女知青！",
           "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "赶海：重生千禧年从赶海捕鱼开始",
+          "title": "开局继承美国农场，但我有小绿瓶",
+          "change": "-4"
+        },
+        {
+          "title": "喜当爹还要加彩礼？转身另娶完璧",
           "change": "-2"
         },
         {
-          "title": "荒野夺冠后，我在北美当地主",
-          "change": "-2"
-        },
-        {
-          "title": "人在75，睁眼已是42岁",
+          "title": "重生六零：空间修炼养活全家",
           "change": "-1"
         }
       ],
       "reads_growth": [
         {
-          "title": "狩猎七零，开局捡漏绝美女知青！",
-          "growth": "+1000"
+          "title": "年代：和老爹进城，结果他入赘了",
+          "growth": "+1.0万"
         },
         {
-          "title": "人在75，睁眼已是42岁",
-          "growth": "-3000"
+          "title": "六零耀祖？不！我乃全家顶梁柱！",
+          "growth": "+8000"
         },
         {
-          "title": "人在八零年代，系统早来三十年",
-          "growth": "-5000"
+          "title": "重生年代：下乡前我掏空全城黑市",
+          "growth": "+8000"
         }
       ],
-      "summary": "《80年代，赶海还有谁？》排名上升+2位；《狩猎七零，开局捡漏绝美女知青！》阅读量+1000。"
+      "summary": "新增3本上榜；3本掉出（《暴赚千亿美金从截胡港岛女神开始》、《获得催眠术，我搬空所有仇人财富》、《开局竞选村长，我把破村建成天堂》）；《年代：和老爹进城，结果他入赘了》排名上升+5位；《年代：和老爹进城，结果他入赘了》阅读量+1.0万。"
     },
     "books": [
       {
         "title": "年代：回城前，我在乡下闷声发财",
         "author": "法舟",
-        "reads": "20.1万",
+        "reads": "19.9万",
         "intro": "【重生年代+系统+无戾气+轻松+多女】 韩卫东重生1975年下乡时期 获得年代签到系统 憋屈人生一去不复返 利用先知先觉收获小日子物资库 大山遍地是资源 回城报仇 让仇人好好享受未来人生 本书以轻松为主，无戾气",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe38bc8afc4e65bf5435a2f5f9f6fbfc0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=ncSCB3Mu7RtGB4Rx6lD6L%2FXguI4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe38bc8afc4e65bf5435a2f5f9f6fbfc0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=CpGuNRgsoUGJ37v1tPcAPgBpnnk%3D",
         "url": "https://fanqienovel.com/page/7706381865090812952",
         "keywords": [
           "系统",
-          "年代",
-          "重生"
+          "重生",
+          "年代"
         ]
       },
       {
         "title": "80年代，三个前妻抢着给我送媳",
         "author": "江湖小纯洁",
-        "reads": "13.5万",
+        "reads": "13.7万",
         "intro": "【80年代】【赶山打猎】【乡村】 郝仁穿越80年代，和三个貌美如花的前妻同在一个屋檐下，在这个吃不饱饭的年代，为了和前妻过上好日子，他赶山打猎，抓野猪，斗野狼，滑铲暴揍母老虎。 渐渐的，郝仁感觉事情有点不对劲。 前妻怎么带着一个漂亮姑娘来了？？？ （简介越短，正文越夯~）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6dbedb7b7ab868bbeeac6b6c40fceb44~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=FcpWbosebJaPVKyOzyxPsLu7kKE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6dbedb7b7ab868bbeeac6b6c40fceb44~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=1i%2FuJFPLRp439hrJ%2B3TunyWaT94%3D",
         "url": "https://fanqienovel.com/page/7696051861400325145",
         "keywords": [
           "年代",
@@ -82,41 +99,41 @@
       {
         "title": "六零耀祖？不！我乃全家顶梁柱！",
         "author": "爱吃菜菜的小胖子",
-        "reads": "12.5万",
+        "reads": "13.3万",
         "intro": "【年代+签到5倍返还系统+亲情+家长里短+种田+团宠+护短+发家致富】 六零耀祖？ 扶弟魔姐姐的宝贝弟弟？ 爹娘的宝贝疙瘩？ 爷奶的宝贝小孙子？ 对对对！是我是我都是小爷我！桀桀.... 【叮--今日签到一枚鸡蛋】 【叮--赠人玫瑰,手留余香，系统返还5枚鸡蛋,已存入系统空间】 ........",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc37240a4583d7c25e12e5743ce0b69c8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=aT%2Fj2%2B2SKK%2BPora6teQ2qgzVKOw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc37240a4583d7c25e12e5743ce0b69c8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=1IyAxMhzHSUOaZNcAoAB5fLgcVc%3D",
         "url": "https://fanqienovel.com/page/7708581715547016254",
         "keywords": [
-          "空间",
+          "种田",
           "系统",
-          "年代",
           "团宠",
-          "种田"
+          "空间",
+          "年代"
         ]
       },
       {
         "title": "重生年代：下乡前我掏空全城黑市",
         "author": "路黑别回头",
-        "reads": "11.2万",
+        "reads": "12万",
         "intro": "年代+空间+无AI+不墨迹+多女主 秦羽穿越了，穿到了一个同名同姓的人身上。 一米八五的个头，不是很壮硕，看似一副书生模样，但是却是四九城公认的人形老虎，外号，秦老虎，大冬天的穿件背心还能让人感到暖意的存在。 原身名气太大，总有人无缘无故来挑衅。 家人让他出门交朋友，穿越而来的秦羽把高高在上的大院子都揍了一顿。 让他去当兵，不是在被挑战就是被挑战的路上，最后总是下手没轻没重的，把人打伤了，最轻都是断几根肋骨。 无奈只能让秦羽下乡了，也正好四九城要变天，顺带让秦羽下乡躲祸。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o273f9cce7fe478ef30acf59d868984c4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=4jlAsUgRkS2oZrkxQLCq%2BWLYjRU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o273f9cce7fe478ef30acf59d868984c4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=dtwRPzkxpLRRgjd4HAbmGa4gQZA%3D",
         "url": "https://fanqienovel.com/page/7705154743567387672",
         "keywords": [
+          "重生",
           "空间",
-          "年代",
-          "重生"
+          "年代"
         ]
       },
       {
         "title": "重生69我主动下乡赶山打猎养家",
         "author": "文有财",
-        "reads": "10.6万",
+        "reads": "10.9万",
         "intro": "顶级佣兵铁山，遭仇家穿越机围攻殒命，意外带着秘宝重回16岁。 睁眼时父母还健在，他发誓要弥补上辈子的所有遗憾。 这一次，他主动下乡提前解决房子，等父母和自己汇合。 别人还在为窝头挨饿，他们一家却吃着白面馒头，香喷喷的大米饭。 装满物资的空间仓库就是他最大的底气，手痒带着满级装备进深山溜达，凭顶级佣兵的直觉，打野猪，斗黑瞎子，偶尔和东北虎掰掰手腕。 如今不缺吃穿钱财，铁山摸了摸下巴琢磨：既然重生了，是不是该弥补上辈子遗憾，找个媳妇了。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o214996dbf1b2cf9059dee857e7b8cdcb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=%2BuRvTgpTJtr99IETb7IjdpqEHMs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o214996dbf1b2cf9059dee857e7b8cdcb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=CGKSbzScQY4rQ4p2rvLF5X6th0w%3D",
         "url": "https://fanqienovel.com/page/7706140963810315326",
         "keywords": [
-          "空间",
-          "重生"
+          "重生",
+          "空间"
         ]
       },
       {
@@ -124,11 +141,11 @@
         "author": "花间舞",
         "reads": "9万",
         "intro": "【年代+多女主+打猎+种田+宁古塔原住民】 现代的户外大佬穿越1974年，前妻是青山屯最美女知青，却因为天大乌龙跟原主离了婚。 大佬穿越而来，本想带着三岁的女儿好好过日子，找个漂亮媳妇，过上山村悠闲小日子。 但是没想到村长叔爷送来两个女知青。 林大柱：什么？叔爷，她俩想要租我家房子住？不行！不行...... 村长叔爷：知青点塌了大半。不行也得行，这是命令......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa81d8b34135cb34c782f289fc971c6a5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=WRRB8GkdFPP7JeltaULoyxztJ%2Bk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa81d8b34135cb34c782f289fc971c6a5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=fmgqkx34VX5BGVTzLbgz1QoRpfY%3D",
         "url": "https://fanqienovel.com/page/7706379807721802777",
         "keywords": [
-          "年代",
-          "种田"
+          "种田",
+          "年代"
         ]
       },
       {
@@ -136,7 +153,7 @@
         "author": "酒新词",
         "reads": "9万",
         "intro": "三十六岁的汽修工李建设，一睁眼便穿越到了平行世界的七十年代。 穿越第一天，李建设就想撞死再回去。 42岁的身体，三个儿子一个女儿，还有一个孙子。 第一任老婆病逝。 第二个老婆跟人跑路。 入朝因伤退役，工作指标被父母逼迫给了小弟。 一家子穷得揭不开锅，老父母还要时不时的来吸一口血。 好在，李建设激活了随身空间，种植，养殖。 有了空间，李建设这才安安稳稳的在这个世界立足生根。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ai/p2ofa9282444ed38c3a3de5f2747ed73799~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=mqgMRGfwVomUm5De7R82twqQYkE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ai/p2ofa9282444ed38c3a3de5f2747ed73799~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=CDNOy0YP4gsybpHlYzEeFgaA7sE%3D",
         "url": "https://fanqienovel.com/page/7703962896232877080",
         "keywords": [
           "空间",
@@ -146,14 +163,14 @@
       {
         "title": "年代58：从副食店柜员开始享福",
         "author": "摇钱树树树",
-        "reads": "8万",
+        "reads": "8.3万",
         "intro": "别家穿越者回1958年，不是在四合院里跟禽兽死磕，就是下乡知青苦哈哈。 苏白不一样，他住在邻里和睦的雨儿胡同，父慈子孝，兄友弟恭。 唯一的问题是：觉醒的【好人好事系统】有点不正经，非得去恶心坏人才能拿奖励！ 看着隔壁帽儿胡同95号大院里那群倚老卖老、道德绑架的极品。 再看看自己刚分配的“南锣鼓巷门市部售货员”工作，以及国营店铺墙上“不准打骂顾客！”的标语。 苏白摸着下巴乐了，他的未来稳了！ 自己院里没禽兽不要紧，咱可以站柜台等禽兽上门啊！ 于是，南锣鼓巷多了一个画风清奇的五好青年。 他嘴甜心黑，见人喊姐，掏把水果糖就能让前辈引为知己； 他专治奇葩，谁敢在柜台前倚老卖老，他就用伟人语录把对方怼到怀疑人生！ 别人眼里的基层苦差事，成了苏白的刷分宝地。 从柜台开始，靠着教育禽兽们改邪归正，苏白不断获取盲盒奖励，带着全家和身边人起飞。 苏白苟在门市部低调发育，囤积海量物资，结交三教九流。 等到风云变幻之时，众人赫然发现，这个昔日的小售货员，早已成了四九城谁也惹不起的隐形大亨！ 【年代种田】+【搞笑】+【慢节奏】+【老六】 …… 又名年代：让你做好事，没让你气死人、年代1958：我真是个热心好市民、年代1958：核善的售货员",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba399b26ac758ff286f22d4920d6114d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=TXHq8MFL8pM9n5dI%2BLmLWOci9Cc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba399b26ac758ff286f22d4920d6114d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=9aVYj6gL2SO5PSBDE%2Fjx0%2B6PQ1s%3D",
         "url": "https://fanqienovel.com/page/7707656060265319449",
         "keywords": [
+          "种田",
           "系统",
-          "年代",
-          "种田"
+          "年代"
         ]
       },
       {
@@ -161,21 +178,21 @@
         "author": "邪恶的龙",
         "reads": "7.5万",
         "intro": "“本书纯手打，无AI”“无AI”“无AI”重要事情说三遍。 （平行世界）（空间）（赶海捕鱼）（八块腹肌）（乡村日常）（捕鱼大亨） 现代人周海生魂穿1982小渔村，开局被后妈一家联合亲爹，赶出家门。觉醒情报系统，直接和亲爹断绝关系。 没了极品家人，好在青梅竹马陈月珠和丈母娘一家，对自己无限照顾。 周海生利用情报系统，和青梅竹马陈月珠一起发家致富，终成一代大亨。 情报1：西南一公里，沙滩周围有一片虾蛄区。情报等级：白色。地图显示：可查看。（情报可刷新） 情报2：西南两公里处，红树林区有大量青蟹。情报等级：绿色。地图显示：可查看（情报可刷新） 情报3：西北两公里处，沙滩区域有少量蛏子。情报等级：白色。地图显示：可查看（情报可刷新） 情报4：西北两公里处，礁石区，有大量杂货，情报等级：白色。地图显示：可查看（情报可刷新） 当前宿主刷新次数：1 备注：每日可增加一次刷新次数！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oecdadaa1887919c693802c9df5257189~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=6J6sJcz3ywPd5ASL8DeMMFIWPvU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oecdadaa1887919c693802c9df5257189~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=fgKIAW1eRmb6%2BPfN7u%2BsZU%2FUHYI%3D",
         "url": "https://fanqienovel.com/page/7687612822955494424",
         "keywords": [
+          "系统",
           "空间",
           "青梅竹马",
-          "系统",
           "乡村"
         ]
       },
       {
         "title": "开局六零年，先把黑市掏空",
         "author": "戮骏侯",
-        "reads": "5.8万",
+        "reads": "6万",
         "intro": "四九城下杨家村，穿越而来的杨开，穿越到同名同姓的一个少年身上，因为去黑市被人敲了闷棍，至此故事开始了。 宿主有怨报怨，掏空黑市，逆天改命，奖励【灵泉空间1万立方米，洗精伐髓丹，八极拳精通。】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o93af25901ffccd7e12551a15655627b9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=Rteuaqp799tS4Qc327Qvht2DHX4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o93af25901ffccd7e12551a15655627b9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=agfwuNeSQBgKAw4fHb3Ss0st9vo%3D",
         "url": "https://fanqienovel.com/page/7690928881443802174",
         "keywords": [
           "空间"
@@ -184,42 +201,28 @@
       {
         "title": "重生六零年代，从复制野猪开始",
         "author": "十三个瓜",
-        "reads": "5.6万",
+        "reads": "5.5万",
         "intro": "【年代】【六零】【微群像】【家长里短】 曹昆穿越到了六零年代，重组家庭，天崩开局。 幸好他有一个随身的复制系统。 只要复制一样东西，就能无限获取。 开局用野猪肉打开渠道，铺开关系网，再凭借一种种顶级的资源，在这个物资稀缺的时代，创造了属于自己的神话。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5caaf056697559a8e0b48abfa2307465~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=Nf7wOW5MvvRPYS1mtneZXHg3T9w%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5caaf056697559a8e0b48abfa2307465~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=H8MBr5USYAQ%2FnyyCZQGAV42pBX4%3D",
         "url": "https://fanqienovel.com/page/7705862840585833534",
         "keywords": [
           "系统",
-          "年代",
-          "重生"
+          "重生",
+          "年代"
         ]
       },
       {
         "title": "人在八零年代，系统早来三十年",
         "author": "张成公子",
-        "reads": "5万",
+        "reads": "4.9万",
         "intro": "人在八零年代，老年逆袭系统早到三十年。 【五十四岁，你已经在天桥底下生活了几年】 【老年逆袭系统加载完成，你是否有勇气逆袭人生？】 【你被人算计一生，站在桥洞内，你已经很久没有吃过一顿饱饭！】 【请吃一顿饱饭，奖励体质＋5，金钱＋200】 刚刚干完农活，年仅二十岁的秦长生看了一眼面板上的系统任务。 这系统似乎来早了。 同时原本在2016非常难完成的任务，在八零年代却非常轻松的完成。 依靠着老年逆袭系统，秦长生轻松走上了人生巅峰。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5c487707fc182b00119ac50e8f3c2fe6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=AsKz%2FUZFHdhupCN0RW7iVX%2FgSmo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5c487707fc182b00119ac50e8f3c2fe6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=Ob0th6SO%2FHqPpNHxvXqpGnYIpAU%3D",
         "url": "https://fanqienovel.com/page/7707987141610982425",
         "keywords": [
           "逆袭",
           "系统",
-          "八零",
-          "年代"
-        ]
-      },
-      {
-        "title": "喜当爹还要加彩礼？转身另娶完璧",
-        "author": "一封七零情书",
-        "reads": "5万",
-        "intro": "「七零➕两界穿梭➕致富➕空间➕爽文」 上辈子，陈恒为了一个渣女抛妻弃女。 可后果就是被绿一辈子。 劳累一辈子，临死才知道，三个孩子，一个亲生的都没有。 重生一次，竟然重生到喜当爹的这天。 对方在气势汹汹地要加600块钱彩礼。 呵？ 他转头娶了上辈子因为误会错过的女知青沈静琬。 可他也没想到，洗去遮掩过后，她竟然长了张绝美容颜。 看着家里吃的玉米糊糊，清汤寡水，还有一屁股债。 他竟然觉醒了“倒爷系统”，穿梭在两界间。 上辈子，家破人亡。 这辈子，他暴富带飞全家！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5fc82e05437996707a21aa09ad220e3d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=4P5zDCvM%2BLP8Et7oltKtwKfWA6Q%3D",
-        "url": "https://fanqienovel.com/page/7703483069465889816",
-        "keywords": [
-          "七零",
-          "空间",
-          "系统",
-          "重生"
+          "年代",
+          "八零"
         ]
       },
       {
@@ -227,33 +230,19 @@
         "author": "猫十八",
         "reads": "4.9万",
         "intro": "【年代爽文、赶山、发家致富、心狠手辣、轻松诙谐、多女主】 穿越1976年，李越山不想被继母继续刁难，自愿下乡，走向大兴安岭。 【叮！今日可刷视频数量：3！】 【观看完本视频，你获得词条——我有一个好身体！】 【观看完本视频，你获得物品——神秘的种子！】 大雪封山，就在别人为了几斤苞米面抢破头，闹翻天的时候。 冰天雪地里，李越山正搂着多位红颜知己，喝着冰镇啤酒唰着火锅。 这才是穿越者该有的幸福生活！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o440567136720b4afe6cdf853b95af8a1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=sz9CpQAcvF4%2F7TwYmnoAoegbhPE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o440567136720b4afe6cdf853b95af8a1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=Zg09aoTybUB0oDD%2B7whVy3DC644%3D",
         "url": "https://fanqienovel.com/page/7706753531797048344",
         "keywords": [
-          "七零",
-          "年代"
-        ]
-      },
-      {
-        "title": "重生六零：空间修炼养活全家",
-        "author": "忘崽面包",
-        "reads": "4.2万",
-        "intro": "【年代+空间+种田+打猎+医术+修炼+养活全家】 1960年，李家沟。 十七岁的李胜利被野猪挑中胸口，现代社会撞“大运”的李胜利穿越而来，接手了这个穷得叮当响的家：父亲咳血卧床，母亲挣工分养家，三个弟妹饿得皮包骨头。 可就是这么一个穷家，却让他这个前世的孤儿尝到了“家”的滋味。 原身拿命给他换来了一场造化，野猪撞碎的玉佩里藏着一座空间：黑土地可以加速农作物生长，灵泉能强身健体，洗髓丹脱胎换骨，还有传承的道家内丹功法可以修炼。 这年头，吃不饱肚子是常态，可他偏不信。 别人挖野菜填肚子，他在空间里种粮种菜；别人饿得眼发黑，他拎弓上山，野兔野鸡一箭一个，挖参采药换钱粮。 父亲的病他亲手调理，弟妹的肚子他负责管饱，家里的重担由他来扛。 这一世，李胜利从护林员干起，去县城黑市淘老玉升空间，给钢铁厂厂长儿子治病换人情，一步一步把路走宽。 山里有狼有野猪，山外有明枪暗箭，可他李胜利既然来了，就得带着一家人在这个缺吃少穿的年月里站稳脚跟，挺直腰杆，活出个人样来！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odbc4d81774c3291c3434a18fe45d7f4d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=svVvu97zQhyg7g1o0BOZ%2FcgEO5U%3D",
-        "url": "https://fanqienovel.com/page/7701619668221430846",
-        "keywords": [
-          "空间",
           "年代",
-          "种田",
-          "重生"
+          "七零"
         ]
       },
       {
         "title": "重生76，带着四个前妻发家致富",
         "author": "冒冒",
-        "reads": "4.1万",
+        "reads": "4.8万",
         "intro": "周卫民临死前才发现三个子女都不是亲生的，在惩治了奸夫淫妇后，他也不堪承受病魔的折磨，自杀身亡。没想到一睁眼他居然回到了76年，正好是奸夫淫妇设计陷害他的那个晚上。他果断将计就计，让奸夫淫妇锁死，再慢慢复仇。同时，他进山打猎，赚钱第一桶金，再开收购点，不断积累财富，最终靠着勤劳和先知，成为了首富，带着四个前妻和父母过上了好日子。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ai/p2o7f51fe9440d01bb0dc5f4287c527242b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=HLdtFKyIq5xLvz38QFfi44ZKLYM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ai/p2o7f51fe9440d01bb0dc5f4287c527242b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=kKP8n4PJZjm1yAfZh46tPqRCqns%3D",
         "url": "https://fanqienovel.com/page/7712425285085301784",
         "keywords": [
           "复仇",
@@ -261,31 +250,62 @@
         ]
       },
       {
+        "title": "喜当爹还要加彩礼？转身另娶完璧",
+        "author": "一封七零情书",
+        "reads": "4.8万",
+        "intro": "「七零➕两界穿梭➕致富➕空间➕爽文」 上辈子，陈恒为了一个渣女抛妻弃女。 可后果就是被绿一辈子。 劳累一辈子，临死才知道，三个孩子，一个亲生的都没有。 重生一次，竟然重生到喜当爹的这天。 对方在气势汹汹地要加600块钱彩礼。 呵？ 他转头娶了上辈子因为误会错过的女知青沈静琬。 可他也没想到，洗去遮掩过后，她竟然长了张绝美容颜。 看着家里吃的玉米糊糊，清汤寡水，还有一屁股债。 他竟然觉醒了“倒爷系统”，穿梭在两界间。 上辈子，家破人亡。 这辈子，他暴富带飞全家！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5fc82e05437996707a21aa09ad220e3d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=zegxhDy0KJmfq4KzD9lT5xDYrdk%3D",
+        "url": "https://fanqienovel.com/page/7703483069465889816",
+        "keywords": [
+          "系统",
+          "重生",
+          "空间",
+          "七零"
+        ]
+      },
+      {
+        "title": "重生六零：空间修炼养活全家",
+        "author": "忘崽面包",
+        "reads": "4.1万",
+        "intro": "【年代+空间+种田+打猎+医术+修炼+养活全家】 1960年，李家沟。 十七岁的李胜利被野猪挑中胸口，现代社会撞“大运”的李胜利穿越而来，接手了这个穷得叮当响的家：父亲咳血卧床，母亲挣工分养家，三个弟妹饿得皮包骨头。 可就是这么一个穷家，却让他这个前世的孤儿尝到了“家”的滋味。 原身拿命给他换来了一场造化，野猪撞碎的玉佩里藏着一座空间：黑土地可以加速农作物生长，灵泉能强身健体，洗髓丹脱胎换骨，还有传承的道家内丹功法可以修炼。 这年头，吃不饱肚子是常态，可他偏不信。 别人挖野菜填肚子，他在空间里种粮种菜；别人饿得眼发黑，他拎弓上山，野兔野鸡一箭一个，挖参采药换钱粮。 父亲的病他亲手调理，弟妹的肚子他负责管饱，家里的重担由他来扛。 这一世，李胜利从护林员干起，去县城黑市淘老玉升空间，给钢铁厂厂长儿子治病换人情，一步一步把路走宽。 山里有狼有野猪，山外有明枪暗箭，可他李胜利既然来了，就得带着一家人在这个缺吃少穿的年月里站稳脚跟，挺直腰杆，活出个人样来！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odbc4d81774c3291c3434a18fe45d7f4d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=z9eqc1cQ0%2BOYjCwIgtp0%2B8i%2Fqjs%3D",
+        "url": "https://fanqienovel.com/page/7701619668221430846",
+        "keywords": [
+          "种田",
+          "重生",
+          "空间",
+          "年代"
+        ]
+      },
+      {
         "title": "纵横金融市场，开启完美人生！",
         "author": "飘渺星空",
-        "reads": "3.8万",
+        "reads": "4万",
         "intro": "疯狂敛财！快节奏！多女主！纯情者勿入！ 重生回来，李宗良凭借记忆，纵横国际原油期货市场，赚取庞大外汇，投资国内，地产，科技，能源，汽车……推动龙国整个的发展速度！美女，学业，金钱，事业通通唾手可得！享受完美人生！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of868705ca289f802a9a708f4705e1f46~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=v2A8aiogKVlxO02mtmuLxOaiJxo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of868705ca289f802a9a708f4705e1f46~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=9xUhGxVF6YqDPZGVYHzWa1LMtP0%3D",
         "url": "https://fanqienovel.com/page/7710247553056377880",
         "keywords": [
           "重生"
         ]
       },
       {
-        "title": "开局继承美国农场，但我有小绿瓶",
-        "author": "疾声大呼",
-        "reads": "3.4万",
-        "intro": "【萌宠】、【牧场】、【神豪】、【日常】 穿越而来的张启航继承了美国二大爷的农场，签完字就背负了30万美元的债务，没办法的他只好通过世界杯赚了亿点点钱还债。 幸运的是他还发现了二大爷留下来的金手指，一个绿色的小瓶子。 于是他的月亮农场成为了全世界所有有钱人都向往的地方。 这里有黄石河的顶级虹鳟鱼； 有浇了小绿瓶神秘液体后口感最顶级的黑松露； 有世界级纯血马和最纯血的和牛肉； 还有抗衰老效果是普通奢侈品10倍的薰衣草精华； 当然，也少不了各种各样的小动物。 看张启航如何把一个小农场发展成世界级的观光农场，顺便享受农场的悠闲生活。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6141359b29e3c26bc9c582981a3b93fb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=m3LqUSmZv%2F02Zsfzwevxvfuodgw%3D",
-        "url": "https://fanqienovel.com/page/7699020279523068952",
-        "keywords": []
+        "title": "年代：和老爹进城，结果他入赘了",
+        "author": "张紫淇",
+        "reads": "3.8万",
+        "intro": "张国安穿越到五十年代，还有个不学无术的老爹。 父子俩在村里人憎狗嫌，但日子倒安稳。 只因他爹脸皮厚、有特长。 直到三年自然灾害到来，他们的好日子到头了。 无奈之下，父子俩踏上了逃荒之路。 张国安本以为要吃糠咽菜，却没想到他老爹的骚操作却接连给他带来了惊喜。 自此，父子俩的幸福人生才刚刚开始...",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obcdf36c5c5bdb7daf02fb39507d4f94e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=J0oEDD5KkekyPYcR5U0X%2FKF%2Fd7M%3D",
+        "url": "https://fanqienovel.com/page/7704302442103458878",
+        "keywords": [
+          "逃荒",
+          "年代"
+        ]
       },
       {
         "title": "80年代，赶海还有谁？",
         "author": "调皮的二",
         "reads": "3.3万",
         "intro": "一跤摔进1985年，林海睁眼就成了渔村人人嫌弃的懒鬼老四。 　　三个嫂子正闹着分家，指着鼻子骂他好吃懒做，爹娘护犊子硬扛着不分。 　　可他兜里比脸还干净，连请姑娘吃颗糖都掏不出钱。 　　好在天无绝人之路，脑中“叮”一声响，随机情报系统绑定成功！ 　　【下午四点红树林退潮，青蟹出没】 　　【上午九点礁石区垂钓，石斑鱼上钩】 　　别人赶海靠天吃饭，他赶海等于捡钱。 　　青蟹论桶装，石斑鱼专挑五斤以上的黑货，沙蟹蛤蜊海鲈鱼顺手就来。 　　破竹竿一甩就是一条好货，烂胶鞋一踩就是满桶海鲜。 　　从被嫂子骂“懒鬼”到全家人追着问“明天还去不”，从兜比脸干净到两天挣了五十八块。 　　这年代，一个工人一个月才挣几个钱？ 　　可钱好挣，媳妇难追。 　　镇上卫生院那个扎两条辫子的苏晚晴，爹是中学老师，吃公家饭的，凭啥看上他这个渔村穷小子？ 　　“娘，我就要娶她。” 　　“你拿什么娶？” 　　“我赶海养她。” 　　且看一个后世社畜，如何靠情报系统在80年代海边搅动风云，从被分家的穷老四，一步步成为渔村第一个万元户，顺带把那个爱挖海蛎子的姑娘娶回家！ 　　赶海捡钱+系统情报+年代暴富，放心入坑！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o19a68257ffc0cea523d7231557953fad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=4BTQhwuYIceTgztr1V0N3f58c2w%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o19a68257ffc0cea523d7231557953fad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=r52PMpCVsdf5usou5zEDbTtaqwA%3D",
         "url": "https://fanqienovel.com/page/7689409004962860057",
         "keywords": [
           "系统",
@@ -297,22 +317,22 @@
         "author": "燕冰单",
         "reads": "3.3万",
         "intro": "【系统灵泉】【种田养殖】【赶山打猎】【年代日常】 前世土匪进村，张怀山家破人亡，躲在山里当了一辈子山狗子。 如今他重回这个全民吃不饱的年代，开局觉醒系统，还赠送了灵泉空间。 从此他踏雪赶山，密林寻货，飞禽走兽皆收入囊中。 别人还在温饱挣扎的时候，他手握系统灵泉空间，打猎种田，囤货致富，逍遥深山！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00a317556cca5aba2b105d090de4d890~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=votlJLkttCPtJM7MIh7dbrTjurQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00a317556cca5aba2b105d090de4d890~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=HiuUzTz7zBeKFSnkJImErS5Vrto%3D",
         "url": "https://fanqienovel.com/page/7706169196060625945",
         "keywords": [
-          "空间",
           "囤货",
+          "种田",
           "系统",
-          "年代",
-          "种田"
+          "空间",
+          "年代"
         ]
       },
       {
         "title": "赶海：重生千禧年从赶海捕鱼开始",
         "author": "安徽小老表",
-        "reads": "3.2万",
+        "reads": "3.1万",
         "intro": "【重生】+【赶海】+【捕鱼】+【发家致富】+【产业布局】+【远洋探险】 前世的秦海，被恶毒心机女蒙蔽，成了冤大头、接盘侠！ 怒杀两人后，秦海投海自杀。 结果在意识消散的前一刻觉醒系统，重生回到 2000 年。 这时候的秦风，才刚满 18 岁，父母健在，大哥二哥还活着，大姐小妹还没有被生活压弯腰！ 一切.......都还来得及！ 这一世，看秦海如何改变自身命运！ 简介无力，请移步征文！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8c347056db83e6bfdee4b776d4f5754d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=44bPBIpTqqMsUi%2F2xLm%2BYiOR6vo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8c347056db83e6bfdee4b776d4f5754d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=RCpSEjIdvYyKgNSMzkmgPdXrytU%3D",
         "url": "https://fanqienovel.com/page/7692756598942338072",
         "keywords": [
           "系统",
@@ -320,26 +340,23 @@
         ]
       },
       {
+        "title": "开局继承美国农场，但我有小绿瓶",
+        "author": "疾声大呼",
+        "reads": "3.1万",
+        "intro": "【萌宠】、【牧场】、【神豪】、【日常】 穿越而来的张启航继承了美国二大爷的农场，签完字就背负了30万美元的债务，没办法的他只好通过世界杯赚了亿点点钱还债。 幸运的是他还发现了二大爷留下来的金手指，一个绿色的小瓶子。 于是他的月亮农场成为了全世界所有有钱人都向往的地方。 这里有黄石河的顶级虹鳟鱼； 有浇了小绿瓶神秘液体后口感最顶级的黑松露； 有世界级纯血马和最纯血的和牛肉； 还有抗衰老效果是普通奢侈品10倍的薰衣草精华； 当然，也少不了各种各样的小动物。 看张启航如何把一个小农场发展成世界级的观光农场，顺便享受农场的悠闲生活。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6141359b29e3c26bc9c582981a3b93fb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=rPlZT35SQcP7hcGUNlnaCT0slAU%3D",
+        "url": "https://fanqienovel.com/page/7699020279523068952",
+        "keywords": []
+      },
+      {
         "title": "这黑老大劝年轻人不要误入歧途？",
         "author": "青山病院扛把子",
-        "reads": "3.1万",
+        "reads": "3万",
         "intro": "（观生爷作者新书） 一则采访突然火遍网络，一个愣头青博主跑到五星级大酒店抓了个最面善的男人做采访，男人也很和蔼配合了采访，在镜头前给年轻人选择工作的建议，给他们忠告，不要打打杀杀，不要误入歧途，看起来十分和善。 但视频发出后，评论区有人认出了男人，发出爆鸣：博主你怎么敢的啊！这位是正儿八经的黑道大哥！和义盛的坐馆啊！ 至此，这则采访一夜爆红，连带着博主和那位名为陈永安的大佬名声大噪，事迹被人越挖越多。 比如电影《黑道2：恶路风云》里向天哥的原型，又比如当年的事迹很多放到现在都没法说，又比如混了一辈子黑一天牢没坐过，意思梨花飘落在你窗前等等，诸如此类传言遍地都是。 声称国台都拿不到的独家，被一个小博主蹲到了，不得不说胆子真是肥嘟嘟的。 但对此，陈永安表示很冤枉。 不是，他怎么就成黑道大哥了？ 天可怜见，他和义盛集团可是正儿八经的正经企业！赚的都是干净钱！他不但是和义盛董事长，感动华国十大人物，华国十大杰出青年，华国十大杰出企业家！ 只不过手下人看着画风确实有点奇怪罢了。 这一切，还得从一场重生说起，陈永安重生在1998年。 上辈子他没得选，他发誓，这辈子一定要做个好人！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2d78f3bd75cb2268833fcaf4f61592da~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=P9GVV86VHZYHL0rQuHCGBZEg8so%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2d78f3bd75cb2268833fcaf4f61592da~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=jb%2BLNIyUMu%2BL5FCG%2FfS5Pm533M8%3D",
         "url": "https://fanqienovel.com/page/7697878746144984126",
         "keywords": [
           "重生"
-        ]
-      },
-      {
-        "title": "年代：和老爹进城，结果他入赘了",
-        "author": "张紫淇",
-        "reads": "2.8万",
-        "intro": "张国安穿越到五十年代，还有个不学无术的老爹。 父子俩在村里人憎狗嫌，但日子倒安稳。 只因他爹脸皮厚、有特长。 直到三年自然灾害到来，他们的好日子到头了。 无奈之下，父子俩踏上了逃荒之路。 张国安本以为要吃糠咽菜，却没想到他老爹的骚操作却接连给他带来了惊喜。 自此，父子俩的幸福人生才刚刚开始...",
-        "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2obcdf36c5c5bdb7daf02fb39507d4f94e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=JOqrRcroX0q2fDVR%2FhgqMbk5lOU%3D",
-        "url": "https://fanqienovel.com/page/7704302442103458878",
-        "keywords": [
-          "年代",
-          "逃荒"
         ]
       },
       {
@@ -347,11 +364,24 @@
         "author": "小酒卒",
         "reads": "2.8万",
         "intro": "【男频，男频，男频】 【穿越，无系统，没空间，不憋屈，纯手搓，偏日常，轻度文抄公】 徐青松上辈子没过几天好日子。 穿越后的他只想钱够花，人够闲，好好的享受生活。 嗯，先把跑路的前对象的妹妹领回家当小保姆。 也要维持好跟几个姐姐（招娣，盼娣，来娣）的关系。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o05a54cfdcad088b95b43256945b0c318~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=FkEf%2BE1WFZAoTdeg%2FxCYjQy3gt0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o05a54cfdcad088b95b43256945b0c318~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=fu1zeejQM2XoP5XEq5ivd1Jq4fE%3D",
         "url": "https://fanqienovel.com/page/7703488753498590233",
         "keywords": [
+          "系统",
+          "空间"
+        ]
+      },
+      {
+        "title": "年代：下乡后被美女知青包围了",
+        "author": "名字已经重复",
+        "reads": "2.7万",
+        "intro": "【重生年代+知青下乡+种植空间+女儿国国王】 【多女主+轻松+无戾气+不憋屈】 牛大壮重生回到后娘帮他报名下乡之后的时间 立刻把亲爹吊在房梁上用皮带抽 再把爷爷留下的工作卖掉，不能便宜他们 再帮无血缘弟弟报名下乡，送去大西北 带着房契直接去了鸭绿江畔 牛大壮悟性通天，领悟合欢功 意外救了女儿国国王... 深山老林到处都是资源 牛大壮过上了幸福的生活 本书全程轻松不憋屈，无戾气",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6ce82276d825fb161531531626be044e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=4jJBgb4IWGIMWxH79vgWmcOq6HY%3D",
+        "url": "https://fanqienovel.com/page/7714113381749247038",
+        "keywords": [
+          "重生",
           "空间",
-          "系统"
+          "年代"
         ]
       },
       {
@@ -359,83 +389,67 @@
         "author": "先初后夏",
         "reads": "2.7万",
         "intro": "【年代重生＋渔村收购站＋搞钱搞钱＋倒爷+打脸不圣母】 重生1988，开局就是地狱模式。 赌债2400块三天到期，债主上门要打断他爹的腿，全村等着看这个烂仔笑话。 可陈浪笑了。 他脑子里多了个「商眼系统」：能提前锁定哪艘船捞了石斑龙趸，还能把快死的鱼养得活蹦乱跳。 别人三块收的杂鱼，他转手卖给国营饭店翻六七倍； 别人抢破头的紧俏货，他一桶一桶往县城送。 上一世他败光家业、眼看心上人嫁人受气； 这一世，他要让全家顿顿吃肉，把仇人刘大东的收购站，连本带利拿下来！ 1988年的海，就是他的印钞机。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of30c3ef4916bbbf79829f0559797a628~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=fhQWGF%2BfxeuwZNIzw%2B0wbpVW7fo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of30c3ef4916bbbf79829f0559797a628~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=D88mMTjQpFsmSQkomF2IWhlGl%2Fs%3D",
         "url": "https://fanqienovel.com/page/7701378927641496601",
         "keywords": [
           "系统",
-          "年代",
-          "重生"
+          "重生",
+          "年代"
         ]
       },
       {
-        "title": "暴赚千亿美金从截胡港岛女神开始",
-        "author": "极地苍狼",
+        "title": "穿越六十年代成为老登的悠闲生活",
+        "author": "下酒小菜",
         "reads": "2.6万",
-        "intro": "【都市种田+重生+年代+创业暴富+系统】叶辰一觉醒来，发现枕边人居然是无数男人梦寐以求的不老女神！ 与此同时，天降截胡系统，只要截胡名人，就可以获得奖励，奖励包含但不限于：现金、超前技术、各种情报、各种不动产…… 从此以后，叶辰不是在截胡，就是在截胡的路上！ 截胡港岛女神，女神帮他打理公司；截胡港岛股神，股神帮他炒股；截胡港岛厨神，厨神帮他打造餐饮帝国；截胡娱乐教父，娱乐教父帮他打造娱乐帝国…… 他还抢先截胡了DVD、电脑、手机、芯片、人工智能等先进技术，成为无数科技巨头的噩梦！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o084f5130c054c16f16b40b393640b587~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=z1xyeDVgWRGQML%2FArXGAwn1l8D0%3D",
-        "url": "https://fanqienovel.com/page/7702866689532120126",
+        "intro": "【年代＋空间＋发家致富＋日常】 一觉醒来，陈怀远穿越到1959年，快要年满60的老登身上，在这个特殊年代，开启了属于他的养老生涯！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o471d17e0fa6ad6a8ee1bf0e4e5f05073~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=zxDAynRGsS4%2FVZnDpBqeffYAwBE%3D",
+        "url": "https://fanqienovel.com/page/7711963386774309912",
         "keywords": [
-          "系统",
-          "年代",
-          "都市",
-          "种田",
-          "重生"
+          "空间",
+          "年代"
         ]
       },
       {
         "title": "带着豆包回到2014年！",
         "author": "我是曹丞相大人",
-        "reads": "2.6万",
+        "reads": "2.4万",
         "intro": "无系统都市文，非要问系统，那就都是豆包。 回到十二年前是什么感觉？ 估计没有人知道。 袁昆痛并快乐着，一觉醒来回到十二年前高考前夕。 好消息他还带着豆包重生了，那还等什么？ 浪就行了！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4926d8d217d62a787f8facc8e2473c0c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=lNA7BDtrK9XDPcWX%2FRNXdrs%2FdzI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4926d8d217d62a787f8facc8e2473c0c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=p7LrhxjupbnQgsNRCkMvrvzb4LI%3D",
         "url": "https://fanqienovel.com/page/7703524051167235097",
         "keywords": [
-          "系统",
           "都市",
-          "重生"
-        ]
-      },
-      {
-        "title": "获得催眠术，我搬空所有仇人财富",
-        "author": "安镜子",
-        "reads": "2.4万",
-        "intro": "【都市种田+囤物资+空间+80年代+两世复仇】陈卫东意外得知老婆和发小的奸情，甚至两个儿子也是他们的野种，他准备跟他们摊牌，却没想到这对狗男女先对他下手，害得他连车带人坠入悬崖，幸好他的灵魂意外与时空珠融合，获得一次重生机会和催眠术；在重生前，他利用催眠术，搬空老婆、发小等所有仇人的财富，把他们全都送进大牢，然后带着囤积的物资和先进的科技回到80年代；重生后，他一边利用囤积的物资和先进的科技，发展事业，成为全球首富，成为全球科技霸主，一边继续报复所有仇人；两世复仇，带来双倍的快感……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6fc28f3e463b8a9360a6b7cd8c07ebbf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=YKep1ed%2Fx5W0%2FEudQnDlJ3r1nvY%3D",
-        "url": "https://fanqienovel.com/page/7702864031895260222",
-        "keywords": [
-          "空间",
-          "复仇",
-          "年代",
-          "都市",
-          "种田",
-          "重生"
-        ]
-      },
-      {
-        "title": "开局竞选村长，我把破村建成天堂",
-        "author": "炒肉加鸡蛋",
-        "reads": "2.4万",
-        "intro": "许辰大专毕业找不着工作，回村躺平一个月，被亲妈嫌弃得抬不起头。 直到他绑定了美好乡村系统，只要当选村长，全村人越幸福、回流的人越多，他每天进账越多。 修公路、建大棚、复活老茶山、搞直播…… 几年后，外出打工的村里人全回来了，家家住新房、户户有分红。 曾经嫌弃他的人挤破头想把户口迁回来：许村长，我们村还收人不？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o965f80a94ac3959951279ba8ba17be07~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=sBiIT2dah9eeN7eR%2FmGUj6%2B4Dqw%3D",
-        "url": "https://fanqienovel.com/page/7701912137932737560",
-        "keywords": [
           "系统",
-          "乡村",
-          "直播"
+          "重生"
         ]
       },
       {
         "title": "荒野夺冠后，我在北美当地主",
         "author": "浪奕尘",
-        "reads": "2.4万",
+        "reads": "2.3万",
         "intro": "【种田基建+赶海冬猎+硬核美食+猛兽萌宠+悠闲日常】 荒野独居夺冠，喜提千万美金！ 厌倦了都市喧嚣的陆远，转身在太平洋畔，全款买下一座百年山海庄园。 背靠原始森林，面朝私人海湾，开启神仙地主生活！ 满级生存手艺在身，硬核基建信手拈来： 引高山温泉入室，建恒温地热花房。 窗外暴雪封山，屋内暖如春日，蔬果挂满枝头！ 山海寻鲜，四季三餐不重样： 开游艇出海，捞斑点虾、捕帝王蟹、钓深海石斑； 背猎枪进山，猎美洲马鹿、挖极品松茸、采野生浆果。 大雪天围炉夜话，架起铜锅涮鹿肉，馋哭一众老外！ 不知不觉，庄园里的“食客”也越来越离谱： 威猛的北美狼犬看家护院； 贪吃的两百斤小黑熊帮忙看守果园； 就连美国国鸟白头海雕，都赖在屋顶当起了防空总司令！ 劈柴烧火，牧马巡山。 左牵狼，右抱熊，肩扛海雕。 这里没有内卷与焦虑，只有山海间的极致浪漫与人间烟火！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5d9cb6e8baadc7a6a4e4f51cd3f96bcc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=JDh6RgSl4RBWRMtF8YOGF5T%2Bjoo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5d9cb6e8baadc7a6a4e4f51cd3f96bcc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=uPn1TbKW06jSjoMzY8PaBJOW3AU%3D",
         "url": "https://fanqienovel.com/page/7706533777203268632",
         "keywords": [
-          "美食",
           "基建",
           "都市",
-          "种田"
+          "种田",
+          "美食"
+        ]
+      },
+      {
+        "title": "断亲下乡，从搬空黑市开始逆袭",
+        "author": "九叶溪",
+        "reads": "2.2万",
+        "intro": "【多女主＋空间异能＋乡村志怪+杀伐果断+寻宝+微克+伪人】 　　末世异能者江凡与尸王同归于尽，重生到七十年代一个同名少年身上。 　　开局遭人敲闷棍，他反手搬空黑市复仇。 　　特殊时期，主动从四九城去昌平下乡投奔姑姑。 　　本想靠着空间和异能，打猎种田，娶个漂亮媳妇，在那个买啥都要票的年代舒舒服服过日子。 　　没想到来到乡下之后，江凡发现身边的女知青和俏村花的气运被夺… 这个世界远没有他想象中简单。",
+        "cover": "//p1-tt.byteimg.com/origin/novel-static/5cb03bd354145bc7815a5e09d4b15cfc",
+        "url": "https://fanqienovel.com/page/7695401568027298878",
+        "keywords": [
+          "复仇",
+          "逆袭",
+          "种田",
+          "末世",
+          "重生",
+          "空间"
         ]
       }
     ]
@@ -444,74 +458,91 @@
     {
       "name": "都市种田",
       "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
+        "new_count": 3,
+        "dropped_count": 3,
+        "new_books": [
+          "年代：下乡后被美女知青包围了",
+          "穿越六十年代成为老登的悠闲生活",
+          "断亲下乡，从搬空黑市开始逆袭"
+        ],
+        "dropped_books": [
+          {
+            "title": "暴赚千亿美金从截胡港岛女神开始",
+            "intro": "【都市种田+重生+年代+创业暴富+系统】叶辰一觉醒来，发现枕边人居然是无数男人梦寐以求的不老女神！ 与此同时，天降截胡系统，只要截胡名人，就可以获得奖励，奖励包含但不限于：现金、超前技术、各种情报、各"
+          },
+          {
+            "title": "获得催眠术，我搬空所有仇人财富",
+            "intro": "【都市种田+囤物资+空间+80年代+两世复仇】陈卫东意外得知老婆和发小的奸情，甚至两个儿子也是他们的野种，他准备跟他们摊牌，却没想到这对狗男女先对他下手，害得他连车带人坠入悬崖，幸好他的灵魂意外与时空"
+          },
+          {
+            "title": "开局竞选村长，我把破村建成天堂",
+            "intro": "许辰大专毕业找不着工作，回村躺平一个月，被亲妈嫌弃得抬不起头。 直到他绑定了美好乡村系统，只要当选村长，全村人越幸福、回流的人越多，他每天进账越多。 修公路、建大棚、复活老茶山、搞直播…… 几年后，外"
+          }
+        ],
         "top_risers": [
           {
-            "title": "80年代，赶海还有谁？",
+            "title": "年代：和老爹进城，结果他入赘了",
+            "change": "+5"
+          },
+          {
+            "title": "重生76，带着四个前妻发家致富",
             "change": "+2"
           },
           {
-            "title": "年代：家住宁古塔，女知青夜敲门",
-            "change": "+1"
-          },
-          {
-            "title": "纵横金融市场，开启完美人生！",
+            "title": "狩猎七零，开局捡漏绝美女知青！",
             "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "赶海：重生千禧年从赶海捕鱼开始",
+            "title": "开局继承美国农场，但我有小绿瓶",
+            "change": "-4"
+          },
+          {
+            "title": "喜当爹还要加彩礼？转身另娶完璧",
             "change": "-2"
           },
           {
-            "title": "荒野夺冠后，我在北美当地主",
-            "change": "-2"
-          },
-          {
-            "title": "人在75，睁眼已是42岁",
+            "title": "重生六零：空间修炼养活全家",
             "change": "-1"
           }
         ],
         "reads_growth": [
           {
-            "title": "狩猎七零，开局捡漏绝美女知青！",
-            "growth": "+1000"
+            "title": "年代：和老爹进城，结果他入赘了",
+            "growth": "+1.0万"
           },
           {
-            "title": "人在75，睁眼已是42岁",
-            "growth": "-3000"
+            "title": "六零耀祖？不！我乃全家顶梁柱！",
+            "growth": "+8000"
           },
           {
-            "title": "人在八零年代，系统早来三十年",
-            "growth": "-5000"
+            "title": "重生年代：下乡前我掏空全城黑市",
+            "growth": "+8000"
           }
         ],
-        "summary": "《80年代，赶海还有谁？》排名上升+2位；《狩猎七零，开局捡漏绝美女知青！》阅读量+1000。"
+        "summary": "新增3本上榜；3本掉出（《暴赚千亿美金从截胡港岛女神开始》、《获得催眠术，我搬空所有仇人财富》、《开局竞选村长，我把破村建成天堂》）；《年代：和老爹进城，结果他入赘了》排名上升+5位；《年代：和老爹进城，结果他入赘了》阅读量+1.0万。"
       },
       "books": [
         {
           "title": "年代：回城前，我在乡下闷声发财",
           "author": "法舟",
-          "reads": "20.1万",
+          "reads": "19.9万",
           "intro": "【重生年代+系统+无戾气+轻松+多女】 韩卫东重生1975年下乡时期 获得年代签到系统 憋屈人生一去不复返 利用先知先觉收获小日子物资库 大山遍地是资源 回城报仇 让仇人好好享受未来人生 本书以轻松为主，无戾气",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe38bc8afc4e65bf5435a2f5f9f6fbfc0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=ncSCB3Mu7RtGB4Rx6lD6L%2FXguI4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe38bc8afc4e65bf5435a2f5f9f6fbfc0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=CpGuNRgsoUGJ37v1tPcAPgBpnnk%3D",
           "url": "https://fanqienovel.com/page/7706381865090812952",
           "keywords": [
             "系统",
-            "年代",
-            "重生"
+            "重生",
+            "年代"
           ]
         },
         {
           "title": "80年代，三个前妻抢着给我送媳",
           "author": "江湖小纯洁",
-          "reads": "13.5万",
+          "reads": "13.7万",
           "intro": "【80年代】【赶山打猎】【乡村】 郝仁穿越80年代，和三个貌美如花的前妻同在一个屋檐下，在这个吃不饱饭的年代，为了和前妻过上好日子，他赶山打猎，抓野猪，斗野狼，滑铲暴揍母老虎。 渐渐的，郝仁感觉事情有点不对劲。 前妻怎么带着一个漂亮姑娘来了？？？ （简介越短，正文越夯~）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6dbedb7b7ab868bbeeac6b6c40fceb44~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=FcpWbosebJaPVKyOzyxPsLu7kKE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6dbedb7b7ab868bbeeac6b6c40fceb44~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=1i%2FuJFPLRp439hrJ%2B3TunyWaT94%3D",
           "url": "https://fanqienovel.com/page/7696051861400325145",
           "keywords": [
             "年代",
@@ -521,41 +552,41 @@
         {
           "title": "六零耀祖？不！我乃全家顶梁柱！",
           "author": "爱吃菜菜的小胖子",
-          "reads": "12.5万",
+          "reads": "13.3万",
           "intro": "【年代+签到5倍返还系统+亲情+家长里短+种田+团宠+护短+发家致富】 六零耀祖？ 扶弟魔姐姐的宝贝弟弟？ 爹娘的宝贝疙瘩？ 爷奶的宝贝小孙子？ 对对对！是我是我都是小爷我！桀桀.... 【叮--今日签到一枚鸡蛋】 【叮--赠人玫瑰,手留余香，系统返还5枚鸡蛋,已存入系统空间】 ........",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc37240a4583d7c25e12e5743ce0b69c8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=aT%2Fj2%2B2SKK%2BPora6teQ2qgzVKOw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc37240a4583d7c25e12e5743ce0b69c8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=1IyAxMhzHSUOaZNcAoAB5fLgcVc%3D",
           "url": "https://fanqienovel.com/page/7708581715547016254",
           "keywords": [
-            "空间",
+            "种田",
             "系统",
-            "年代",
             "团宠",
-            "种田"
+            "空间",
+            "年代"
           ]
         },
         {
           "title": "重生年代：下乡前我掏空全城黑市",
           "author": "路黑别回头",
-          "reads": "11.2万",
+          "reads": "12万",
           "intro": "年代+空间+无AI+不墨迹+多女主 秦羽穿越了，穿到了一个同名同姓的人身上。 一米八五的个头，不是很壮硕，看似一副书生模样，但是却是四九城公认的人形老虎，外号，秦老虎，大冬天的穿件背心还能让人感到暖意的存在。 原身名气太大，总有人无缘无故来挑衅。 家人让他出门交朋友，穿越而来的秦羽把高高在上的大院子都揍了一顿。 让他去当兵，不是在被挑战就是被挑战的路上，最后总是下手没轻没重的，把人打伤了，最轻都是断几根肋骨。 无奈只能让秦羽下乡了，也正好四九城要变天，顺带让秦羽下乡躲祸。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o273f9cce7fe478ef30acf59d868984c4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=4jlAsUgRkS2oZrkxQLCq%2BWLYjRU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o273f9cce7fe478ef30acf59d868984c4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=dtwRPzkxpLRRgjd4HAbmGa4gQZA%3D",
           "url": "https://fanqienovel.com/page/7705154743567387672",
           "keywords": [
+            "重生",
             "空间",
-            "年代",
-            "重生"
+            "年代"
           ]
         },
         {
           "title": "重生69我主动下乡赶山打猎养家",
           "author": "文有财",
-          "reads": "10.6万",
+          "reads": "10.9万",
           "intro": "顶级佣兵铁山，遭仇家穿越机围攻殒命，意外带着秘宝重回16岁。 睁眼时父母还健在，他发誓要弥补上辈子的所有遗憾。 这一次，他主动下乡提前解决房子，等父母和自己汇合。 别人还在为窝头挨饿，他们一家却吃着白面馒头，香喷喷的大米饭。 装满物资的空间仓库就是他最大的底气，手痒带着满级装备进深山溜达，凭顶级佣兵的直觉，打野猪，斗黑瞎子，偶尔和东北虎掰掰手腕。 如今不缺吃穿钱财，铁山摸了摸下巴琢磨：既然重生了，是不是该弥补上辈子遗憾，找个媳妇了。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o214996dbf1b2cf9059dee857e7b8cdcb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=%2BuRvTgpTJtr99IETb7IjdpqEHMs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o214996dbf1b2cf9059dee857e7b8cdcb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=CGKSbzScQY4rQ4p2rvLF5X6th0w%3D",
           "url": "https://fanqienovel.com/page/7706140963810315326",
           "keywords": [
-            "空间",
-            "重生"
+            "重生",
+            "空间"
           ]
         },
         {
@@ -563,11 +594,11 @@
           "author": "花间舞",
           "reads": "9万",
           "intro": "【年代+多女主+打猎+种田+宁古塔原住民】 现代的户外大佬穿越1974年，前妻是青山屯最美女知青，却因为天大乌龙跟原主离了婚。 大佬穿越而来，本想带着三岁的女儿好好过日子，找个漂亮媳妇，过上山村悠闲小日子。 但是没想到村长叔爷送来两个女知青。 林大柱：什么？叔爷，她俩想要租我家房子住？不行！不行...... 村长叔爷：知青点塌了大半。不行也得行，这是命令......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa81d8b34135cb34c782f289fc971c6a5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=WRRB8GkdFPP7JeltaULoyxztJ%2Bk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa81d8b34135cb34c782f289fc971c6a5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=fmgqkx34VX5BGVTzLbgz1QoRpfY%3D",
           "url": "https://fanqienovel.com/page/7706379807721802777",
           "keywords": [
-            "年代",
-            "种田"
+            "种田",
+            "年代"
           ]
         },
         {
@@ -575,7 +606,7 @@
           "author": "酒新词",
           "reads": "9万",
           "intro": "三十六岁的汽修工李建设，一睁眼便穿越到了平行世界的七十年代。 穿越第一天，李建设就想撞死再回去。 42岁的身体，三个儿子一个女儿，还有一个孙子。 第一任老婆病逝。 第二个老婆跟人跑路。 入朝因伤退役，工作指标被父母逼迫给了小弟。 一家子穷得揭不开锅，老父母还要时不时的来吸一口血。 好在，李建设激活了随身空间，种植，养殖。 有了空间，李建设这才安安稳稳的在这个世界立足生根。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ai/p2ofa9282444ed38c3a3de5f2747ed73799~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=mqgMRGfwVomUm5De7R82twqQYkE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ai/p2ofa9282444ed38c3a3de5f2747ed73799~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=CDNOy0YP4gsybpHlYzEeFgaA7sE%3D",
           "url": "https://fanqienovel.com/page/7703962896232877080",
           "keywords": [
             "空间",
@@ -585,14 +616,14 @@
         {
           "title": "年代58：从副食店柜员开始享福",
           "author": "摇钱树树树",
-          "reads": "8万",
+          "reads": "8.3万",
           "intro": "别家穿越者回1958年，不是在四合院里跟禽兽死磕，就是下乡知青苦哈哈。 苏白不一样，他住在邻里和睦的雨儿胡同，父慈子孝，兄友弟恭。 唯一的问题是：觉醒的【好人好事系统】有点不正经，非得去恶心坏人才能拿奖励！ 看着隔壁帽儿胡同95号大院里那群倚老卖老、道德绑架的极品。 再看看自己刚分配的“南锣鼓巷门市部售货员”工作，以及国营店铺墙上“不准打骂顾客！”的标语。 苏白摸着下巴乐了，他的未来稳了！ 自己院里没禽兽不要紧，咱可以站柜台等禽兽上门啊！ 于是，南锣鼓巷多了一个画风清奇的五好青年。 他嘴甜心黑，见人喊姐，掏把水果糖就能让前辈引为知己； 他专治奇葩，谁敢在柜台前倚老卖老，他就用伟人语录把对方怼到怀疑人生！ 别人眼里的基层苦差事，成了苏白的刷分宝地。 从柜台开始，靠着教育禽兽们改邪归正，苏白不断获取盲盒奖励，带着全家和身边人起飞。 苏白苟在门市部低调发育，囤积海量物资，结交三教九流。 等到风云变幻之时，众人赫然发现，这个昔日的小售货员，早已成了四九城谁也惹不起的隐形大亨！ 【年代种田】+【搞笑】+【慢节奏】+【老六】 …… 又名年代：让你做好事，没让你气死人、年代1958：我真是个热心好市民、年代1958：核善的售货员",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba399b26ac758ff286f22d4920d6114d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=TXHq8MFL8pM9n5dI%2BLmLWOci9Cc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba399b26ac758ff286f22d4920d6114d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=9aVYj6gL2SO5PSBDE%2Fjx0%2B6PQ1s%3D",
           "url": "https://fanqienovel.com/page/7707656060265319449",
           "keywords": [
+            "种田",
             "系统",
-            "年代",
-            "种田"
+            "年代"
           ]
         },
         {
@@ -600,21 +631,21 @@
           "author": "邪恶的龙",
           "reads": "7.5万",
           "intro": "“本书纯手打，无AI”“无AI”“无AI”重要事情说三遍。 （平行世界）（空间）（赶海捕鱼）（八块腹肌）（乡村日常）（捕鱼大亨） 现代人周海生魂穿1982小渔村，开局被后妈一家联合亲爹，赶出家门。觉醒情报系统，直接和亲爹断绝关系。 没了极品家人，好在青梅竹马陈月珠和丈母娘一家，对自己无限照顾。 周海生利用情报系统，和青梅竹马陈月珠一起发家致富，终成一代大亨。 情报1：西南一公里，沙滩周围有一片虾蛄区。情报等级：白色。地图显示：可查看。（情报可刷新） 情报2：西南两公里处，红树林区有大量青蟹。情报等级：绿色。地图显示：可查看（情报可刷新） 情报3：西北两公里处，沙滩区域有少量蛏子。情报等级：白色。地图显示：可查看（情报可刷新） 情报4：西北两公里处，礁石区，有大量杂货，情报等级：白色。地图显示：可查看（情报可刷新） 当前宿主刷新次数：1 备注：每日可增加一次刷新次数！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oecdadaa1887919c693802c9df5257189~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=6J6sJcz3ywPd5ASL8DeMMFIWPvU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oecdadaa1887919c693802c9df5257189~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=fgKIAW1eRmb6%2BPfN7u%2BsZU%2FUHYI%3D",
           "url": "https://fanqienovel.com/page/7687612822955494424",
           "keywords": [
+            "系统",
             "空间",
             "青梅竹马",
-            "系统",
             "乡村"
           ]
         },
         {
           "title": "开局六零年，先把黑市掏空",
           "author": "戮骏侯",
-          "reads": "5.8万",
+          "reads": "6万",
           "intro": "四九城下杨家村，穿越而来的杨开，穿越到同名同姓的一个少年身上，因为去黑市被人敲了闷棍，至此故事开始了。 宿主有怨报怨，掏空黑市，逆天改命，奖励【灵泉空间1万立方米，洗精伐髓丹，八极拳精通。】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o93af25901ffccd7e12551a15655627b9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023080&x-signature=Rteuaqp799tS4Qc327Qvht2DHX4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o93af25901ffccd7e12551a15655627b9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085520&x-signature=agfwuNeSQBgKAw4fHb3Ss0st9vo%3D",
           "url": "https://fanqienovel.com/page/7690928881443802174",
           "keywords": [
             "空间"
@@ -623,42 +654,28 @@
         {
           "title": "重生六零年代，从复制野猪开始",
           "author": "十三个瓜",
-          "reads": "5.6万",
+          "reads": "5.5万",
           "intro": "【年代】【六零】【微群像】【家长里短】 曹昆穿越到了六零年代，重组家庭，天崩开局。 幸好他有一个随身的复制系统。 只要复制一样东西，就能无限获取。 开局用野猪肉打开渠道，铺开关系网，再凭借一种种顶级的资源，在这个物资稀缺的时代，创造了属于自己的神话。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5caaf056697559a8e0b48abfa2307465~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=Nf7wOW5MvvRPYS1mtneZXHg3T9w%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5caaf056697559a8e0b48abfa2307465~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=H8MBr5USYAQ%2FnyyCZQGAV42pBX4%3D",
           "url": "https://fanqienovel.com/page/7705862840585833534",
           "keywords": [
             "系统",
-            "年代",
-            "重生"
+            "重生",
+            "年代"
           ]
         },
         {
           "title": "人在八零年代，系统早来三十年",
           "author": "张成公子",
-          "reads": "5万",
+          "reads": "4.9万",
           "intro": "人在八零年代，老年逆袭系统早到三十年。 【五十四岁，你已经在天桥底下生活了几年】 【老年逆袭系统加载完成，你是否有勇气逆袭人生？】 【你被人算计一生，站在桥洞内，你已经很久没有吃过一顿饱饭！】 【请吃一顿饱饭，奖励体质＋5，金钱＋200】 刚刚干完农活，年仅二十岁的秦长生看了一眼面板上的系统任务。 这系统似乎来早了。 同时原本在2016非常难完成的任务，在八零年代却非常轻松的完成。 依靠着老年逆袭系统，秦长生轻松走上了人生巅峰。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5c487707fc182b00119ac50e8f3c2fe6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=AsKz%2FUZFHdhupCN0RW7iVX%2FgSmo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5c487707fc182b00119ac50e8f3c2fe6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=Ob0th6SO%2FHqPpNHxvXqpGnYIpAU%3D",
           "url": "https://fanqienovel.com/page/7707987141610982425",
           "keywords": [
             "逆袭",
             "系统",
-            "八零",
-            "年代"
-          ]
-        },
-        {
-          "title": "喜当爹还要加彩礼？转身另娶完璧",
-          "author": "一封七零情书",
-          "reads": "5万",
-          "intro": "「七零➕两界穿梭➕致富➕空间➕爽文」 上辈子，陈恒为了一个渣女抛妻弃女。 可后果就是被绿一辈子。 劳累一辈子，临死才知道，三个孩子，一个亲生的都没有。 重生一次，竟然重生到喜当爹的这天。 对方在气势汹汹地要加600块钱彩礼。 呵？ 他转头娶了上辈子因为误会错过的女知青沈静琬。 可他也没想到，洗去遮掩过后，她竟然长了张绝美容颜。 看着家里吃的玉米糊糊，清汤寡水，还有一屁股债。 他竟然觉醒了“倒爷系统”，穿梭在两界间。 上辈子，家破人亡。 这辈子，他暴富带飞全家！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5fc82e05437996707a21aa09ad220e3d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=4P5zDCvM%2BLP8Et7oltKtwKfWA6Q%3D",
-          "url": "https://fanqienovel.com/page/7703483069465889816",
-          "keywords": [
-            "七零",
-            "空间",
-            "系统",
-            "重生"
+            "年代",
+            "八零"
           ]
         },
         {
@@ -666,33 +683,19 @@
           "author": "猫十八",
           "reads": "4.9万",
           "intro": "【年代爽文、赶山、发家致富、心狠手辣、轻松诙谐、多女主】 穿越1976年，李越山不想被继母继续刁难，自愿下乡，走向大兴安岭。 【叮！今日可刷视频数量：3！】 【观看完本视频，你获得词条——我有一个好身体！】 【观看完本视频，你获得物品——神秘的种子！】 大雪封山，就在别人为了几斤苞米面抢破头，闹翻天的时候。 冰天雪地里，李越山正搂着多位红颜知己，喝着冰镇啤酒唰着火锅。 这才是穿越者该有的幸福生活！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o440567136720b4afe6cdf853b95af8a1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=sz9CpQAcvF4%2F7TwYmnoAoegbhPE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o440567136720b4afe6cdf853b95af8a1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=Zg09aoTybUB0oDD%2B7whVy3DC644%3D",
           "url": "https://fanqienovel.com/page/7706753531797048344",
           "keywords": [
-            "七零",
-            "年代"
-          ]
-        },
-        {
-          "title": "重生六零：空间修炼养活全家",
-          "author": "忘崽面包",
-          "reads": "4.2万",
-          "intro": "【年代+空间+种田+打猎+医术+修炼+养活全家】 1960年，李家沟。 十七岁的李胜利被野猪挑中胸口，现代社会撞“大运”的李胜利穿越而来，接手了这个穷得叮当响的家：父亲咳血卧床，母亲挣工分养家，三个弟妹饿得皮包骨头。 可就是这么一个穷家，却让他这个前世的孤儿尝到了“家”的滋味。 原身拿命给他换来了一场造化，野猪撞碎的玉佩里藏着一座空间：黑土地可以加速农作物生长，灵泉能强身健体，洗髓丹脱胎换骨，还有传承的道家内丹功法可以修炼。 这年头，吃不饱肚子是常态，可他偏不信。 别人挖野菜填肚子，他在空间里种粮种菜；别人饿得眼发黑，他拎弓上山，野兔野鸡一箭一个，挖参采药换钱粮。 父亲的病他亲手调理，弟妹的肚子他负责管饱，家里的重担由他来扛。 这一世，李胜利从护林员干起，去县城黑市淘老玉升空间，给钢铁厂厂长儿子治病换人情，一步一步把路走宽。 山里有狼有野猪，山外有明枪暗箭，可他李胜利既然来了，就得带着一家人在这个缺吃少穿的年月里站稳脚跟，挺直腰杆，活出个人样来！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odbc4d81774c3291c3434a18fe45d7f4d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=svVvu97zQhyg7g1o0BOZ%2FcgEO5U%3D",
-          "url": "https://fanqienovel.com/page/7701619668221430846",
-          "keywords": [
-            "空间",
             "年代",
-            "种田",
-            "重生"
+            "七零"
           ]
         },
         {
           "title": "重生76，带着四个前妻发家致富",
           "author": "冒冒",
-          "reads": "4.1万",
+          "reads": "4.8万",
           "intro": "周卫民临死前才发现三个子女都不是亲生的，在惩治了奸夫淫妇后，他也不堪承受病魔的折磨，自杀身亡。没想到一睁眼他居然回到了76年，正好是奸夫淫妇设计陷害他的那个晚上。他果断将计就计，让奸夫淫妇锁死，再慢慢复仇。同时，他进山打猎，赚钱第一桶金，再开收购点，不断积累财富，最终靠着勤劳和先知，成为了首富，带着四个前妻和父母过上了好日子。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ai/p2o7f51fe9440d01bb0dc5f4287c527242b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=HLdtFKyIq5xLvz38QFfi44ZKLYM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ai/p2o7f51fe9440d01bb0dc5f4287c527242b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=kKP8n4PJZjm1yAfZh46tPqRCqns%3D",
           "url": "https://fanqienovel.com/page/7712425285085301784",
           "keywords": [
             "复仇",
@@ -700,31 +703,62 @@
           ]
         },
         {
+          "title": "喜当爹还要加彩礼？转身另娶完璧",
+          "author": "一封七零情书",
+          "reads": "4.8万",
+          "intro": "「七零➕两界穿梭➕致富➕空间➕爽文」 上辈子，陈恒为了一个渣女抛妻弃女。 可后果就是被绿一辈子。 劳累一辈子，临死才知道，三个孩子，一个亲生的都没有。 重生一次，竟然重生到喜当爹的这天。 对方在气势汹汹地要加600块钱彩礼。 呵？ 他转头娶了上辈子因为误会错过的女知青沈静琬。 可他也没想到，洗去遮掩过后，她竟然长了张绝美容颜。 看着家里吃的玉米糊糊，清汤寡水，还有一屁股债。 他竟然觉醒了“倒爷系统”，穿梭在两界间。 上辈子，家破人亡。 这辈子，他暴富带飞全家！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5fc82e05437996707a21aa09ad220e3d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=zegxhDy0KJmfq4KzD9lT5xDYrdk%3D",
+          "url": "https://fanqienovel.com/page/7703483069465889816",
+          "keywords": [
+            "系统",
+            "重生",
+            "空间",
+            "七零"
+          ]
+        },
+        {
+          "title": "重生六零：空间修炼养活全家",
+          "author": "忘崽面包",
+          "reads": "4.1万",
+          "intro": "【年代+空间+种田+打猎+医术+修炼+养活全家】 1960年，李家沟。 十七岁的李胜利被野猪挑中胸口，现代社会撞“大运”的李胜利穿越而来，接手了这个穷得叮当响的家：父亲咳血卧床，母亲挣工分养家，三个弟妹饿得皮包骨头。 可就是这么一个穷家，却让他这个前世的孤儿尝到了“家”的滋味。 原身拿命给他换来了一场造化，野猪撞碎的玉佩里藏着一座空间：黑土地可以加速农作物生长，灵泉能强身健体，洗髓丹脱胎换骨，还有传承的道家内丹功法可以修炼。 这年头，吃不饱肚子是常态，可他偏不信。 别人挖野菜填肚子，他在空间里种粮种菜；别人饿得眼发黑，他拎弓上山，野兔野鸡一箭一个，挖参采药换钱粮。 父亲的病他亲手调理，弟妹的肚子他负责管饱，家里的重担由他来扛。 这一世，李胜利从护林员干起，去县城黑市淘老玉升空间，给钢铁厂厂长儿子治病换人情，一步一步把路走宽。 山里有狼有野猪，山外有明枪暗箭，可他李胜利既然来了，就得带着一家人在这个缺吃少穿的年月里站稳脚跟，挺直腰杆，活出个人样来！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odbc4d81774c3291c3434a18fe45d7f4d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=z9eqc1cQ0%2BOYjCwIgtp0%2B8i%2Fqjs%3D",
+          "url": "https://fanqienovel.com/page/7701619668221430846",
+          "keywords": [
+            "种田",
+            "重生",
+            "空间",
+            "年代"
+          ]
+        },
+        {
           "title": "纵横金融市场，开启完美人生！",
           "author": "飘渺星空",
-          "reads": "3.8万",
+          "reads": "4万",
           "intro": "疯狂敛财！快节奏！多女主！纯情者勿入！ 重生回来，李宗良凭借记忆，纵横国际原油期货市场，赚取庞大外汇，投资国内，地产，科技，能源，汽车……推动龙国整个的发展速度！美女，学业，金钱，事业通通唾手可得！享受完美人生！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of868705ca289f802a9a708f4705e1f46~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=v2A8aiogKVlxO02mtmuLxOaiJxo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of868705ca289f802a9a708f4705e1f46~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=9xUhGxVF6YqDPZGVYHzWa1LMtP0%3D",
           "url": "https://fanqienovel.com/page/7710247553056377880",
           "keywords": [
             "重生"
           ]
         },
         {
-          "title": "开局继承美国农场，但我有小绿瓶",
-          "author": "疾声大呼",
-          "reads": "3.4万",
-          "intro": "【萌宠】、【牧场】、【神豪】、【日常】 穿越而来的张启航继承了美国二大爷的农场，签完字就背负了30万美元的债务，没办法的他只好通过世界杯赚了亿点点钱还债。 幸运的是他还发现了二大爷留下来的金手指，一个绿色的小瓶子。 于是他的月亮农场成为了全世界所有有钱人都向往的地方。 这里有黄石河的顶级虹鳟鱼； 有浇了小绿瓶神秘液体后口感最顶级的黑松露； 有世界级纯血马和最纯血的和牛肉； 还有抗衰老效果是普通奢侈品10倍的薰衣草精华； 当然，也少不了各种各样的小动物。 看张启航如何把一个小农场发展成世界级的观光农场，顺便享受农场的悠闲生活。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6141359b29e3c26bc9c582981a3b93fb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=m3LqUSmZv%2F02Zsfzwevxvfuodgw%3D",
-          "url": "https://fanqienovel.com/page/7699020279523068952",
-          "keywords": []
+          "title": "年代：和老爹进城，结果他入赘了",
+          "author": "张紫淇",
+          "reads": "3.8万",
+          "intro": "张国安穿越到五十年代，还有个不学无术的老爹。 父子俩在村里人憎狗嫌，但日子倒安稳。 只因他爹脸皮厚、有特长。 直到三年自然灾害到来，他们的好日子到头了。 无奈之下，父子俩踏上了逃荒之路。 张国安本以为要吃糠咽菜，却没想到他老爹的骚操作却接连给他带来了惊喜。 自此，父子俩的幸福人生才刚刚开始...",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obcdf36c5c5bdb7daf02fb39507d4f94e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=J0oEDD5KkekyPYcR5U0X%2FKF%2Fd7M%3D",
+          "url": "https://fanqienovel.com/page/7704302442103458878",
+          "keywords": [
+            "逃荒",
+            "年代"
+          ]
         },
         {
           "title": "80年代，赶海还有谁？",
           "author": "调皮的二",
           "reads": "3.3万",
           "intro": "一跤摔进1985年，林海睁眼就成了渔村人人嫌弃的懒鬼老四。 　　三个嫂子正闹着分家，指着鼻子骂他好吃懒做，爹娘护犊子硬扛着不分。 　　可他兜里比脸还干净，连请姑娘吃颗糖都掏不出钱。 　　好在天无绝人之路，脑中“叮”一声响，随机情报系统绑定成功！ 　　【下午四点红树林退潮，青蟹出没】 　　【上午九点礁石区垂钓，石斑鱼上钩】 　　别人赶海靠天吃饭，他赶海等于捡钱。 　　青蟹论桶装，石斑鱼专挑五斤以上的黑货，沙蟹蛤蜊海鲈鱼顺手就来。 　　破竹竿一甩就是一条好货，烂胶鞋一踩就是满桶海鲜。 　　从被嫂子骂“懒鬼”到全家人追着问“明天还去不”，从兜比脸干净到两天挣了五十八块。 　　这年代，一个工人一个月才挣几个钱？ 　　可钱好挣，媳妇难追。 　　镇上卫生院那个扎两条辫子的苏晚晴，爹是中学老师，吃公家饭的，凭啥看上他这个渔村穷小子？ 　　“娘，我就要娶她。” 　　“你拿什么娶？” 　　“我赶海养她。” 　　且看一个后世社畜，如何靠情报系统在80年代海边搅动风云，从被分家的穷老四，一步步成为渔村第一个万元户，顺带把那个爱挖海蛎子的姑娘娶回家！ 　　赶海捡钱+系统情报+年代暴富，放心入坑！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o19a68257ffc0cea523d7231557953fad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=4BTQhwuYIceTgztr1V0N3f58c2w%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o19a68257ffc0cea523d7231557953fad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=r52PMpCVsdf5usou5zEDbTtaqwA%3D",
           "url": "https://fanqienovel.com/page/7689409004962860057",
           "keywords": [
             "系统",
@@ -736,22 +770,22 @@
           "author": "燕冰单",
           "reads": "3.3万",
           "intro": "【系统灵泉】【种田养殖】【赶山打猎】【年代日常】 前世土匪进村，张怀山家破人亡，躲在山里当了一辈子山狗子。 如今他重回这个全民吃不饱的年代，开局觉醒系统，还赠送了灵泉空间。 从此他踏雪赶山，密林寻货，飞禽走兽皆收入囊中。 别人还在温饱挣扎的时候，他手握系统灵泉空间，打猎种田，囤货致富，逍遥深山！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00a317556cca5aba2b105d090de4d890~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023084&x-signature=votlJLkttCPtJM7MIh7dbrTjurQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00a317556cca5aba2b105d090de4d890~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085523&x-signature=HiuUzTz7zBeKFSnkJImErS5Vrto%3D",
           "url": "https://fanqienovel.com/page/7706169196060625945",
           "keywords": [
-            "空间",
             "囤货",
+            "种田",
             "系统",
-            "年代",
-            "种田"
+            "空间",
+            "年代"
           ]
         },
         {
           "title": "赶海：重生千禧年从赶海捕鱼开始",
           "author": "安徽小老表",
-          "reads": "3.2万",
+          "reads": "3.1万",
           "intro": "【重生】+【赶海】+【捕鱼】+【发家致富】+【产业布局】+【远洋探险】 前世的秦海，被恶毒心机女蒙蔽，成了冤大头、接盘侠！ 怒杀两人后，秦海投海自杀。 结果在意识消散的前一刻觉醒系统，重生回到 2000 年。 这时候的秦风，才刚满 18 岁，父母健在，大哥二哥还活着，大姐小妹还没有被生活压弯腰！ 一切.......都还来得及！ 这一世，看秦海如何改变自身命运！ 简介无力，请移步征文！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8c347056db83e6bfdee4b776d4f5754d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=44bPBIpTqqMsUi%2F2xLm%2BYiOR6vo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8c347056db83e6bfdee4b776d4f5754d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=RCpSEjIdvYyKgNSMzkmgPdXrytU%3D",
           "url": "https://fanqienovel.com/page/7692756598942338072",
           "keywords": [
             "系统",
@@ -759,26 +793,23 @@
           ]
         },
         {
+          "title": "开局继承美国农场，但我有小绿瓶",
+          "author": "疾声大呼",
+          "reads": "3.1万",
+          "intro": "【萌宠】、【牧场】、【神豪】、【日常】 穿越而来的张启航继承了美国二大爷的农场，签完字就背负了30万美元的债务，没办法的他只好通过世界杯赚了亿点点钱还债。 幸运的是他还发现了二大爷留下来的金手指，一个绿色的小瓶子。 于是他的月亮农场成为了全世界所有有钱人都向往的地方。 这里有黄石河的顶级虹鳟鱼； 有浇了小绿瓶神秘液体后口感最顶级的黑松露； 有世界级纯血马和最纯血的和牛肉； 还有抗衰老效果是普通奢侈品10倍的薰衣草精华； 当然，也少不了各种各样的小动物。 看张启航如何把一个小农场发展成世界级的观光农场，顺便享受农场的悠闲生活。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6141359b29e3c26bc9c582981a3b93fb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=rPlZT35SQcP7hcGUNlnaCT0slAU%3D",
+          "url": "https://fanqienovel.com/page/7699020279523068952",
+          "keywords": []
+        },
+        {
           "title": "这黑老大劝年轻人不要误入歧途？",
           "author": "青山病院扛把子",
-          "reads": "3.1万",
+          "reads": "3万",
           "intro": "（观生爷作者新书） 一则采访突然火遍网络，一个愣头青博主跑到五星级大酒店抓了个最面善的男人做采访，男人也很和蔼配合了采访，在镜头前给年轻人选择工作的建议，给他们忠告，不要打打杀杀，不要误入歧途，看起来十分和善。 但视频发出后，评论区有人认出了男人，发出爆鸣：博主你怎么敢的啊！这位是正儿八经的黑道大哥！和义盛的坐馆啊！ 至此，这则采访一夜爆红，连带着博主和那位名为陈永安的大佬名声大噪，事迹被人越挖越多。 比如电影《黑道2：恶路风云》里向天哥的原型，又比如当年的事迹很多放到现在都没法说，又比如混了一辈子黑一天牢没坐过，意思梨花飘落在你窗前等等，诸如此类传言遍地都是。 声称国台都拿不到的独家，被一个小博主蹲到了，不得不说胆子真是肥嘟嘟的。 但对此，陈永安表示很冤枉。 不是，他怎么就成黑道大哥了？ 天可怜见，他和义盛集团可是正儿八经的正经企业！赚的都是干净钱！他不但是和义盛董事长，感动华国十大人物，华国十大杰出青年，华国十大杰出企业家！ 只不过手下人看着画风确实有点奇怪罢了。 这一切，还得从一场重生说起，陈永安重生在1998年。 上辈子他没得选，他发誓，这辈子一定要做个好人！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2d78f3bd75cb2268833fcaf4f61592da~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=P9GVV86VHZYHL0rQuHCGBZEg8so%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2d78f3bd75cb2268833fcaf4f61592da~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=jb%2BLNIyUMu%2BL5FCG%2FfS5Pm533M8%3D",
           "url": "https://fanqienovel.com/page/7697878746144984126",
           "keywords": [
             "重生"
-          ]
-        },
-        {
-          "title": "年代：和老爹进城，结果他入赘了",
-          "author": "张紫淇",
-          "reads": "2.8万",
-          "intro": "张国安穿越到五十年代，还有个不学无术的老爹。 父子俩在村里人憎狗嫌，但日子倒安稳。 只因他爹脸皮厚、有特长。 直到三年自然灾害到来，他们的好日子到头了。 无奈之下，父子俩踏上了逃荒之路。 张国安本以为要吃糠咽菜，却没想到他老爹的骚操作却接连给他带来了惊喜。 自此，父子俩的幸福人生才刚刚开始...",
-          "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2obcdf36c5c5bdb7daf02fb39507d4f94e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=JOqrRcroX0q2fDVR%2FhgqMbk5lOU%3D",
-          "url": "https://fanqienovel.com/page/7704302442103458878",
-          "keywords": [
-            "年代",
-            "逃荒"
           ]
         },
         {
@@ -786,11 +817,24 @@
           "author": "小酒卒",
           "reads": "2.8万",
           "intro": "【男频，男频，男频】 【穿越，无系统，没空间，不憋屈，纯手搓，偏日常，轻度文抄公】 徐青松上辈子没过几天好日子。 穿越后的他只想钱够花，人够闲，好好的享受生活。 嗯，先把跑路的前对象的妹妹领回家当小保姆。 也要维持好跟几个姐姐（招娣，盼娣，来娣）的关系。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o05a54cfdcad088b95b43256945b0c318~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=FkEf%2BE1WFZAoTdeg%2FxCYjQy3gt0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o05a54cfdcad088b95b43256945b0c318~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=fu1zeejQM2XoP5XEq5ivd1Jq4fE%3D",
           "url": "https://fanqienovel.com/page/7703488753498590233",
           "keywords": [
+            "系统",
+            "空间"
+          ]
+        },
+        {
+          "title": "年代：下乡后被美女知青包围了",
+          "author": "名字已经重复",
+          "reads": "2.7万",
+          "intro": "【重生年代+知青下乡+种植空间+女儿国国王】 【多女主+轻松+无戾气+不憋屈】 牛大壮重生回到后娘帮他报名下乡之后的时间 立刻把亲爹吊在房梁上用皮带抽 再把爷爷留下的工作卖掉，不能便宜他们 再帮无血缘弟弟报名下乡，送去大西北 带着房契直接去了鸭绿江畔 牛大壮悟性通天，领悟合欢功 意外救了女儿国国王... 深山老林到处都是资源 牛大壮过上了幸福的生活 本书全程轻松不憋屈，无戾气",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6ce82276d825fb161531531626be044e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=4jJBgb4IWGIMWxH79vgWmcOq6HY%3D",
+          "url": "https://fanqienovel.com/page/7714113381749247038",
+          "keywords": [
+            "重生",
             "空间",
-            "系统"
+            "年代"
           ]
         },
         {
@@ -798,83 +842,67 @@
           "author": "先初后夏",
           "reads": "2.7万",
           "intro": "【年代重生＋渔村收购站＋搞钱搞钱＋倒爷+打脸不圣母】 重生1988，开局就是地狱模式。 赌债2400块三天到期，债主上门要打断他爹的腿，全村等着看这个烂仔笑话。 可陈浪笑了。 他脑子里多了个「商眼系统」：能提前锁定哪艘船捞了石斑龙趸，还能把快死的鱼养得活蹦乱跳。 别人三块收的杂鱼，他转手卖给国营饭店翻六七倍； 别人抢破头的紧俏货，他一桶一桶往县城送。 上一世他败光家业、眼看心上人嫁人受气； 这一世，他要让全家顿顿吃肉，把仇人刘大东的收购站，连本带利拿下来！ 1988年的海，就是他的印钞机。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of30c3ef4916bbbf79829f0559797a628~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=fhQWGF%2BfxeuwZNIzw%2B0wbpVW7fo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of30c3ef4916bbbf79829f0559797a628~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=D88mMTjQpFsmSQkomF2IWhlGl%2Fs%3D",
           "url": "https://fanqienovel.com/page/7701378927641496601",
           "keywords": [
             "系统",
-            "年代",
-            "重生"
+            "重生",
+            "年代"
           ]
         },
         {
-          "title": "暴赚千亿美金从截胡港岛女神开始",
-          "author": "极地苍狼",
+          "title": "穿越六十年代成为老登的悠闲生活",
+          "author": "下酒小菜",
           "reads": "2.6万",
-          "intro": "【都市种田+重生+年代+创业暴富+系统】叶辰一觉醒来，发现枕边人居然是无数男人梦寐以求的不老女神！ 与此同时，天降截胡系统，只要截胡名人，就可以获得奖励，奖励包含但不限于：现金、超前技术、各种情报、各种不动产…… 从此以后，叶辰不是在截胡，就是在截胡的路上！ 截胡港岛女神，女神帮他打理公司；截胡港岛股神，股神帮他炒股；截胡港岛厨神，厨神帮他打造餐饮帝国；截胡娱乐教父，娱乐教父帮他打造娱乐帝国…… 他还抢先截胡了DVD、电脑、手机、芯片、人工智能等先进技术，成为无数科技巨头的噩梦！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o084f5130c054c16f16b40b393640b587~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=z1xyeDVgWRGQML%2FArXGAwn1l8D0%3D",
-          "url": "https://fanqienovel.com/page/7702866689532120126",
+          "intro": "【年代＋空间＋发家致富＋日常】 一觉醒来，陈怀远穿越到1959年，快要年满60的老登身上，在这个特殊年代，开启了属于他的养老生涯！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o471d17e0fa6ad6a8ee1bf0e4e5f05073~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=zxDAynRGsS4%2FVZnDpBqeffYAwBE%3D",
+          "url": "https://fanqienovel.com/page/7711963386774309912",
           "keywords": [
-            "系统",
-            "年代",
-            "都市",
-            "种田",
-            "重生"
+            "空间",
+            "年代"
           ]
         },
         {
           "title": "带着豆包回到2014年！",
           "author": "我是曹丞相大人",
-          "reads": "2.6万",
+          "reads": "2.4万",
           "intro": "无系统都市文，非要问系统，那就都是豆包。 回到十二年前是什么感觉？ 估计没有人知道。 袁昆痛并快乐着，一觉醒来回到十二年前高考前夕。 好消息他还带着豆包重生了，那还等什么？ 浪就行了！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4926d8d217d62a787f8facc8e2473c0c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=lNA7BDtrK9XDPcWX%2FRNXdrs%2FdzI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4926d8d217d62a787f8facc8e2473c0c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=p7LrhxjupbnQgsNRCkMvrvzb4LI%3D",
           "url": "https://fanqienovel.com/page/7703524051167235097",
           "keywords": [
-            "系统",
             "都市",
-            "重生"
-          ]
-        },
-        {
-          "title": "获得催眠术，我搬空所有仇人财富",
-          "author": "安镜子",
-          "reads": "2.4万",
-          "intro": "【都市种田+囤物资+空间+80年代+两世复仇】陈卫东意外得知老婆和发小的奸情，甚至两个儿子也是他们的野种，他准备跟他们摊牌，却没想到这对狗男女先对他下手，害得他连车带人坠入悬崖，幸好他的灵魂意外与时空珠融合，获得一次重生机会和催眠术；在重生前，他利用催眠术，搬空老婆、发小等所有仇人的财富，把他们全都送进大牢，然后带着囤积的物资和先进的科技回到80年代；重生后，他一边利用囤积的物资和先进的科技，发展事业，成为全球首富，成为全球科技霸主，一边继续报复所有仇人；两世复仇，带来双倍的快感……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6fc28f3e463b8a9360a6b7cd8c07ebbf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=YKep1ed%2Fx5W0%2FEudQnDlJ3r1nvY%3D",
-          "url": "https://fanqienovel.com/page/7702864031895260222",
-          "keywords": [
-            "空间",
-            "复仇",
-            "年代",
-            "都市",
-            "种田",
-            "重生"
-          ]
-        },
-        {
-          "title": "开局竞选村长，我把破村建成天堂",
-          "author": "炒肉加鸡蛋",
-          "reads": "2.4万",
-          "intro": "许辰大专毕业找不着工作，回村躺平一个月，被亲妈嫌弃得抬不起头。 直到他绑定了美好乡村系统，只要当选村长，全村人越幸福、回流的人越多，他每天进账越多。 修公路、建大棚、复活老茶山、搞直播…… 几年后，外出打工的村里人全回来了，家家住新房、户户有分红。 曾经嫌弃他的人挤破头想把户口迁回来：许村长，我们村还收人不？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o965f80a94ac3959951279ba8ba17be07~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=sBiIT2dah9eeN7eR%2FmGUj6%2B4Dqw%3D",
-          "url": "https://fanqienovel.com/page/7701912137932737560",
-          "keywords": [
             "系统",
-            "乡村",
-            "直播"
+            "重生"
           ]
         },
         {
           "title": "荒野夺冠后，我在北美当地主",
           "author": "浪奕尘",
-          "reads": "2.4万",
+          "reads": "2.3万",
           "intro": "【种田基建+赶海冬猎+硬核美食+猛兽萌宠+悠闲日常】 荒野独居夺冠，喜提千万美金！ 厌倦了都市喧嚣的陆远，转身在太平洋畔，全款买下一座百年山海庄园。 背靠原始森林，面朝私人海湾，开启神仙地主生活！ 满级生存手艺在身，硬核基建信手拈来： 引高山温泉入室，建恒温地热花房。 窗外暴雪封山，屋内暖如春日，蔬果挂满枝头！ 山海寻鲜，四季三餐不重样： 开游艇出海，捞斑点虾、捕帝王蟹、钓深海石斑； 背猎枪进山，猎美洲马鹿、挖极品松茸、采野生浆果。 大雪天围炉夜话，架起铜锅涮鹿肉，馋哭一众老外！ 不知不觉，庄园里的“食客”也越来越离谱： 威猛的北美狼犬看家护院； 贪吃的两百斤小黑熊帮忙看守果园； 就连美国国鸟白头海雕，都赖在屋顶当起了防空总司令！ 劈柴烧火，牧马巡山。 左牵狼，右抱熊，肩扛海雕。 这里没有内卷与焦虑，只有山海间的极致浪漫与人间烟火！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5d9cb6e8baadc7a6a4e4f51cd3f96bcc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798023088&x-signature=JDh6RgSl4RBWRMtF8YOGF5T%2Bjoo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5d9cb6e8baadc7a6a4e4f51cd3f96bcc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798085528&x-signature=uPn1TbKW06jSjoMzY8PaBJOW3AU%3D",
           "url": "https://fanqienovel.com/page/7706533777203268632",
           "keywords": [
-            "美食",
             "基建",
             "都市",
-            "种田"
+            "种田",
+            "美食"
+          ]
+        },
+        {
+          "title": "断亲下乡，从搬空黑市开始逆袭",
+          "author": "九叶溪",
+          "reads": "2.2万",
+          "intro": "【多女主＋空间异能＋乡村志怪+杀伐果断+寻宝+微克+伪人】 　　末世异能者江凡与尸王同归于尽，重生到七十年代一个同名少年身上。 　　开局遭人敲闷棍，他反手搬空黑市复仇。 　　特殊时期，主动从四九城去昌平下乡投奔姑姑。 　　本想靠着空间和异能，打猎种田，娶个漂亮媳妇，在那个买啥都要票的年代舒舒服服过日子。 　　没想到来到乡下之后，江凡发现身边的女知青和俏村花的气运被夺… 这个世界远没有他想象中简单。",
+          "cover": "//p1-tt.byteimg.com/origin/novel-static/5cb03bd354145bc7815a5e09d4b15cfc",
+          "url": "https://fanqienovel.com/page/7695401568027298878",
+          "keywords": [
+            "复仇",
+            "逆袭",
+            "种田",
+            "末世",
+            "重生",
+            "空间"
           ]
         }
       ]
