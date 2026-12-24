@@ -1,87 +1,99 @@
 {
   "type": "抗战谍战",
-  "date": "2026-12-23",
-  "prev_date": "2026-12-22",
+  "date": "2026-12-24",
+  "prev_date": "2026-12-23",
   "category": {
     "name": "抗战谍战",
     "trend": {
-      "new_count": 0,
-      "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
+      "new_count": 2,
+      "dropped_count": 2,
+      "new_books": [
+        "民国：留学苏德，执教黄埔一期！",
+        "重生抗战：开局激活复制系统"
+      ],
+      "dropped_books": [
+        {
+          "title": "抗日：系统傍身，奉化老乡",
+          "intro": "【无AI，纯手工】 民国15年，我从奉化踏上征途，开始了军旅生涯，本党本军所到之处，民众竭诚欢迎，真可谓是占尽天时，那种勃勃生机，万物竞发的境界，犹在眼前，短短数年后，淞沪竟至于一变而为我的葬身之地了"
+        },
+        {
+          "title": "四合院：我从四三年开始打鬼子",
+          "intro": "穿越四三年北平，从打鬼子开始，抗战文，无ai，作者有两本百万完结文，可以去看看前面的文，没有任何一本是ai作品，不喜欢ai的读者可以放心入坑。 文风偏轻松搞笑。"
+        }
+      ],
       "top_risers": [
         {
-          "title": "强闯军区被捕？我带国家去抗战！",
-          "change": "+3"
-        },
-        {
           "title": "抗战：你这个军阀怎么这么恶心",
-          "change": "+3"
+          "change": "+2"
         },
         {
-          "title": "无声1937",
+          "title": "你管这叫警察？重炮都架租界口了",
           "change": "+2"
+        },
+        {
+          "title": "决战朝鲜之士兵为王",
+          "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "北平37：从抽到警局到拥兵百万",
-          "change": "-2"
+          "title": "谍战：开局强化肾脏，横扫上海滩",
+          "change": "-4"
         },
         {
-          "title": "开局桂系，我要下南洋",
-          "change": "-2"
+          "title": "亮剑：李云龙十四岁入黄埔一期",
+          "change": "-4"
         },
         {
-          "title": "西北军少帅，打造最强抗日阵容！",
-          "change": "-2"
+          "title": "手握原始股，一路打到抗美援朝！",
+          "change": "-4"
         }
       ],
       "reads_growth": [
         {
+          "title": "决战朝鲜之士兵为王",
+          "growth": "+1.7万"
+        },
+        {
           "title": "强闯军区被捕？我带国家去抗战！",
-          "growth": "+1.2万"
+          "growth": "+8000"
         },
         {
           "title": "无声1937",
-          "growth": "+1.1万"
-        },
-        {
-          "title": "开局代理总督，打造南洋海上帝国",
-          "growth": "+9000"
+          "growth": "+8000"
         }
       ],
-      "summary": "《强闯军区被捕？我带国家去抗战！》排名上升+3位；《强闯军区被捕？我带国家去抗战！》阅读量+1.2万。"
+      "summary": "新增2本上榜；2本掉出（《抗日：系统傍身，奉化老乡》、《四合院：我从四三年开始打鬼子》）；《抗战：你这个军阀怎么这么恶心》排名上升+2位；《决战朝鲜之士兵为王》阅读量+1.7万。"
     },
     "books": [
       {
         "title": "抗战：四合院，长征到人民的名义",
         "author": "抗战民兵",
-        "reads": "30.2万",
+        "reads": "29.2万",
         "intro": "抗战+亮剑+四合院+抗美+自卫战+人民的名义。 李文峰穿越到12.9运动前夕，成为燕大的学生。 家住南锣鼓巷95号，姐姐李翠花是傻柱的母亲。 加入组织，领导运动。 长征时期成为师长，下属李云龙、丁伟、孔捷、程瞎子。 抗战时期成为副旅长，一路不断晋升。 从抗美战争，自卫反击战，军改，进步到了人民的名义。 傻柱的亲舅舅，李云龙的老领导。 赵蒙生父亲的上级，陈岩石的老首长。 …… 四合院，李文峰的警卫员一手镇压。 抗战，成为鬼子的克星。 抗美，让鹰酱损失惨重。 自卫战，痛批贵妇人，提拔雷军长。 军改，高城的父亲就像新兵蛋子。 人民的名义，赵立春想拜见，都得在门口站一个小时。 …… 李文峰——最锋利的剑！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o64afb3dad4e4f8d9dda491bbe30d1a94~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=tEl87rIA8sPXC2%2BceafHLXRAYFA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o64afb3dad4e4f8d9dda491bbe30d1a94~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=bXvVWeG%2BBAAy1s%2BtCLtIpkqkXQM%3D",
         "url": "https://fanqienovel.com/page/7683431170494712857",
         "keywords": []
       },
       {
         "title": "我是皇帝我怕谁？",
         "author": "鸢尾鸟1",
-        "reads": "24.7万",
+        "reads": "24.6万",
         "intro": "一觉醒来穿越成了帝国的末代皇储，在便宜老爹丢下国家自己跑路时，林风却带领部下奋起反击。 许多年后，当帝国在战败的废墟上冉冉升起，部下将黄袍披在了他身上时。 林风不禁发出感叹：你们可真是害苦了朕啊！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9cc9b3035ab96337c9d64d3b63bbdb3e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=wCOyFdhcNAoArl1sFEhHHxVpeeo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9cc9b3035ab96337c9d64d3b63bbdb3e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=l%2F8o7Ylzv5aI8gljtnMRCRDmFdY%3D",
         "url": "https://fanqienovel.com/page/7613355241370553406",
         "keywords": []
       },
       {
         "title": "重生1945：我靠空间苟成大佬",
         "author": "拾渡沧野",
-        "reads": "23.3万",
+        "reads": "23.7万",
         "intro": "【空间＋年代＋收敌产＋实业】 1945年，陈默饿死在逃荒路上，再睁眼，脑子里多了一座空间。 扫一眼，地主家的铁皮盒里有几块大洋，汉奸夹壁墙里藏几根金条，他都知道；隔着墙，也能收。 地主囤粮看人饿死？收。 汉奸卷着银元跑路？连箱收。 鬼子的金锭、美钞、盘尼西林？收。 连和珅埋了一百多年的棺材本，也被他翻了出来。 他却从不把底牌摆在明处。该办证办证，该成家成家，该护住的人，一个不少。 白天，他卖猪肉、办商行、买楼入股；夜里，黑警的暗室、贪官的金库、不法商人的内库，说空就空。 从北平到香江，从半块菜团子到整船机床。别人只看见陈老板的日子越过越旺，没人知道他的空间里，到底藏了多少东西。 后来，一张日文收货纸落到他手里。 那些被掠走的国宝、黄金和机器，也该一笔笔收回来了。 苟的是底牌，不是手脚；藏的是身份，不是金山银山。 漫剧已上线，欢迎大家观看。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o409102a9d4deda30e43e0cb754ebf22b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=SJsMDfp1YPiRvsmesZ6WxJizN8Y%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o409102a9d4deda30e43e0cb754ebf22b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=gkx55SMO%2FodxOyXg36QZoqhm4v4%3D",
         "url": "https://fanqienovel.com/page/7694956449599867966",
         "keywords": [
-          "逃荒",
           "重生",
+          "逃荒",
           "年代",
           "空间"
         ]
@@ -89,9 +101,9 @@
       {
         "title": "强闯军区被捕？我带国家去抗战！",
         "author": "榴万安",
-        "reads": "22.7万",
+        "reads": "23.5万",
         "intro": "【上交国家+时空门+钢铁洪流+降维打击+万界征战】 22岁的夏启，竟被“万界信标”砸中，竟能开启时空门！ 不仅如此，还附赠随身异次元空间！ 第一次穿越，他孤身一人，面对山河破碎，尸横遍野的世界。 他明白，个人的力量在时代洪流面前，渺小如尘埃。 归来后，夏启做出了一个颠覆所有人想象的决定——上报！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o09f45697b94df0a35230e26be801096c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=eXzMBifh4GE2rHhFH%2B39ichj%2FT0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o09f45697b94df0a35230e26be801096c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=gqDQNhCFQRJSudp7MYsan6WyM0M%3D",
         "url": "https://fanqienovel.com/page/7571861395919096894",
         "keywords": [
           "空间"
@@ -100,9 +112,9 @@
       {
         "title": "北平37：从抽到警局到拥兵百万",
         "author": "土豆勇者",
-        "reads": "22.4万",
+        "reads": "22.3万",
         "intro": "【爆兵流】【无敌】【经营】【不憋屈】【火力不足恐惧症狂喜】【配图多】 　　本书又名：《不是，谁家警察局有突击虎啊》、《鬼子：这个警察局长不对劲！》 　　鬼子联队长崩溃大哭：“报告！我们在广安门外遭遇敌军主力，火力极猛，请求战术指导。” 　　鬼子少将一巴掌扇过去：“胡说八道，广安门只有一个破警察分局，最多几条烂汉阳造。” 　　联队长指着前方喷吐火舌的阵地：“你放屁，谁家警察局在胡同里架好几挺重机枪？谁家警察人手一把汤姆森扫射？那院子里甚至还停着一辆炮口口径380毫米的怪物！” 　　穿越37年北平，距离全面抗战爆发还有7天，陆辞绑定抽奖爆兵系统，开局抽到一座警察局。 　　你鬼子敢横？冲锋枪直接扫射，当街枪毙。 　　你汉奸敢跳？抄家灭门，大洋金条全拿走。 　　1000大洋一抽，游骑兵班、重机枪、高射炮、突击虎应有尽有。 　　当战火燃起，日军以为北平唾手可得时，迎头撞上了陆辞。 　　“小鬼子，时代变了！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8d2bcf981e191a0ed34acbdc148b196c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=kGMxeibMY%2F4%2FArK27D1psP2uEkE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8d2bcf981e191a0ed34acbdc148b196c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=bUSSxA%2Fs%2BlyGduKBAMWorDF5PVo%3D",
         "url": "https://fanqienovel.com/page/7659323411990055960",
         "keywords": [
           "无敌",
@@ -112,31 +124,31 @@
       {
         "title": "谍战：这个外科医生潜伏得很深",
         "author": "红尘阡陌客",
-        "reads": "21.9万",
+        "reads": "22.3万",
         "intro": "【谍战】+【系统只是辅助】+【不后宫无CP】+【外科医生】+【红】 胸外科医生穿越民国，开局上级死在眼前，成了断线的风筝。通过系统不断获得情报，在上海掀起风浪。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oac0bf9d2c4b86bfcff3fdb6f8ff4e3c3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=s0UYwd0XJpZut6%2BcZP2V4n9Ndik%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oac0bf9d2c4b86bfcff3fdb6f8ff4e3c3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=ww0ytBb0nyWg0d4O%2BBkA1M9rjQw%3D",
         "url": "https://fanqienovel.com/page/7597010023822150681",
         "keywords": [
-          "民国",
           "系统",
-          "无CP"
+          "无CP",
+          "民国"
         ]
       },
       {
         "title": "开局桂系，我要下南洋",
         "author": "晋东南",
-        "reads": "21.6万",
+        "reads": "21.4万",
         "intro": "一觉醒来，成为了桂系李家大少爷。 1948年末，历史洪流无可阻挡。 当红旗漫卷大陆，他已在红河三角洲打下基业。 他选择另辟天地，携百万军民南下，开创新天地。 这一次，他要在这片三熟稻米的丰饶之地，创下一个偌大的基业。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe69aae16ae6672f341e40e8f3de97c99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=P4hbxMwunsq83Ci%2BT4BS7GIN9N0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe69aae16ae6672f341e40e8f3de97c99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=zB6%2F9xvkEY6%2FK3cpoPjx6RnmCzU%3D",
         "url": "https://fanqienovel.com/page/7597014132235193406",
         "keywords": []
       },
       {
         "title": "军阀：我奉化人，当个总统怎么了",
         "author": "爱吃西瓜的狗哥",
-        "reads": "20.3万",
+        "reads": "20.1万",
         "intro": "民国十九年，闽省县长李学文因得罪宋家被迫逃亡南洋，率八百保安团精锐远渡婆罗洲，计划恢复兰芳共和国，开启海外建国之路。 李总统表示，没有人比我更懂建国。 建国前期困难？ 无妨，自然有大冤种前来助阵。 让我们感谢各路大冤种兄弟在兰芳复国路上的无私奉献",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0f8753dab1a55ed0cb9ec84a097101bb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=0anSdSWZhLSZqggVt5NmQbQO0VM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0f8753dab1a55ed0cb9ec84a097101bb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=eC%2BqKXsH%2BTckP1RzwS9Chv2H42k%3D",
         "url": "https://fanqienovel.com/page/7635637943461235736",
         "keywords": [
           "民国"
@@ -145,81 +157,91 @@
       {
         "title": "无声1937",
         "author": "梦知隅",
-        "reads": "17.7万",
+        "reads": "18.5万",
         "intro": "前世，他在执行任务中遭遇意外。 一睁眼，却成了军统行动队队长陈树声，正被锁在审讯室里当作替罪羊。 想让他死的，是日谍。陷害他的，是手底下的兵。顺水推舟的，是他的顶头上司。 在这条路上，说错一句话就是死，信错一个人就是万劫不复。 他从后世来，知道这个民族还要受多少罪。 他要活下去，然后——找到在黑暗中为这个国家掌灯的人，加入他们，成为他们。 哪怕这具身体穿着军统的皮。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o935d587e5d65078dcbbc1ba204705a76~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=3I9UldnwWt%2F5Wk93UtWfIB%2Bolko%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o935d587e5d65078dcbbc1ba204705a76~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=S8cpTjzNajSvemvkNFf6ZpRSWxE%3D",
         "url": "https://fanqienovel.com/page/7643411396931095577",
         "keywords": []
       },
       {
         "title": "崛起1934：从破局东南开始",
         "author": "佩兰公子",
-        "reads": "17.4万",
+        "reads": "17.2万",
         "intro": "雄关漫道真如铁，而今迈步从头越。 红军长征前夕，以红七军团为主力组成北上抗日先遣队，向国军大后方挺进，成为了吸引国军注意力的诱饵。 周泽远偏要逆流而上，上级把他当弃子，不要紧，远离了苏区，反倒是龙入大海。 诱饵也能反吃大鱼，一路以战养战，一边发展地方根据地，一边扩大队伍，等打到华北之时，兵力已经扩充了几十倍。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ecb517c0934cef141e69da4fd8e6a69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=Z0mr7Qm3mVavyOnQQFV8cvqnHgY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ecb517c0934cef141e69da4fd8e6a69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=T%2FnuC2Lf6phe8KGEQDqoWvHAEGE%3D",
         "url": "https://fanqienovel.com/page/7631086875536526398",
         "keywords": []
       },
       {
         "title": "谍战小特务的逆袭",
         "author": "冬天不热",
-        "reads": "16.8万",
+        "reads": "17.1万",
         "intro": "他是军统最底层的小特务，能在茫茫人群中发现日谍。 他也是行动高手，潜伏在敌占区暗杀卖国贼与无形。 因为:“扫描眼”扫描中…………",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa7a96328b28a3a577655f15df0e3e161~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=8adMxaGheG7KEQsM8ebbrLVBvuE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa7a96328b28a3a577655f15df0e3e161~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=W5rDTF0etBX4pVZWu6QmI%2BiSGFk%3D",
         "url": "https://fanqienovel.com/page/7293080739413756962",
         "keywords": [
           "逆袭"
         ]
       },
       {
+        "title": "决战朝鲜之士兵为王",
+        "author": "老猿摘秋果",
+        "reads": "16.8万",
+        "intro": "【故事发展：抗美援朝+52抗美+62抗印+65西贡+79抗越】致敬朝鲜战场的英雄汽车兵们，是他们舍生忘死，以血肉之躯，撑起了一条钢铁洪流的运输线。胡修文穿越到同名志愿军士兵身上，成了一个名汽车兵，奔波在朝鲜战场的运输线上，因为前世特种兵的经历，让他有着超凡的战斗力，期间配合前线的战士，参与了很多艰苦的战斗。【故事根据原型虚构，请勿认为真实历史】",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2ff5d1efbb5393e56fd1348fee0fa235~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=0KMxBDs0k2ofSRf1zvUwyyMh3fE%3D",
+        "url": "https://fanqienovel.com/page/7702274222105562136",
+        "keywords": []
+      },
+      {
         "title": "西北军少帅，打造最强抗日阵容！",
         "author": "张辣辣爱吃汉巴味德",
-        "reads": "16.2万",
+        "reads": "15.7万",
         "intro": "【评分刚出，后续会涨】主角穿越成西北军冯大帅的干儿子，面对中原大战的败局，他率领整合西北军残部，努力经营，打造一支抗日铁军！打满抗日全场！【张辣辣出品必属精品】·【冯大帅干儿子】·【西北军少帅】·【全程战争配图】·【种田抗日】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1efe85a6ddb312081d4dfe38c120652~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=%2BGx96attksK9R0vAVjE34toN%2FYI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1efe85a6ddb312081d4dfe38c120652~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=%2FJH6CGMoeexwUdKXvpz1N3P7ezs%3D",
         "url": "https://fanqienovel.com/page/7692076811483630654",
         "keywords": [
           "种田"
         ]
       },
       {
-        "title": "决战朝鲜之士兵为王",
-        "author": "老猿摘秋果",
-        "reads": "15.1万",
-        "intro": "【故事发展：抗美援朝+52抗美+62抗印+65西贡+79抗越】致敬朝鲜战场的英雄汽车兵们，是他们舍生忘死，以血肉之躯，撑起了一条钢铁洪流的运输线。胡修文穿越到同名志愿军士兵身上，成了一个名汽车兵，奔波在朝鲜战场的运输线上，因为前世特种兵的经历，让他有着超凡的战斗力，期间配合前线的战士，参与了很多艰苦的战斗。【故事根据原型虚构，请勿认为真实历史】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2ff5d1efbb5393e56fd1348fee0fa235~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=zavh4IFPJDH9dtsJDfijhgR0Td8%3D",
-        "url": "https://fanqienovel.com/page/7702274222105562136",
-        "keywords": []
-      },
-      {
         "title": "开局代理总督，打造南洋海上帝国",
         "author": "葫芦开小花",
-        "reads": "14.5万",
+        "reads": "15.3万",
         "intro": "1914的风吹乱了远东，主角穿越为代理总督，觉醒了月度结算系统。 麾下地盘、人口、军队、建筑都能提供结算货币，可兑换物资装备，兑换巨舰大炮。 从代理总督到自治领大公，再到王国君主，最终打造海上帝国，舰队遍布四海，军队战无不胜，终将加冕为皇！！！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob23f375e2356ba0178323416417f8f0c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=1SRff%2BXPZBG63g8zHgQo%2BmLd%2F2M%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob23f375e2356ba0178323416417f8f0c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=VQ8fEzn6XEv1ZUPfLGD3atKpY98%3D",
         "url": "https://fanqienovel.com/page/7657093206466645054",
         "keywords": [
           "系统"
         ]
       },
       {
-        "title": "谍战：开局强化肾脏，横扫上海滩",
-        "author": "太初明月",
-        "reads": "12.4万",
-        "intro": "地产崩盘，建筑工程师顾长安被迫送起外卖，却在一个雨夜撞上大运，穿越到1936年的上海，成为法租界一名华人巡捕。 醒来时，他正躺在大老板年轻貌美的三姨太身边。 原主偷人纵欲，当场暴毙；老板随时可能推门，巡捕房内还有人想要他的命。 好在顾长安觉醒了万物强化词条系统。 每天一次强化机会，随机出现三个词条，三选一，永久生效！ 十倍肾脏、十倍心血管、十倍骨骼、十倍肌肉、十倍神经反射…… 强化自己，练就近乎不死之身。 强化枪械，一枪轰碎装甲车。 强化汽车，正面硬扛重机枪。 强化战车，化身令日军闻风丧胆的钢铁幽灵。 强化联合仓库，将它打造成永不陷落的战争堡垒！ 别人穿越民国，只想着苟命。 顾长安却要钱、要权、要美人，更要鬼子的命！ 他以总华探长身份周旋于上海滩，明面贪财好色，暗中杀伐无情。 汉奸敢伸手，剁手。 日寇敢挑衅，灭门。 既然来到这个风雨飘摇的时代，他便要用手里的枪和每日刷新的强化词条，打出一个不一样的人生！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oce5b68a1ef047a298186ed2f57d0c82b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=BaHPatKH2R42CrhICWXP6InLNSo%3D",
-        "url": "https://fanqienovel.com/page/7672709300103433241",
+        "title": "民国：留学苏德，执教黄埔一期！",
+        "author": "北宫七瑶",
+        "reads": "13.7万",
+        "intro": "同人叠甲：【人间正道是沧桑】+【雪豹】+【金陵十三钗】+【亮剑】 在线等，怎么教导黄埔一期这群大佬? 阎少民穿越民国，留洋归国被邀请黄埔？。 自此黄埔流传出一首歌曲。 夜半起，吹鸣哨，我爱你啊五公里。 少民课，要不起，一等就是一天起 无论是雷厉风行的陈旅长还是威风凛凛的杜长官！ 无人不是唤得一声阎老师！ 从黄埔建校元老、第一批教官，到声名远扬的国际军事名家。 阎少民与图哈切夫斯基并称为“大纵深作战理论双璧”。 门下学生桃李满天下，日后更是名将辈出。 十余年蛰伏，只为今朝淞沪！ 校长亲授尚方宝剑，命他坐镇淞沪战场，死战到底。 阎少民身为校长最信任的部下，自然要捍卫党的利益。 只不过，他要捍卫的，可不是校长的那个党！ 跑路了，兄弟！ 淞沪？蠢货才在这里死磕！ 阎少民当即启动全部预案，行动代号——“发电机”！ 这一回，他不求打赢一场注定艰难的战争。 他只想带着所有人，活着回家。 史称——“东方敦刻尔克行动”！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofd5608871d8f022188cfa60b4d1fb23b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=YJHL6waWL0Pr51c9adpQeLpDYkA%3D",
+        "url": "https://fanqienovel.com/page/7703205532105985048",
         "keywords": [
-          "民国",
+          "民国"
+        ]
+      },
+      {
+        "title": "抗战：你这个军阀怎么这么恶心",
+        "author": "飞天的雨",
+        "reads": "11.7万",
+        "intro": "精神病人冯诺，雷雨天摸旗杆，一道天雷劈进了1930年的青岛。 穿成乞丐，身无分文，破衣烂衫，饿到断魂。 抬头一看——中原大战在即，鬼子虎视眈眈。 冯诺仰天长叹：“这破世道，不如重开。” 于是他吟诗一首，纵身跳海。 “叮——系统加载完成。” 冯诺：“？？？” 刚从海里爬出来，冻成狗，系统面板一亮—— 【宿主当前身份：无业流民】 【友情提示：距离全面抗战还有七年，抓紧发育哦亲～】 冯诺看着自己光着的一只脚，再看看系统里推荐的“可投靠军阀名单”——韩复渠、阎锡山、冯玉祥、张宗昌…… “等等，这名单里怎么还有个我自己的名字？” 系统：【宿主也可以选择自立为王。】 冯诺沉默三秒，吐出一口老血： “我一个精神病，你让我去当军阀？你们系统是不是有病？” 【这是一个精神病穿越者，靠吐槽和发疯在乱世生存，一不小心把各路军阀都恶心得不轻，最后自己成了最大恶心的故事。】",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0e94a5ae407586966ad77dc70e023f16~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=3JTqZ5RbESty%2BieSEoAy3IIpEoA%3D",
+        "url": "https://fanqienovel.com/page/7631457729361480728",
+        "keywords": [
           "系统"
         ]
       },
       {
         "title": "从山匪到战神",
         "author": "笙箫吹落梅",
-        "reads": "11.8万",
+        "reads": "11.5万",
         "intro": "本是湘西山村少年，意外落草为寇，历经战火洗礼，接受革命教育，成为解放军战士。朝鲜战火突起，跨过鸭绿江，硬刚美帝，铸就一代战斗英雄！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o399c073e5d311bec0fab38692c4f1e71~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=MwM9%2B%2BYG42wgmqk2iXsM%2BvrrCN0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o399c073e5d311bec0fab38692c4f1e71~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=WodS6hY4HuaPRP%2FA77j32mde7Rg%3D",
         "url": "https://fanqienovel.com/page/7642579964063140926",
         "keywords": [
           "战神"
@@ -228,75 +250,42 @@
       {
         "title": "谍战：我当恶霸能爆奖励！",
         "author": "爱喝蜂蜜龙井茶",
-        "reads": "11.6万",
+        "reads": "11.4万",
         "intro": "穿越成北平站小特务，竟然觉醒恶霸系统！！ 只要被系统判定为不良行为就能爆奖励！ 绑架狗汉奸酷刑讯问 叮！对他人使用严重暴力，奖励：鬼子绝密军事情报！ 林泽：？？？打汉奸也算？ “宫本太太，给你一个新的任务！” 叮！胁迫无辜的少妇，奖励：日语精通！ 有人说，他是人憎狗嫌的净街虎 有人说，他是救人无数的万家佛 ［谍战+智斗+爽文+神豪+杀伐果断不圣母+该收就收］",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4f545fc5dff3e2c2519115315fe08fb7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=MK25dyOGlMHf8GmTyrWV3yJM1l8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4f545fc5dff3e2c2519115315fe08fb7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=CrMwiHEQc3L3TJ0k%2FBJPqKbWS6M%3D",
         "url": "https://fanqienovel.com/page/7392467716029811736",
         "keywords": [
           "系统"
         ]
       },
       {
-        "title": "抗战：你这个军阀怎么这么恶心",
-        "author": "飞天的雨",
-        "reads": "11.4万",
-        "intro": "精神病人冯诺，雷雨天摸旗杆，一道天雷劈进了1930年的青岛。 穿成乞丐，身无分文，破衣烂衫，饿到断魂。 抬头一看——中原大战在即，鬼子虎视眈眈。 冯诺仰天长叹：“这破世道，不如重开。” 于是他吟诗一首，纵身跳海。 “叮——系统加载完成。” 冯诺：“？？？” 刚从海里爬出来，冻成狗，系统面板一亮—— 【宿主当前身份：无业流民】 【友情提示：距离全面抗战还有七年，抓紧发育哦亲～】 冯诺看着自己光着的一只脚，再看看系统里推荐的“可投靠军阀名单”——韩复渠、阎锡山、冯玉祥、张宗昌…… “等等，这名单里怎么还有个我自己的名字？” 系统：【宿主也可以选择自立为王。】 冯诺沉默三秒，吐出一口老血： “我一个精神病，你让我去当军阀？你们系统是不是有病？” 【这是一个精神病穿越者，靠吐槽和发疯在乱世生存，一不小心把各路军阀都恶心得不轻，最后自己成了最大恶心的故事。】",
-        "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o0e94a5ae407586966ad77dc70e023f16~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=j%2Bl5P3361elqtCt1saXCA9UqLjQ%3D",
-        "url": "https://fanqienovel.com/page/7631457729361480728",
+        "title": "谍战：开局强化肾脏，横扫上海滩",
+        "author": "太初明月",
+        "reads": "11.3万",
+        "intro": "地产崩盘，建筑工程师顾长安被迫送起外卖，却在一个雨夜撞上大运，穿越到1936年的上海，成为法租界一名华人巡捕。 醒来时，他正躺在大老板年轻貌美的三姨太身边。 原主偷人纵欲，当场暴毙；老板随时可能推门，巡捕房内还有人想要他的命。 好在顾长安觉醒了万物强化词条系统。 每天一次强化机会，随机出现三个词条，三选一，永久生效！ 十倍肾脏、十倍心血管、十倍骨骼、十倍肌肉、十倍神经反射…… 强化自己，练就近乎不死之身。 强化枪械，一枪轰碎装甲车。 强化汽车，正面硬扛重机枪。 强化战车，化身令日军闻风丧胆的钢铁幽灵。 强化联合仓库，将它打造成永不陷落的战争堡垒！ 别人穿越民国，只想着苟命。 顾长安却要钱、要权、要美人，更要鬼子的命！ 他以总华探长身份周旋于上海滩，明面贪财好色，暗中杀伐无情。 汉奸敢伸手，剁手。 日寇敢挑衅，灭门。 既然来到这个风雨飘摇的时代，他便要用手里的枪和每日刷新的强化词条，打出一个不一样的人生！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oce5b68a1ef047a298186ed2f57d0c82b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=vqkX5Jz5qtIbVlJjjfW9GfcqSRU%3D",
+        "url": "https://fanqienovel.com/page/7672709300103433241",
         "keywords": [
-          "系统"
+          "系统",
+          "民国"
         ]
       },
       {
         "title": "一战：我成了白毛德皇的治国轮椅",
         "author": "落幕X柒柒月",
-        "reads": "11.3万",
+        "reads": "11.2万",
         "intro": "【一战＋德二＋白毛德皇＋灰线＋古法傲娇】 【老书复活，上本书1.1万书评 9.6分，质量有保证】 克劳德一觉醒来，发现自己居然回到了一战前夕的德国，成了一个不得志的二线小作家。 为了赚取生活费，他在报纸上发布激进文章，在街头即兴演讲，但好景不长，他的活动引起了少女德皇的注意…… 落魄作家摇身一变成为了宫廷顾问，虽然不知眼前的少女为何信任他，但他也无别路可走。 多年之后，已经卸下宰相职位的他面对着记者的提问 “阁下，有人说您靠一己之力改变了德意志的命运，您怎么看？” 克劳德最终答道 “命运和历史从不偏爱单枪匹马的英雄，它只是把时代的洪流化作一阵风，而我恰好站在了风口。” 【历史信息】 时值西历1910年，德意志帝国正处于鼎盛时期 柏林街头，煤气灯与电灯交替照亮林荫大道 工厂烟囱如森林般矗立在鲁尔区上空 海军战舰的龙骨在基尔港的船台上不断延伸。 但在表面的繁荣之下，危机也正在悄然接近 德国正处在历史的十字路口上，向左是旧欧洲塵封的荣光与铁与血的信条，向右是工业轰鸣、万民涌动的新世纪洪流 而帝国的脚步朝哪边落下，将决定它是葬身废墟，还是君临下一个百年。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofec027c1db55269b7449300b0b0df60e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=xRBqxyRbNyIVqkCWKnFIZeCnq4k%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofec027c1db55269b7449300b0b0df60e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=Uf3nzd17jYBEbP29P6OrW0Ex6vo%3D",
         "url": "https://fanqienovel.com/page/7660171077552704536",
         "keywords": []
       },
       {
-        "title": "亮剑：李云龙十四岁入黄埔一期",
-        "author": "楚云飞在此",
-        "reads": "11万",
-        "intro": "[亮剑+黄埔+无系统+军阀混战+二战+手搓+楚总长] 国科大李幼彬穿越到一九二四年的李云龙 开局竟然要去拉帮套，不行，我要入黄埔一期，和驴长当校友，从黄埔一期到分兵、过草地、抗日再到对越自卫反击战。 用一腔热血守护华夏家园 用战功，铸就无上荣光 …… 精彩的故事都会铺垫，更多理性思考，而非纯无脑爽。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43bcaade82853dc50f827cc3579324a4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=vDBoh1hYtsT%2FNjMam1Oxs5Z5D2w%3D",
-        "url": "https://fanqienovel.com/page/7650470867511544856",
-        "keywords": [
-          "热血",
-          "系统"
-        ]
-      },
-      {
-        "title": "手握原始股，一路打到抗美援朝！",
-        "author": "君莫笑来了",
-        "reads": "10.9万",
-        "intro": "【欢迎大家阅读这部抗战小说，作者持续更新中！】 　　作者不喜欢虐主，也不喜欢无脑黑。 　　只想写出咱们国家军人的骨气。 　　写出那十四年浴血奋战的不容易。 　　如果您也喜欢铁血、喜欢硬核、喜欢看咱杀鬼子打美帝。 　　那就留下来陪我走一程。 　　如果感觉作者写的还不错，一定要给作者一个好评，感谢大家！ 正文： 周天阳醒来后。 　　发现自己正躺在野战医院里。 　　通过记忆得知。 　　他竟然穿越到了1938年的晋东南。 　　身份还是八路军129师386旅772团的三营长。 　　带着现代的战术素养和军事知识。 　　周天阳在这个最艰难的年月开始了他的抗战。 　　从百团大战，到鬼子投降。 再到后期的解放战争。 　　最后就是那场震惊世界的抗美援朝之战！ 　　周天阳用现代军事智慧书写着不一样的抗战传奇。 　　军人的使命从未改变过。 　　保家卫国，至死方休！ 　　这是一部现代军魂与抗战精神碰撞的热血传奇。 　　一个穿越者在历史洪流中寻找自我价值的成长故事。 　　当21世纪的战术思维遇上抗战年间的铁血岁月。 　　将会擦出怎样的火花？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7992a555daec8fa48a794b41724de7bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=J0KjZnK8%2FGwAXgIHO%2Feuwru%2Buw4%3D",
-        "url": "https://fanqienovel.com/page/7634102554078497854",
-        "keywords": [
-          "热血"
-        ]
-      },
-      {
         "title": "谍战：我在敌占区扮演鬼子军官",
         "author": "拳打幼儿园",
-        "reads": "10.8万",
+        "reads": "10.9万",
         "intro": "【本文有系统，使用次数不超过十次】【群像多】【谍战+商战+窃国】 小说共三卷： 【国内篇】主要讲主角发展壮大的过程 【暹罗篇】通过暹罗侧面描写战争后期的日军 【日本篇】从第648章开始，主要讲战后的日本，不少读者觉得这部分才是最精华的。 ———————— 林致远是横店出了名的“鬼子专业户”，一次意外穿越到抗战时期。 原主被戴老板选为‘寒江计划’的死士，但林致远却凭借自己精通日语和多年扮演鬼子军官的经验，成功冒充鬼子贵族，在沪市打造起了自己的商业帝国和团队。 他不仅分化76号，扶持远征军，还借用利弗莫尔的名气，在华尔街翻云覆雨，笼络各方势力。 同时，靠为麦克阿瑟打造专属电影，帮其宣传个人形象，赢得其信任。 战后，当岛国满地疮痍，财团被肢解之际。 他携巨额财富，入主本家，背靠麦克阿瑟，成了所有财阀的座上宾。 而这，仅仅是他计划的开始——他要窃取的，从不是财富，而是岛国的未来！ 他要让整个岛国的技术与人才，为我所用！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obc3002febca06bc9c95236a0147cd3f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=X3HmnFOmjfOp1QVQ2jvIvKrmdB0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obc3002febca06bc9c95236a0147cd3f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=3wZVQHVk0R6UAHhP618DvdiV8Xw%3D",
         "url": "https://fanqienovel.com/page/7508179422965419032",
-        "keywords": [
-          "系统"
-        ]
-      },
-      {
-        "title": "抗战：开局执掌新一团",
-        "author": "老王在北方",
-        "reads": "10.8万",
-        "intro": "抗战+无系统+谋略+战略+发展+大规模作战 穿越亮剑，我成了抗大主任教员，执掌新一团在晋冀鲁豫挑动风云变幻，成为人民心中的神将，敌人眼里的鬼将并获得鬼屠称号。 李云龙：“老领导，给我一个师我要打太原。” 师长：“有大将之风啊...” 老总：“耿直呢？这场仗，让耿直去打。” 红区：“耿直，是个全能的好同志。”",
-        "cover": "//p1-tt.byteimg.com/origin/novel-static/5cb03bd354145bc7815a5e09d4b15cfc",
-        "url": "https://fanqienovel.com/page/7631498587804797976",
         "keywords": [
           "系统"
         ]
@@ -304,27 +293,61 @@
       {
         "title": "你管这叫警察？重炮都架租界口了",
         "author": "吾叹逍遥",
-        "reads": "10.7万",
+        "reads": "10.9万",
         "intro": "穿越1931年的上海滩，李少泽苦熬一年，终于激活系统，成为曹家渡警察局长。自此拳打黑帮，脚踹洋人，炮轰鬼子，重炮架租界，航母镇列强——我李少泽在民国一手遮天！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0bc5b33ea940a83352a66f30b81d08a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=GI2OV%2B9ufXA9tKKgddduKQOFnAQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0bc5b33ea940a83352a66f30b81d08a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=DJ4Fy5hfbEdfsg6hTE9%2BSrrGTWg%3D",
         "url": "https://fanqienovel.com/page/7666114972983757849",
         "keywords": [
-          "民国",
+          "系统",
+          "民国"
+        ]
+      },
+      {
+        "title": "抗战：开局执掌新一团",
+        "author": "老王在北方",
+        "reads": "10.7万",
+        "intro": "抗战+无系统+谋略+战略+发展+大规模作战 穿越亮剑，我成了抗大主任教员，执掌新一团在晋冀鲁豫挑动风云变幻，成为人民心中的神将，敌人眼里的鬼将并获得鬼屠称号。 李云龙：“老领导，给我一个师我要打太原。” 师长：“有大将之风啊...” 老总：“耿直呢？这场仗，让耿直去打。” 红区：“耿直，是个全能的好同志。”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd04c8bbb8653bd3f8fa63f1839b5921~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=vnoXVqHRyDvIsBG8LMN87EgMkrw%3D",
+        "url": "https://fanqienovel.com/page/7631498587804797976",
+        "keywords": [
           "系统"
+        ]
+      },
+      {
+        "title": "亮剑：李云龙十四岁入黄埔一期",
+        "author": "楚云飞在此",
+        "reads": "10.5万",
+        "intro": "[亮剑+黄埔+无系统+军阀混战+二战+手搓+楚总长] 国科大李幼彬穿越到一九二四年的李云龙 开局竟然要去拉帮套，不行，我要入黄埔一期，和驴长当校友，从黄埔一期到分兵、过草地、抗日再到对越自卫反击战。 用一腔热血守护华夏家园 用战功，铸就无上荣光 …… 精彩的故事都会铺垫，更多理性思考，而非纯无脑爽。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43bcaade82853dc50f827cc3579324a4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=T7RmLXnJbyyKeouEQ7b72mb1W68%3D",
+        "url": "https://fanqienovel.com/page/7650470867511544856",
+        "keywords": [
+          "系统",
+          "热血"
+        ]
+      },
+      {
+        "title": "手握原始股，一路打到抗美援朝！",
+        "author": "君莫笑来了",
+        "reads": "10.4万",
+        "intro": "【欢迎大家阅读这部抗战小说，作者持续更新中！】 　　作者不喜欢虐主，也不喜欢无脑黑。 　　只想写出咱们国家军人的骨气。 　　写出那十四年浴血奋战的不容易。 　　如果您也喜欢铁血、喜欢硬核、喜欢看咱杀鬼子打美帝。 　　那就留下来陪我走一程。 　　如果感觉作者写的还不错，一定要给作者一个好评，感谢大家！ 正文： 周天阳醒来后。 　　发现自己正躺在野战医院里。 　　通过记忆得知。 　　他竟然穿越到了1938年的晋东南。 　　身份还是八路军129师386旅772团的三营长。 　　带着现代的战术素养和军事知识。 　　周天阳在这个最艰难的年月开始了他的抗战。 　　从百团大战，到鬼子投降。 再到后期的解放战争。 　　最后就是那场震惊世界的抗美援朝之战！ 　　周天阳用现代军事智慧书写着不一样的抗战传奇。 　　军人的使命从未改变过。 　　保家卫国，至死方休！ 　　这是一部现代军魂与抗战精神碰撞的热血传奇。 　　一个穿越者在历史洪流中寻找自我价值的成长故事。 　　当21世纪的战术思维遇上抗战年间的铁血岁月。 　　将会擦出怎样的火花？",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7992a555daec8fa48a794b41724de7bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=iu%2Fk%2BS48%2FRc27IPCWxBkMwlx8xw%3D",
+        "url": "https://fanqienovel.com/page/7634102554078497854",
+        "keywords": [
+          "热血"
         ]
       },
       {
         "title": "忽悠少帅结拜，南下黄埔当卧底？",
         "author": "时间有语",
-        "reads": "10.5万",
+        "reads": "10.4万",
         "intro": "理科博士林启滑雪遇险，肉身穿越到民国十三年初。 开局砸进土匪窝，没等弄清状况，就被少帅手下重机枪顶着脑袋。 没有系统，没有随身空间，更没有老爷爷。 唯一有的就是脑子里领先这时代整整一百年数理化知识，以及极其过硬的心理素质。 面对绝境，林启毫不怯场，两句纯正的波士顿英语开场，外加精准点出奉军步枪炸膛的冶金缺陷，瞬间给自己披上了一层“麻省理工双料博士”、“南洋巨富”的完美画皮。 少帅惊为天人，当场拉着林启斩鸡头拜把子。 林启趁机抛出大国博弈论，把年轻的军阀二代忽悠得热血沸腾，心甘情愿地掏出二十万大洋，求着他去南方的黄埔军校做高级卧底。 拿着少帅的活动经费，林启转身在上海滩搅弄风云，用一张工业图纸折服江浙财阀，雷霆手段收服三大亨。 别人穿越黄埔是当学生混个前程，林启去黄埔却是带资进组，直接成了副校长！ 给未来将星们讲步炮协同，推演装甲闪击，不用枪，手里的粉笔和图纸就是最强的武器。 多年后，全面抗战爆发。 鬼子惊恐发现，他们面对的根本不是装备落后的草鞋兵，而是一支由林启亲手武装到牙齿、拥有极强重工业底座的机械化猛兽！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obb633600272d4f65c179ce46bac4fa2f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=Lcrbc6LdRYsJnWewatjWSU57ee8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obb633600272d4f65c179ce46bac4fa2f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=k8AZ9IFdYKTI8m%2BYiJM4WSQxjRM%3D",
         "url": "https://fanqienovel.com/page/7620415294208478233",
         "keywords": [
-          "民国",
-          "热血",
           "系统",
-          "空间"
+          "热血",
+          "空间",
+          "民国"
         ]
       },
       {
@@ -332,13 +355,24 @@
         "author": "爱吃饭团团",
         "reads": "10.2万",
         "intro": "【军阀】【争霸】【爽文】【民国】【杀伐果断】【无敌】 一觉醒来，穿越到平行世界龙国，军阀混战的年代，成为军阀之子。 国仇家恨就在眼前，冯永苦心经营十年，终到一鸣惊人这天。 军队孱弱，强军！ 制度混乱，改革！ 基建匮乏，建设！ 实业不振，发展！ ...... ...... 从此刻开始，冯永一定要成为这个时代的翘楚！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85463810339c4b9f495f90327a8e047b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=IGMMkQtuIMbgAERYBVOPQfqTooo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85463810339c4b9f495f90327a8e047b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=CXu68y%2BY4sWuuLdYKIuGkivLS2w%3D",
         "url": "https://fanqienovel.com/page/7555484819409341502",
         "keywords": [
-          "基建",
-          "民国",
           "无敌",
-          "年代"
+          "年代",
+          "基建",
+          "民国"
+        ]
+      },
+      {
+        "title": "抗战：从巴雷特开始横推战场！",
+        "author": "诚默不语",
+        "reads": "9.8万",
+        "intro": "穿越1937年，沈浪成了全团最惨的四营长——全营只剩八十六个残兵，人均不到十发子弹！ 　　绝境之中，沈浪觉醒【战场抉择系统】！ 　　只要选择死战护民，就能获得逆天奖励！ 　　巴雷特大狙、马克沁重机枪、加特林六管机枪、巴祖卡火箭筒、十万发铜壳子弹…… 　　“什么？敌军火力猛，咱们人均不到三发子弹？”沈浪大手一挥：“别省着，子弹管够，给我往死里打！” 　　从几十人的残兵营开始，沈浪收编老兵、武装猎户，用超越时代的顶级火力，杀出一条铁血抗战路！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o011eb9eee0574bd595adc630ebcba450~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=eySV82W%2BNUjhyfswPmV6ZxbA%2BSQ%3D",
+        "url": "https://fanqienovel.com/page/7709662384738012222",
+        "keywords": [
+          "系统"
         ]
       },
       {
@@ -346,41 +380,22 @@
         "author": "最爱吃豆皮",
         "reads": "9.7万",
         "intro": "1929 年，河南，刘镇庭一睁眼成了杂牌旅旅长的儿子！ 白俄劲旅？收编！缺枪少炮？自建兵工厂，步枪火炮流水线造，强军速度甩对手十条街！​为了快速完成自己的目标，敲开洋人的国门，收割洋人的钱！ 乱世枭雄路，他步步为营：占要地、练强兵、造利器、赚洋钱，杀鬼子！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/62e8da33220416ddc8b136d61a91fe19~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=GbgHgMyy2Dwtx%2FUFYhu1PZjWq0E%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/62e8da33220416ddc8b136d61a91fe19~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=KEJs1ZAXS1kgYpUe4XkF%2FTJfNKs%3D",
         "url": "https://fanqienovel.com/page/7531962054194777112",
         "keywords": []
       },
       {
-        "title": "抗战：从巴雷特开始横推战场！",
-        "author": "诚默不语",
-        "reads": "9.3万",
-        "intro": "穿越1937年，沈浪成了全团最惨的四营长——全营只剩八十六个残兵，人均不到十发子弹！ 　　绝境之中，沈浪觉醒【战场抉择系统】！ 　　只要选择死战护民，就能获得逆天奖励！ 　　巴雷特大狙、马克沁重机枪、加特林六管机枪、巴祖卡火箭筒、十万发铜壳子弹…… 　　“什么？敌军火力猛，咱们人均不到三发子弹？”沈浪大手一挥：“别省着，子弹管够，给我往死里打！” 　　从几十人的残兵营开始，沈浪收编老兵、武装猎户，用超越时代的顶级火力，杀出一条铁血抗战路！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o011eb9eee0574bd595adc630ebcba450~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=dAht%2FPnwyLeAPmfvy2LB%2FxNKEBE%3D",
-        "url": "https://fanqienovel.com/page/7709662384738012222",
-        "keywords": [
-          "系统"
-        ]
-      },
-      {
-        "title": "抗日：系统傍身，奉化老乡",
-        "author": "LIAOKAll",
-        "reads": "9.1万",
-        "intro": "【无AI，纯手工】 民国15年，我从奉化踏上征途，开始了军旅生涯，本党本军所到之处，民众竭诚欢迎，真可谓是占尽天时，那种勃勃生机，万物竞发的境界，犹在眼前，短短数年后，淞沪竟至于一变而为我的葬身之地了吗！？无论怎么讲，会战兵力是八十万对三十万，优势在我！！！ 看着远处的淞沪地区，来自宁波的奉化老乡胡宇暗暗打气。 就在胡宇的心情有些沉重时，一个声音在脑海中响起：“叮……抗日武装系统已绑定……” 闻言，胡宇哈哈大笑，道：“无论怎么讲，优势真在我！！！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/3018b575a57e3aecbf16a413918fecb1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=f7z5OEYt%2FDo%2BliiopKhazJoDHRs%3D",
-        "url": "https://fanqienovel.com/page/7592843666142530622",
-        "keywords": [
-          "民国",
-          "系统"
-        ]
-      },
-      {
-        "title": "四合院：我从四三年开始打鬼子",
-        "author": "伽楼罗",
+        "title": "重生抗战：开局激活复制系统",
+        "author": "士口文",
         "reads": "8.8万",
-        "intro": "穿越四三年北平，从打鬼子开始，抗战文，无ai，作者有两本百万完结文，可以去看看前面的文，没有任何一本是ai作品，不喜欢ai的读者可以放心入坑。 文风偏轻松搞笑。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba1ccab3cfe8dd01c82360e40a8802f2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=aPuBXjALwj%2BIRB5XYinlqsty47c%3D",
-        "url": "https://fanqienovel.com/page/7649354514100669502",
-        "keywords": []
+        "intro": "【系统抗战＋爽文无虐＋杀伐果断不废话】 【复制系统激活！接触物体，数量×100。】雷振邦穿越战争年代，激活万物复制系统，今天摸捷克式，明天摸150榴弹炮，后天摸88高射炮。再往后——战列舰×100，航母×100。手一摸，炮翻倍；手再摸，舰成堆……（平行时空，纯属虚构，与现实历史无关）",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o25e53fbf1c4993563811a1afccf0e920~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=b0NGrowFFk2SLQU3NCRI%2FvM%2B7bY%3D",
+        "url": "https://fanqienovel.com/page/7688351765414038552",
+        "keywords": [
+          "重生",
+          "系统",
+          "年代"
+        ]
       }
     ]
   },
@@ -388,83 +403,95 @@
     {
       "name": "抗战谍战",
       "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
+        "new_count": 2,
+        "dropped_count": 2,
+        "new_books": [
+          "民国：留学苏德，执教黄埔一期！",
+          "重生抗战：开局激活复制系统"
+        ],
+        "dropped_books": [
+          {
+            "title": "抗日：系统傍身，奉化老乡",
+            "intro": "【无AI，纯手工】 民国15年，我从奉化踏上征途，开始了军旅生涯，本党本军所到之处，民众竭诚欢迎，真可谓是占尽天时，那种勃勃生机，万物竞发的境界，犹在眼前，短短数年后，淞沪竟至于一变而为我的葬身之地了"
+          },
+          {
+            "title": "四合院：我从四三年开始打鬼子",
+            "intro": "穿越四三年北平，从打鬼子开始，抗战文，无ai，作者有两本百万完结文，可以去看看前面的文，没有任何一本是ai作品，不喜欢ai的读者可以放心入坑。 文风偏轻松搞笑。"
+          }
+        ],
         "top_risers": [
           {
-            "title": "强闯军区被捕？我带国家去抗战！",
-            "change": "+3"
-          },
-          {
             "title": "抗战：你这个军阀怎么这么恶心",
-            "change": "+3"
+            "change": "+2"
           },
           {
-            "title": "无声1937",
+            "title": "你管这叫警察？重炮都架租界口了",
             "change": "+2"
+          },
+          {
+            "title": "决战朝鲜之士兵为王",
+            "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "北平37：从抽到警局到拥兵百万",
-            "change": "-2"
+            "title": "谍战：开局强化肾脏，横扫上海滩",
+            "change": "-4"
           },
           {
-            "title": "开局桂系，我要下南洋",
-            "change": "-2"
+            "title": "亮剑：李云龙十四岁入黄埔一期",
+            "change": "-4"
           },
           {
-            "title": "西北军少帅，打造最强抗日阵容！",
-            "change": "-2"
+            "title": "手握原始股，一路打到抗美援朝！",
+            "change": "-4"
           }
         ],
         "reads_growth": [
           {
+            "title": "决战朝鲜之士兵为王",
+            "growth": "+1.7万"
+          },
+          {
             "title": "强闯军区被捕？我带国家去抗战！",
-            "growth": "+1.2万"
+            "growth": "+8000"
           },
           {
             "title": "无声1937",
-            "growth": "+1.1万"
-          },
-          {
-            "title": "开局代理总督，打造南洋海上帝国",
-            "growth": "+9000"
+            "growth": "+8000"
           }
         ],
-        "summary": "《强闯军区被捕？我带国家去抗战！》排名上升+3位；《强闯军区被捕？我带国家去抗战！》阅读量+1.2万。"
+        "summary": "新增2本上榜；2本掉出（《抗日：系统傍身，奉化老乡》、《四合院：我从四三年开始打鬼子》）；《抗战：你这个军阀怎么这么恶心》排名上升+2位；《决战朝鲜之士兵为王》阅读量+1.7万。"
       },
       "books": [
         {
           "title": "抗战：四合院，长征到人民的名义",
           "author": "抗战民兵",
-          "reads": "30.2万",
+          "reads": "29.2万",
           "intro": "抗战+亮剑+四合院+抗美+自卫战+人民的名义。 李文峰穿越到12.9运动前夕，成为燕大的学生。 家住南锣鼓巷95号，姐姐李翠花是傻柱的母亲。 加入组织，领导运动。 长征时期成为师长，下属李云龙、丁伟、孔捷、程瞎子。 抗战时期成为副旅长，一路不断晋升。 从抗美战争，自卫反击战，军改，进步到了人民的名义。 傻柱的亲舅舅，李云龙的老领导。 赵蒙生父亲的上级，陈岩石的老首长。 …… 四合院，李文峰的警卫员一手镇压。 抗战，成为鬼子的克星。 抗美，让鹰酱损失惨重。 自卫战，痛批贵妇人，提拔雷军长。 军改，高城的父亲就像新兵蛋子。 人民的名义，赵立春想拜见，都得在门口站一个小时。 …… 李文峰——最锋利的剑！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o64afb3dad4e4f8d9dda491bbe30d1a94~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=tEl87rIA8sPXC2%2BceafHLXRAYFA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o64afb3dad4e4f8d9dda491bbe30d1a94~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=bXvVWeG%2BBAAy1s%2BtCLtIpkqkXQM%3D",
           "url": "https://fanqienovel.com/page/7683431170494712857",
           "keywords": []
         },
         {
           "title": "我是皇帝我怕谁？",
           "author": "鸢尾鸟1",
-          "reads": "24.7万",
+          "reads": "24.6万",
           "intro": "一觉醒来穿越成了帝国的末代皇储，在便宜老爹丢下国家自己跑路时，林风却带领部下奋起反击。 许多年后，当帝国在战败的废墟上冉冉升起，部下将黄袍披在了他身上时。 林风不禁发出感叹：你们可真是害苦了朕啊！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9cc9b3035ab96337c9d64d3b63bbdb3e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=wCOyFdhcNAoArl1sFEhHHxVpeeo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9cc9b3035ab96337c9d64d3b63bbdb3e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=l%2F8o7Ylzv5aI8gljtnMRCRDmFdY%3D",
           "url": "https://fanqienovel.com/page/7613355241370553406",
           "keywords": []
         },
         {
           "title": "重生1945：我靠空间苟成大佬",
           "author": "拾渡沧野",
-          "reads": "23.3万",
+          "reads": "23.7万",
           "intro": "【空间＋年代＋收敌产＋实业】 1945年，陈默饿死在逃荒路上，再睁眼，脑子里多了一座空间。 扫一眼，地主家的铁皮盒里有几块大洋，汉奸夹壁墙里藏几根金条，他都知道；隔着墙，也能收。 地主囤粮看人饿死？收。 汉奸卷着银元跑路？连箱收。 鬼子的金锭、美钞、盘尼西林？收。 连和珅埋了一百多年的棺材本，也被他翻了出来。 他却从不把底牌摆在明处。该办证办证，该成家成家，该护住的人，一个不少。 白天，他卖猪肉、办商行、买楼入股；夜里，黑警的暗室、贪官的金库、不法商人的内库，说空就空。 从北平到香江，从半块菜团子到整船机床。别人只看见陈老板的日子越过越旺，没人知道他的空间里，到底藏了多少东西。 后来，一张日文收货纸落到他手里。 那些被掠走的国宝、黄金和机器，也该一笔笔收回来了。 苟的是底牌，不是手脚；藏的是身份，不是金山银山。 漫剧已上线，欢迎大家观看。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o409102a9d4deda30e43e0cb754ebf22b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=SJsMDfp1YPiRvsmesZ6WxJizN8Y%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o409102a9d4deda30e43e0cb754ebf22b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=gkx55SMO%2FodxOyXg36QZoqhm4v4%3D",
           "url": "https://fanqienovel.com/page/7694956449599867966",
           "keywords": [
-            "逃荒",
             "重生",
+            "逃荒",
             "年代",
             "空间"
           ]
@@ -472,9 +499,9 @@
         {
           "title": "强闯军区被捕？我带国家去抗战！",
           "author": "榴万安",
-          "reads": "22.7万",
+          "reads": "23.5万",
           "intro": "【上交国家+时空门+钢铁洪流+降维打击+万界征战】 22岁的夏启，竟被“万界信标”砸中，竟能开启时空门！ 不仅如此，还附赠随身异次元空间！ 第一次穿越，他孤身一人，面对山河破碎，尸横遍野的世界。 他明白，个人的力量在时代洪流面前，渺小如尘埃。 归来后，夏启做出了一个颠覆所有人想象的决定——上报！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o09f45697b94df0a35230e26be801096c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=eXzMBifh4GE2rHhFH%2B39ichj%2FT0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o09f45697b94df0a35230e26be801096c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=gqDQNhCFQRJSudp7MYsan6WyM0M%3D",
           "url": "https://fanqienovel.com/page/7571861395919096894",
           "keywords": [
             "空间"
@@ -483,9 +510,9 @@
         {
           "title": "北平37：从抽到警局到拥兵百万",
           "author": "土豆勇者",
-          "reads": "22.4万",
+          "reads": "22.3万",
           "intro": "【爆兵流】【无敌】【经营】【不憋屈】【火力不足恐惧症狂喜】【配图多】 　　本书又名：《不是，谁家警察局有突击虎啊》、《鬼子：这个警察局长不对劲！》 　　鬼子联队长崩溃大哭：“报告！我们在广安门外遭遇敌军主力，火力极猛，请求战术指导。” 　　鬼子少将一巴掌扇过去：“胡说八道，广安门只有一个破警察分局，最多几条烂汉阳造。” 　　联队长指着前方喷吐火舌的阵地：“你放屁，谁家警察局在胡同里架好几挺重机枪？谁家警察人手一把汤姆森扫射？那院子里甚至还停着一辆炮口口径380毫米的怪物！” 　　穿越37年北平，距离全面抗战爆发还有7天，陆辞绑定抽奖爆兵系统，开局抽到一座警察局。 　　你鬼子敢横？冲锋枪直接扫射，当街枪毙。 　　你汉奸敢跳？抄家灭门，大洋金条全拿走。 　　1000大洋一抽，游骑兵班、重机枪、高射炮、突击虎应有尽有。 　　当战火燃起，日军以为北平唾手可得时，迎头撞上了陆辞。 　　“小鬼子，时代变了！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8d2bcf981e191a0ed34acbdc148b196c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=kGMxeibMY%2F4%2FArK27D1psP2uEkE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8d2bcf981e191a0ed34acbdc148b196c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=bUSSxA%2Fs%2BlyGduKBAMWorDF5PVo%3D",
           "url": "https://fanqienovel.com/page/7659323411990055960",
           "keywords": [
             "无敌",
@@ -495,31 +522,31 @@
         {
           "title": "谍战：这个外科医生潜伏得很深",
           "author": "红尘阡陌客",
-          "reads": "21.9万",
+          "reads": "22.3万",
           "intro": "【谍战】+【系统只是辅助】+【不后宫无CP】+【外科医生】+【红】 胸外科医生穿越民国，开局上级死在眼前，成了断线的风筝。通过系统不断获得情报，在上海掀起风浪。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oac0bf9d2c4b86bfcff3fdb6f8ff4e3c3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=s0UYwd0XJpZut6%2BcZP2V4n9Ndik%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oac0bf9d2c4b86bfcff3fdb6f8ff4e3c3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=ww0ytBb0nyWg0d4O%2BBkA1M9rjQw%3D",
           "url": "https://fanqienovel.com/page/7597010023822150681",
           "keywords": [
-            "民国",
             "系统",
-            "无CP"
+            "无CP",
+            "民国"
           ]
         },
         {
           "title": "开局桂系，我要下南洋",
           "author": "晋东南",
-          "reads": "21.6万",
+          "reads": "21.4万",
           "intro": "一觉醒来，成为了桂系李家大少爷。 1948年末，历史洪流无可阻挡。 当红旗漫卷大陆，他已在红河三角洲打下基业。 他选择另辟天地，携百万军民南下，开创新天地。 这一次，他要在这片三熟稻米的丰饶之地，创下一个偌大的基业。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe69aae16ae6672f341e40e8f3de97c99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=P4hbxMwunsq83Ci%2BT4BS7GIN9N0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe69aae16ae6672f341e40e8f3de97c99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=zB6%2F9xvkEY6%2FK3cpoPjx6RnmCzU%3D",
           "url": "https://fanqienovel.com/page/7597014132235193406",
           "keywords": []
         },
         {
           "title": "军阀：我奉化人，当个总统怎么了",
           "author": "爱吃西瓜的狗哥",
-          "reads": "20.3万",
+          "reads": "20.1万",
           "intro": "民国十九年，闽省县长李学文因得罪宋家被迫逃亡南洋，率八百保安团精锐远渡婆罗洲，计划恢复兰芳共和国，开启海外建国之路。 李总统表示，没有人比我更懂建国。 建国前期困难？ 无妨，自然有大冤种前来助阵。 让我们感谢各路大冤种兄弟在兰芳复国路上的无私奉献",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0f8753dab1a55ed0cb9ec84a097101bb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=0anSdSWZhLSZqggVt5NmQbQO0VM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0f8753dab1a55ed0cb9ec84a097101bb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=eC%2BqKXsH%2BTckP1RzwS9Chv2H42k%3D",
           "url": "https://fanqienovel.com/page/7635637943461235736",
           "keywords": [
             "民国"
@@ -528,81 +555,91 @@
         {
           "title": "无声1937",
           "author": "梦知隅",
-          "reads": "17.7万",
+          "reads": "18.5万",
           "intro": "前世，他在执行任务中遭遇意外。 一睁眼，却成了军统行动队队长陈树声，正被锁在审讯室里当作替罪羊。 想让他死的，是日谍。陷害他的，是手底下的兵。顺水推舟的，是他的顶头上司。 在这条路上，说错一句话就是死，信错一个人就是万劫不复。 他从后世来，知道这个民族还要受多少罪。 他要活下去，然后——找到在黑暗中为这个国家掌灯的人，加入他们，成为他们。 哪怕这具身体穿着军统的皮。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o935d587e5d65078dcbbc1ba204705a76~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=3I9UldnwWt%2F5Wk93UtWfIB%2Bolko%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o935d587e5d65078dcbbc1ba204705a76~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=S8cpTjzNajSvemvkNFf6ZpRSWxE%3D",
           "url": "https://fanqienovel.com/page/7643411396931095577",
           "keywords": []
         },
         {
           "title": "崛起1934：从破局东南开始",
           "author": "佩兰公子",
-          "reads": "17.4万",
+          "reads": "17.2万",
           "intro": "雄关漫道真如铁，而今迈步从头越。 红军长征前夕，以红七军团为主力组成北上抗日先遣队，向国军大后方挺进，成为了吸引国军注意力的诱饵。 周泽远偏要逆流而上，上级把他当弃子，不要紧，远离了苏区，反倒是龙入大海。 诱饵也能反吃大鱼，一路以战养战，一边发展地方根据地，一边扩大队伍，等打到华北之时，兵力已经扩充了几十倍。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ecb517c0934cef141e69da4fd8e6a69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605101&x-signature=Z0mr7Qm3mVavyOnQQFV8cvqnHgY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ecb517c0934cef141e69da4fd8e6a69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691599&x-signature=T%2FnuC2Lf6phe8KGEQDqoWvHAEGE%3D",
           "url": "https://fanqienovel.com/page/7631086875536526398",
           "keywords": []
         },
         {
           "title": "谍战小特务的逆袭",
           "author": "冬天不热",
-          "reads": "16.8万",
+          "reads": "17.1万",
           "intro": "他是军统最底层的小特务，能在茫茫人群中发现日谍。 他也是行动高手，潜伏在敌占区暗杀卖国贼与无形。 因为:“扫描眼”扫描中…………",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa7a96328b28a3a577655f15df0e3e161~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=8adMxaGheG7KEQsM8ebbrLVBvuE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa7a96328b28a3a577655f15df0e3e161~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=W5rDTF0etBX4pVZWu6QmI%2BiSGFk%3D",
           "url": "https://fanqienovel.com/page/7293080739413756962",
           "keywords": [
             "逆袭"
           ]
         },
         {
+          "title": "决战朝鲜之士兵为王",
+          "author": "老猿摘秋果",
+          "reads": "16.8万",
+          "intro": "【故事发展：抗美援朝+52抗美+62抗印+65西贡+79抗越】致敬朝鲜战场的英雄汽车兵们，是他们舍生忘死，以血肉之躯，撑起了一条钢铁洪流的运输线。胡修文穿越到同名志愿军士兵身上，成了一个名汽车兵，奔波在朝鲜战场的运输线上，因为前世特种兵的经历，让他有着超凡的战斗力，期间配合前线的战士，参与了很多艰苦的战斗。【故事根据原型虚构，请勿认为真实历史】",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2ff5d1efbb5393e56fd1348fee0fa235~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=0KMxBDs0k2ofSRf1zvUwyyMh3fE%3D",
+          "url": "https://fanqienovel.com/page/7702274222105562136",
+          "keywords": []
+        },
+        {
           "title": "西北军少帅，打造最强抗日阵容！",
           "author": "张辣辣爱吃汉巴味德",
-          "reads": "16.2万",
+          "reads": "15.7万",
           "intro": "【评分刚出，后续会涨】主角穿越成西北军冯大帅的干儿子，面对中原大战的败局，他率领整合西北军残部，努力经营，打造一支抗日铁军！打满抗日全场！【张辣辣出品必属精品】·【冯大帅干儿子】·【西北军少帅】·【全程战争配图】·【种田抗日】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1efe85a6ddb312081d4dfe38c120652~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=%2BGx96attksK9R0vAVjE34toN%2FYI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe1efe85a6ddb312081d4dfe38c120652~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=%2FJH6CGMoeexwUdKXvpz1N3P7ezs%3D",
           "url": "https://fanqienovel.com/page/7692076811483630654",
           "keywords": [
             "种田"
           ]
         },
         {
-          "title": "决战朝鲜之士兵为王",
-          "author": "老猿摘秋果",
-          "reads": "15.1万",
-          "intro": "【故事发展：抗美援朝+52抗美+62抗印+65西贡+79抗越】致敬朝鲜战场的英雄汽车兵们，是他们舍生忘死，以血肉之躯，撑起了一条钢铁洪流的运输线。胡修文穿越到同名志愿军士兵身上，成了一个名汽车兵，奔波在朝鲜战场的运输线上，因为前世特种兵的经历，让他有着超凡的战斗力，期间配合前线的战士，参与了很多艰苦的战斗。【故事根据原型虚构，请勿认为真实历史】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2ff5d1efbb5393e56fd1348fee0fa235~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=zavh4IFPJDH9dtsJDfijhgR0Td8%3D",
-          "url": "https://fanqienovel.com/page/7702274222105562136",
-          "keywords": []
-        },
-        {
           "title": "开局代理总督，打造南洋海上帝国",
           "author": "葫芦开小花",
-          "reads": "14.5万",
+          "reads": "15.3万",
           "intro": "1914的风吹乱了远东，主角穿越为代理总督，觉醒了月度结算系统。 麾下地盘、人口、军队、建筑都能提供结算货币，可兑换物资装备，兑换巨舰大炮。 从代理总督到自治领大公，再到王国君主，最终打造海上帝国，舰队遍布四海，军队战无不胜，终将加冕为皇！！！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob23f375e2356ba0178323416417f8f0c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=1SRff%2BXPZBG63g8zHgQo%2BmLd%2F2M%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob23f375e2356ba0178323416417f8f0c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=VQ8fEzn6XEv1ZUPfLGD3atKpY98%3D",
           "url": "https://fanqienovel.com/page/7657093206466645054",
           "keywords": [
             "系统"
           ]
         },
         {
-          "title": "谍战：开局强化肾脏，横扫上海滩",
-          "author": "太初明月",
-          "reads": "12.4万",
-          "intro": "地产崩盘，建筑工程师顾长安被迫送起外卖，却在一个雨夜撞上大运，穿越到1936年的上海，成为法租界一名华人巡捕。 醒来时，他正躺在大老板年轻貌美的三姨太身边。 原主偷人纵欲，当场暴毙；老板随时可能推门，巡捕房内还有人想要他的命。 好在顾长安觉醒了万物强化词条系统。 每天一次强化机会，随机出现三个词条，三选一，永久生效！ 十倍肾脏、十倍心血管、十倍骨骼、十倍肌肉、十倍神经反射…… 强化自己，练就近乎不死之身。 强化枪械，一枪轰碎装甲车。 强化汽车，正面硬扛重机枪。 强化战车，化身令日军闻风丧胆的钢铁幽灵。 强化联合仓库，将它打造成永不陷落的战争堡垒！ 别人穿越民国，只想着苟命。 顾长安却要钱、要权、要美人，更要鬼子的命！ 他以总华探长身份周旋于上海滩，明面贪财好色，暗中杀伐无情。 汉奸敢伸手，剁手。 日寇敢挑衅，灭门。 既然来到这个风雨飘摇的时代，他便要用手里的枪和每日刷新的强化词条，打出一个不一样的人生！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oce5b68a1ef047a298186ed2f57d0c82b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=BaHPatKH2R42CrhICWXP6InLNSo%3D",
-          "url": "https://fanqienovel.com/page/7672709300103433241",
+          "title": "民国：留学苏德，执教黄埔一期！",
+          "author": "北宫七瑶",
+          "reads": "13.7万",
+          "intro": "同人叠甲：【人间正道是沧桑】+【雪豹】+【金陵十三钗】+【亮剑】 在线等，怎么教导黄埔一期这群大佬? 阎少民穿越民国，留洋归国被邀请黄埔？。 自此黄埔流传出一首歌曲。 夜半起，吹鸣哨，我爱你啊五公里。 少民课，要不起，一等就是一天起 无论是雷厉风行的陈旅长还是威风凛凛的杜长官！ 无人不是唤得一声阎老师！ 从黄埔建校元老、第一批教官，到声名远扬的国际军事名家。 阎少民与图哈切夫斯基并称为“大纵深作战理论双璧”。 门下学生桃李满天下，日后更是名将辈出。 十余年蛰伏，只为今朝淞沪！ 校长亲授尚方宝剑，命他坐镇淞沪战场，死战到底。 阎少民身为校长最信任的部下，自然要捍卫党的利益。 只不过，他要捍卫的，可不是校长的那个党！ 跑路了，兄弟！ 淞沪？蠢货才在这里死磕！ 阎少民当即启动全部预案，行动代号——“发电机”！ 这一回，他不求打赢一场注定艰难的战争。 他只想带着所有人，活着回家。 史称——“东方敦刻尔克行动”！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofd5608871d8f022188cfa60b4d1fb23b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=YJHL6waWL0Pr51c9adpQeLpDYkA%3D",
+          "url": "https://fanqienovel.com/page/7703205532105985048",
           "keywords": [
-            "民国",
+            "民国"
+          ]
+        },
+        {
+          "title": "抗战：你这个军阀怎么这么恶心",
+          "author": "飞天的雨",
+          "reads": "11.7万",
+          "intro": "精神病人冯诺，雷雨天摸旗杆，一道天雷劈进了1930年的青岛。 穿成乞丐，身无分文，破衣烂衫，饿到断魂。 抬头一看——中原大战在即，鬼子虎视眈眈。 冯诺仰天长叹：“这破世道，不如重开。” 于是他吟诗一首，纵身跳海。 “叮——系统加载完成。” 冯诺：“？？？” 刚从海里爬出来，冻成狗，系统面板一亮—— 【宿主当前身份：无业流民】 【友情提示：距离全面抗战还有七年，抓紧发育哦亲～】 冯诺看着自己光着的一只脚，再看看系统里推荐的“可投靠军阀名单”——韩复渠、阎锡山、冯玉祥、张宗昌…… “等等，这名单里怎么还有个我自己的名字？” 系统：【宿主也可以选择自立为王。】 冯诺沉默三秒，吐出一口老血： “我一个精神病，你让我去当军阀？你们系统是不是有病？” 【这是一个精神病穿越者，靠吐槽和发疯在乱世生存，一不小心把各路军阀都恶心得不轻，最后自己成了最大恶心的故事。】",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0e94a5ae407586966ad77dc70e023f16~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=3JTqZ5RbESty%2BieSEoAy3IIpEoA%3D",
+          "url": "https://fanqienovel.com/page/7631457729361480728",
+          "keywords": [
             "系统"
           ]
         },
         {
           "title": "从山匪到战神",
           "author": "笙箫吹落梅",
-          "reads": "11.8万",
+          "reads": "11.5万",
           "intro": "本是湘西山村少年，意外落草为寇，历经战火洗礼，接受革命教育，成为解放军战士。朝鲜战火突起，跨过鸭绿江，硬刚美帝，铸就一代战斗英雄！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o399c073e5d311bec0fab38692c4f1e71~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=MwM9%2B%2BYG42wgmqk2iXsM%2BvrrCN0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o399c073e5d311bec0fab38692c4f1e71~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=WodS6hY4HuaPRP%2FA77j32mde7Rg%3D",
           "url": "https://fanqienovel.com/page/7642579964063140926",
           "keywords": [
             "战神"
@@ -611,75 +648,42 @@
         {
           "title": "谍战：我当恶霸能爆奖励！",
           "author": "爱喝蜂蜜龙井茶",
-          "reads": "11.6万",
+          "reads": "11.4万",
           "intro": "穿越成北平站小特务，竟然觉醒恶霸系统！！ 只要被系统判定为不良行为就能爆奖励！ 绑架狗汉奸酷刑讯问 叮！对他人使用严重暴力，奖励：鬼子绝密军事情报！ 林泽：？？？打汉奸也算？ “宫本太太，给你一个新的任务！” 叮！胁迫无辜的少妇，奖励：日语精通！ 有人说，他是人憎狗嫌的净街虎 有人说，他是救人无数的万家佛 ［谍战+智斗+爽文+神豪+杀伐果断不圣母+该收就收］",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4f545fc5dff3e2c2519115315fe08fb7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=MK25dyOGlMHf8GmTyrWV3yJM1l8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4f545fc5dff3e2c2519115315fe08fb7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=CrMwiHEQc3L3TJ0k%2FBJPqKbWS6M%3D",
           "url": "https://fanqienovel.com/page/7392467716029811736",
           "keywords": [
             "系统"
           ]
         },
         {
-          "title": "抗战：你这个军阀怎么这么恶心",
-          "author": "飞天的雨",
-          "reads": "11.4万",
-          "intro": "精神病人冯诺，雷雨天摸旗杆，一道天雷劈进了1930年的青岛。 穿成乞丐，身无分文，破衣烂衫，饿到断魂。 抬头一看——中原大战在即，鬼子虎视眈眈。 冯诺仰天长叹：“这破世道，不如重开。” 于是他吟诗一首，纵身跳海。 “叮——系统加载完成。” 冯诺：“？？？” 刚从海里爬出来，冻成狗，系统面板一亮—— 【宿主当前身份：无业流民】 【友情提示：距离全面抗战还有七年，抓紧发育哦亲～】 冯诺看着自己光着的一只脚，再看看系统里推荐的“可投靠军阀名单”——韩复渠、阎锡山、冯玉祥、张宗昌…… “等等，这名单里怎么还有个我自己的名字？” 系统：【宿主也可以选择自立为王。】 冯诺沉默三秒，吐出一口老血： “我一个精神病，你让我去当军阀？你们系统是不是有病？” 【这是一个精神病穿越者，靠吐槽和发疯在乱世生存，一不小心把各路军阀都恶心得不轻，最后自己成了最大恶心的故事。】",
-          "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o0e94a5ae407586966ad77dc70e023f16~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=j%2Bl5P3361elqtCt1saXCA9UqLjQ%3D",
-          "url": "https://fanqienovel.com/page/7631457729361480728",
+          "title": "谍战：开局强化肾脏，横扫上海滩",
+          "author": "太初明月",
+          "reads": "11.3万",
+          "intro": "地产崩盘，建筑工程师顾长安被迫送起外卖，却在一个雨夜撞上大运，穿越到1936年的上海，成为法租界一名华人巡捕。 醒来时，他正躺在大老板年轻貌美的三姨太身边。 原主偷人纵欲，当场暴毙；老板随时可能推门，巡捕房内还有人想要他的命。 好在顾长安觉醒了万物强化词条系统。 每天一次强化机会，随机出现三个词条，三选一，永久生效！ 十倍肾脏、十倍心血管、十倍骨骼、十倍肌肉、十倍神经反射…… 强化自己，练就近乎不死之身。 强化枪械，一枪轰碎装甲车。 强化汽车，正面硬扛重机枪。 强化战车，化身令日军闻风丧胆的钢铁幽灵。 强化联合仓库，将它打造成永不陷落的战争堡垒！ 别人穿越民国，只想着苟命。 顾长安却要钱、要权、要美人，更要鬼子的命！ 他以总华探长身份周旋于上海滩，明面贪财好色，暗中杀伐无情。 汉奸敢伸手，剁手。 日寇敢挑衅，灭门。 既然来到这个风雨飘摇的时代，他便要用手里的枪和每日刷新的强化词条，打出一个不一样的人生！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oce5b68a1ef047a298186ed2f57d0c82b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=vqkX5Jz5qtIbVlJjjfW9GfcqSRU%3D",
+          "url": "https://fanqienovel.com/page/7672709300103433241",
           "keywords": [
-            "系统"
+            "系统",
+            "民国"
           ]
         },
         {
           "title": "一战：我成了白毛德皇的治国轮椅",
           "author": "落幕X柒柒月",
-          "reads": "11.3万",
+          "reads": "11.2万",
           "intro": "【一战＋德二＋白毛德皇＋灰线＋古法傲娇】 【老书复活，上本书1.1万书评 9.6分，质量有保证】 克劳德一觉醒来，发现自己居然回到了一战前夕的德国，成了一个不得志的二线小作家。 为了赚取生活费，他在报纸上发布激进文章，在街头即兴演讲，但好景不长，他的活动引起了少女德皇的注意…… 落魄作家摇身一变成为了宫廷顾问，虽然不知眼前的少女为何信任他，但他也无别路可走。 多年之后，已经卸下宰相职位的他面对着记者的提问 “阁下，有人说您靠一己之力改变了德意志的命运，您怎么看？” 克劳德最终答道 “命运和历史从不偏爱单枪匹马的英雄，它只是把时代的洪流化作一阵风，而我恰好站在了风口。” 【历史信息】 时值西历1910年，德意志帝国正处于鼎盛时期 柏林街头，煤气灯与电灯交替照亮林荫大道 工厂烟囱如森林般矗立在鲁尔区上空 海军战舰的龙骨在基尔港的船台上不断延伸。 但在表面的繁荣之下，危机也正在悄然接近 德国正处在历史的十字路口上，向左是旧欧洲塵封的荣光与铁与血的信条，向右是工业轰鸣、万民涌动的新世纪洪流 而帝国的脚步朝哪边落下，将决定它是葬身废墟，还是君临下一个百年。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofec027c1db55269b7449300b0b0df60e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=xRBqxyRbNyIVqkCWKnFIZeCnq4k%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofec027c1db55269b7449300b0b0df60e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691603&x-signature=Uf3nzd17jYBEbP29P6OrW0Ex6vo%3D",
           "url": "https://fanqienovel.com/page/7660171077552704536",
           "keywords": []
         },
         {
-          "title": "亮剑：李云龙十四岁入黄埔一期",
-          "author": "楚云飞在此",
-          "reads": "11万",
-          "intro": "[亮剑+黄埔+无系统+军阀混战+二战+手搓+楚总长] 国科大李幼彬穿越到一九二四年的李云龙 开局竟然要去拉帮套，不行，我要入黄埔一期，和驴长当校友，从黄埔一期到分兵、过草地、抗日再到对越自卫反击战。 用一腔热血守护华夏家园 用战功，铸就无上荣光 …… 精彩的故事都会铺垫，更多理性思考，而非纯无脑爽。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43bcaade82853dc50f827cc3579324a4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605104&x-signature=vDBoh1hYtsT%2FNjMam1Oxs5Z5D2w%3D",
-          "url": "https://fanqienovel.com/page/7650470867511544856",
-          "keywords": [
-            "热血",
-            "系统"
-          ]
-        },
-        {
-          "title": "手握原始股，一路打到抗美援朝！",
-          "author": "君莫笑来了",
-          "reads": "10.9万",
-          "intro": "【欢迎大家阅读这部抗战小说，作者持续更新中！】 　　作者不喜欢虐主，也不喜欢无脑黑。 　　只想写出咱们国家军人的骨气。 　　写出那十四年浴血奋战的不容易。 　　如果您也喜欢铁血、喜欢硬核、喜欢看咱杀鬼子打美帝。 　　那就留下来陪我走一程。 　　如果感觉作者写的还不错，一定要给作者一个好评，感谢大家！ 正文： 周天阳醒来后。 　　发现自己正躺在野战医院里。 　　通过记忆得知。 　　他竟然穿越到了1938年的晋东南。 　　身份还是八路军129师386旅772团的三营长。 　　带着现代的战术素养和军事知识。 　　周天阳在这个最艰难的年月开始了他的抗战。 　　从百团大战，到鬼子投降。 再到后期的解放战争。 　　最后就是那场震惊世界的抗美援朝之战！ 　　周天阳用现代军事智慧书写着不一样的抗战传奇。 　　军人的使命从未改变过。 　　保家卫国，至死方休！ 　　这是一部现代军魂与抗战精神碰撞的热血传奇。 　　一个穿越者在历史洪流中寻找自我价值的成长故事。 　　当21世纪的战术思维遇上抗战年间的铁血岁月。 　　将会擦出怎样的火花？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7992a555daec8fa48a794b41724de7bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=J0KjZnK8%2FGwAXgIHO%2Feuwru%2Buw4%3D",
-          "url": "https://fanqienovel.com/page/7634102554078497854",
-          "keywords": [
-            "热血"
-          ]
-        },
-        {
           "title": "谍战：我在敌占区扮演鬼子军官",
           "author": "拳打幼儿园",
-          "reads": "10.8万",
+          "reads": "10.9万",
           "intro": "【本文有系统，使用次数不超过十次】【群像多】【谍战+商战+窃国】 小说共三卷： 【国内篇】主要讲主角发展壮大的过程 【暹罗篇】通过暹罗侧面描写战争后期的日军 【日本篇】从第648章开始，主要讲战后的日本，不少读者觉得这部分才是最精华的。 ———————— 林致远是横店出了名的“鬼子专业户”，一次意外穿越到抗战时期。 原主被戴老板选为‘寒江计划’的死士，但林致远却凭借自己精通日语和多年扮演鬼子军官的经验，成功冒充鬼子贵族，在沪市打造起了自己的商业帝国和团队。 他不仅分化76号，扶持远征军，还借用利弗莫尔的名气，在华尔街翻云覆雨，笼络各方势力。 同时，靠为麦克阿瑟打造专属电影，帮其宣传个人形象，赢得其信任。 战后，当岛国满地疮痍，财团被肢解之际。 他携巨额财富，入主本家，背靠麦克阿瑟，成了所有财阀的座上宾。 而这，仅仅是他计划的开始——他要窃取的，从不是财富，而是岛国的未来！ 他要让整个岛国的技术与人才，为我所用！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obc3002febca06bc9c95236a0147cd3f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=X3HmnFOmjfOp1QVQ2jvIvKrmdB0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obc3002febca06bc9c95236a0147cd3f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=3wZVQHVk0R6UAHhP618DvdiV8Xw%3D",
           "url": "https://fanqienovel.com/page/7508179422965419032",
-          "keywords": [
-            "系统"
-          ]
-        },
-        {
-          "title": "抗战：开局执掌新一团",
-          "author": "老王在北方",
-          "reads": "10.8万",
-          "intro": "抗战+无系统+谋略+战略+发展+大规模作战 穿越亮剑，我成了抗大主任教员，执掌新一团在晋冀鲁豫挑动风云变幻，成为人民心中的神将，敌人眼里的鬼将并获得鬼屠称号。 李云龙：“老领导，给我一个师我要打太原。” 师长：“有大将之风啊...” 老总：“耿直呢？这场仗，让耿直去打。” 红区：“耿直，是个全能的好同志。”",
-          "cover": "//p1-tt.byteimg.com/origin/novel-static/5cb03bd354145bc7815a5e09d4b15cfc",
-          "url": "https://fanqienovel.com/page/7631498587804797976",
           "keywords": [
             "系统"
           ]
@@ -687,27 +691,61 @@
         {
           "title": "你管这叫警察？重炮都架租界口了",
           "author": "吾叹逍遥",
-          "reads": "10.7万",
+          "reads": "10.9万",
           "intro": "穿越1931年的上海滩，李少泽苦熬一年，终于激活系统，成为曹家渡警察局长。自此拳打黑帮，脚踹洋人，炮轰鬼子，重炮架租界，航母镇列强——我李少泽在民国一手遮天！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0bc5b33ea940a83352a66f30b81d08a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=GI2OV%2B9ufXA9tKKgddduKQOFnAQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0bc5b33ea940a83352a66f30b81d08a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=DJ4Fy5hfbEdfsg6hTE9%2BSrrGTWg%3D",
           "url": "https://fanqienovel.com/page/7666114972983757849",
           "keywords": [
-            "民国",
+            "系统",
+            "民国"
+          ]
+        },
+        {
+          "title": "抗战：开局执掌新一团",
+          "author": "老王在北方",
+          "reads": "10.7万",
+          "intro": "抗战+无系统+谋略+战略+发展+大规模作战 穿越亮剑，我成了抗大主任教员，执掌新一团在晋冀鲁豫挑动风云变幻，成为人民心中的神将，敌人眼里的鬼将并获得鬼屠称号。 李云龙：“老领导，给我一个师我要打太原。” 师长：“有大将之风啊...” 老总：“耿直呢？这场仗，让耿直去打。” 红区：“耿直，是个全能的好同志。”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd04c8bbb8653bd3f8fa63f1839b5921~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=vnoXVqHRyDvIsBG8LMN87EgMkrw%3D",
+          "url": "https://fanqienovel.com/page/7631498587804797976",
+          "keywords": [
             "系统"
+          ]
+        },
+        {
+          "title": "亮剑：李云龙十四岁入黄埔一期",
+          "author": "楚云飞在此",
+          "reads": "10.5万",
+          "intro": "[亮剑+黄埔+无系统+军阀混战+二战+手搓+楚总长] 国科大李幼彬穿越到一九二四年的李云龙 开局竟然要去拉帮套，不行，我要入黄埔一期，和驴长当校友，从黄埔一期到分兵、过草地、抗日再到对越自卫反击战。 用一腔热血守护华夏家园 用战功，铸就无上荣光 …… 精彩的故事都会铺垫，更多理性思考，而非纯无脑爽。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o43bcaade82853dc50f827cc3579324a4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=T7RmLXnJbyyKeouEQ7b72mb1W68%3D",
+          "url": "https://fanqienovel.com/page/7650470867511544856",
+          "keywords": [
+            "系统",
+            "热血"
+          ]
+        },
+        {
+          "title": "手握原始股，一路打到抗美援朝！",
+          "author": "君莫笑来了",
+          "reads": "10.4万",
+          "intro": "【欢迎大家阅读这部抗战小说，作者持续更新中！】 　　作者不喜欢虐主，也不喜欢无脑黑。 　　只想写出咱们国家军人的骨气。 　　写出那十四年浴血奋战的不容易。 　　如果您也喜欢铁血、喜欢硬核、喜欢看咱杀鬼子打美帝。 　　那就留下来陪我走一程。 　　如果感觉作者写的还不错，一定要给作者一个好评，感谢大家！ 正文： 周天阳醒来后。 　　发现自己正躺在野战医院里。 　　通过记忆得知。 　　他竟然穿越到了1938年的晋东南。 　　身份还是八路军129师386旅772团的三营长。 　　带着现代的战术素养和军事知识。 　　周天阳在这个最艰难的年月开始了他的抗战。 　　从百团大战，到鬼子投降。 再到后期的解放战争。 　　最后就是那场震惊世界的抗美援朝之战！ 　　周天阳用现代军事智慧书写着不一样的抗战传奇。 　　军人的使命从未改变过。 　　保家卫国，至死方休！ 　　这是一部现代军魂与抗战精神碰撞的热血传奇。 　　一个穿越者在历史洪流中寻找自我价值的成长故事。 　　当21世纪的战术思维遇上抗战年间的铁血岁月。 　　将会擦出怎样的火花？",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7992a555daec8fa48a794b41724de7bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=iu%2Fk%2BS48%2FRc27IPCWxBkMwlx8xw%3D",
+          "url": "https://fanqienovel.com/page/7634102554078497854",
+          "keywords": [
+            "热血"
           ]
         },
         {
           "title": "忽悠少帅结拜，南下黄埔当卧底？",
           "author": "时间有语",
-          "reads": "10.5万",
+          "reads": "10.4万",
           "intro": "理科博士林启滑雪遇险，肉身穿越到民国十三年初。 开局砸进土匪窝，没等弄清状况，就被少帅手下重机枪顶着脑袋。 没有系统，没有随身空间，更没有老爷爷。 唯一有的就是脑子里领先这时代整整一百年数理化知识，以及极其过硬的心理素质。 面对绝境，林启毫不怯场，两句纯正的波士顿英语开场，外加精准点出奉军步枪炸膛的冶金缺陷，瞬间给自己披上了一层“麻省理工双料博士”、“南洋巨富”的完美画皮。 少帅惊为天人，当场拉着林启斩鸡头拜把子。 林启趁机抛出大国博弈论，把年轻的军阀二代忽悠得热血沸腾，心甘情愿地掏出二十万大洋，求着他去南方的黄埔军校做高级卧底。 拿着少帅的活动经费，林启转身在上海滩搅弄风云，用一张工业图纸折服江浙财阀，雷霆手段收服三大亨。 别人穿越黄埔是当学生混个前程，林启去黄埔却是带资进组，直接成了副校长！ 给未来将星们讲步炮协同，推演装甲闪击，不用枪，手里的粉笔和图纸就是最强的武器。 多年后，全面抗战爆发。 鬼子惊恐发现，他们面对的根本不是装备落后的草鞋兵，而是一支由林启亲手武装到牙齿、拥有极强重工业底座的机械化猛兽！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obb633600272d4f65c179ce46bac4fa2f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=Lcrbc6LdRYsJnWewatjWSU57ee8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obb633600272d4f65c179ce46bac4fa2f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=k8AZ9IFdYKTI8m%2BYiJM4WSQxjRM%3D",
           "url": "https://fanqienovel.com/page/7620415294208478233",
           "keywords": [
-            "民国",
-            "热血",
             "系统",
-            "空间"
+            "热血",
+            "空间",
+            "民国"
           ]
         },
         {
@@ -715,13 +753,24 @@
           "author": "爱吃饭团团",
           "reads": "10.2万",
           "intro": "【军阀】【争霸】【爽文】【民国】【杀伐果断】【无敌】 一觉醒来，穿越到平行世界龙国，军阀混战的年代，成为军阀之子。 国仇家恨就在眼前，冯永苦心经营十年，终到一鸣惊人这天。 军队孱弱，强军！ 制度混乱，改革！ 基建匮乏，建设！ 实业不振，发展！ ...... ...... 从此刻开始，冯永一定要成为这个时代的翘楚！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85463810339c4b9f495f90327a8e047b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=IGMMkQtuIMbgAERYBVOPQfqTooo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85463810339c4b9f495f90327a8e047b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=CXu68y%2BY4sWuuLdYKIuGkivLS2w%3D",
           "url": "https://fanqienovel.com/page/7555484819409341502",
           "keywords": [
-            "基建",
-            "民国",
             "无敌",
-            "年代"
+            "年代",
+            "基建",
+            "民国"
+          ]
+        },
+        {
+          "title": "抗战：从巴雷特开始横推战场！",
+          "author": "诚默不语",
+          "reads": "9.8万",
+          "intro": "穿越1937年，沈浪成了全团最惨的四营长——全营只剩八十六个残兵，人均不到十发子弹！ 　　绝境之中，沈浪觉醒【战场抉择系统】！ 　　只要选择死战护民，就能获得逆天奖励！ 　　巴雷特大狙、马克沁重机枪、加特林六管机枪、巴祖卡火箭筒、十万发铜壳子弹…… 　　“什么？敌军火力猛，咱们人均不到三发子弹？”沈浪大手一挥：“别省着，子弹管够，给我往死里打！” 　　从几十人的残兵营开始，沈浪收编老兵、武装猎户，用超越时代的顶级火力，杀出一条铁血抗战路！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o011eb9eee0574bd595adc630ebcba450~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=eySV82W%2BNUjhyfswPmV6ZxbA%2BSQ%3D",
+          "url": "https://fanqienovel.com/page/7709662384738012222",
+          "keywords": [
+            "系统"
           ]
         },
         {
@@ -729,41 +778,22 @@
           "author": "最爱吃豆皮",
           "reads": "9.7万",
           "intro": "1929 年，河南，刘镇庭一睁眼成了杂牌旅旅长的儿子！ 白俄劲旅？收编！缺枪少炮？自建兵工厂，步枪火炮流水线造，强军速度甩对手十条街！​为了快速完成自己的目标，敲开洋人的国门，收割洋人的钱！ 乱世枭雄路，他步步为营：占要地、练强兵、造利器、赚洋钱，杀鬼子！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/62e8da33220416ddc8b136d61a91fe19~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=GbgHgMyy2Dwtx%2FUFYhu1PZjWq0E%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/62e8da33220416ddc8b136d61a91fe19~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=KEJs1ZAXS1kgYpUe4XkF%2FTJfNKs%3D",
           "url": "https://fanqienovel.com/page/7531962054194777112",
           "keywords": []
         },
         {
-          "title": "抗战：从巴雷特开始横推战场！",
-          "author": "诚默不语",
-          "reads": "9.3万",
-          "intro": "穿越1937年，沈浪成了全团最惨的四营长——全营只剩八十六个残兵，人均不到十发子弹！ 　　绝境之中，沈浪觉醒【战场抉择系统】！ 　　只要选择死战护民，就能获得逆天奖励！ 　　巴雷特大狙、马克沁重机枪、加特林六管机枪、巴祖卡火箭筒、十万发铜壳子弹…… 　　“什么？敌军火力猛，咱们人均不到三发子弹？”沈浪大手一挥：“别省着，子弹管够，给我往死里打！” 　　从几十人的残兵营开始，沈浪收编老兵、武装猎户，用超越时代的顶级火力，杀出一条铁血抗战路！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o011eb9eee0574bd595adc630ebcba450~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=dAht%2FPnwyLeAPmfvy2LB%2FxNKEBE%3D",
-          "url": "https://fanqienovel.com/page/7709662384738012222",
-          "keywords": [
-            "系统"
-          ]
-        },
-        {
-          "title": "抗日：系统傍身，奉化老乡",
-          "author": "LIAOKAll",
-          "reads": "9.1万",
-          "intro": "【无AI，纯手工】 民国15年，我从奉化踏上征途，开始了军旅生涯，本党本军所到之处，民众竭诚欢迎，真可谓是占尽天时，那种勃勃生机，万物竞发的境界，犹在眼前，短短数年后，淞沪竟至于一变而为我的葬身之地了吗！？无论怎么讲，会战兵力是八十万对三十万，优势在我！！！ 看着远处的淞沪地区，来自宁波的奉化老乡胡宇暗暗打气。 就在胡宇的心情有些沉重时，一个声音在脑海中响起：“叮……抗日武装系统已绑定……” 闻言，胡宇哈哈大笑，道：“无论怎么讲，优势真在我！！！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/3018b575a57e3aecbf16a413918fecb1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=f7z5OEYt%2FDo%2BliiopKhazJoDHRs%3D",
-          "url": "https://fanqienovel.com/page/7592843666142530622",
-          "keywords": [
-            "民国",
-            "系统"
-          ]
-        },
-        {
-          "title": "四合院：我从四三年开始打鬼子",
-          "author": "伽楼罗",
+          "title": "重生抗战：开局激活复制系统",
+          "author": "士口文",
           "reads": "8.8万",
-          "intro": "穿越四三年北平，从打鬼子开始，抗战文，无ai，作者有两本百万完结文，可以去看看前面的文，没有任何一本是ai作品，不喜欢ai的读者可以放心入坑。 文风偏轻松搞笑。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba1ccab3cfe8dd01c82360e40a8802f2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798605109&x-signature=aPuBXjALwj%2BIRB5XYinlqsty47c%3D",
-          "url": "https://fanqienovel.com/page/7649354514100669502",
-          "keywords": []
+          "intro": "【系统抗战＋爽文无虐＋杀伐果断不废话】 【复制系统激活！接触物体，数量×100。】雷振邦穿越战争年代，激活万物复制系统，今天摸捷克式，明天摸150榴弹炮，后天摸88高射炮。再往后——战列舰×100，航母×100。手一摸，炮翻倍；手再摸，舰成堆……（平行时空，纯属虚构，与现实历史无关）",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o25e53fbf1c4993563811a1afccf0e920~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691607&x-signature=b0NGrowFFk2SLQU3NCRI%2FvM%2B7bY%3D",
+          "url": "https://fanqienovel.com/page/7688351765414038552",
+          "keywords": [
+            "重生",
+            "系统",
+            "年代"
+          ]
         }
       ]
     }
