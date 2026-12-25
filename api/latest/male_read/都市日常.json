@@ -1,36 +1,43 @@
 {
   "type": "都市日常",
-  "date": "2026-12-24",
-  "prev_date": "2026-12-23",
+  "date": "2026-12-25",
+  "prev_date": "2026-12-24",
   "category": {
     "name": "都市日常",
     "trend": {
-      "new_count": 0,
-      "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
+      "new_count": 1,
+      "dropped_count": 1,
+      "new_books": [
+        "酒店走错房，她竟是我大学老师"
+      ],
+      "dropped_books": [
+        {
+          "title": "穿越黄毛，女主们把我当白月光了",
+          "intro": "林晨从酒店醒来，边上有着一个美丽的不像话的女生。 好消息，林晨穿越到了一个名为《恋爱心跳》的恋爱游戏内了。 坏消息，不是男主，是无论哪一条女主时间线都得死的黄毛反派。 原主是游戏里的黄毛富二代反派，因"
+        }
+      ],
       "top_risers": [
         {
+          "title": "官途：一条短信改变命运",
+          "change": "+2"
+        },
+        {
+          "title": "穿书反派，把阴湿女主养成病娇了",
+          "change": "+1"
+        },
+        {
           "title": "天眼风水师",
-          "change": "+2"
-        },
-        {
-          "title": "退伍归来，我的身份被妹妹曝光了",
-          "change": "+2"
-        },
-        {
-          "title": "都重生了，谁还装富二代啊",
           "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "重生大一，先向她们坦白",
+          "title": "青梅暗恋我十年，还好我重生了",
           "change": "-2"
         },
         {
-          "title": "官路之谁与争锋",
-          "change": "-2"
+          "title": "股市狂赚五亿，回县城当咸鱼",
+          "change": "-1"
         },
         {
           "title": "命相实录",
@@ -39,36 +46,36 @@
       ],
       "reads_growth": [
         {
-          "title": "卧底，代死去的黑老大照顾大嫂",
-          "growth": "+7000"
+          "title": "天眼风水师",
+          "growth": "+1.2万"
         },
         {
-          "title": "退伍归来，我的身份被妹妹曝光了",
-          "growth": "+7000"
+          "title": "穿书反派，把阴湿女主养成病娇了",
+          "growth": "+5000"
         },
         {
-          "title": "公考逆袭：从面试开始一路攀登",
-          "growth": "+4000"
+          "title": "重活一世，谁还要追她啊？",
+          "growth": "+5000"
         }
       ],
-      "summary": "《天眼风水师》排名上升+2位；《卧底，代死去的黑老大照顾大嫂》阅读量+7000。"
+      "summary": "新增1本上榜；1本掉出（《穿越黄毛，女主们把我当白月光了》）；《官途：一条短信改变命运》排名上升+2位；《天眼风水师》阅读量+1.2万。"
     },
     "books": [
       {
         "title": "公安局长之扫黑风暴",
         "author": "南至",
-        "reads": "77.4万",
+        "reads": "76.7万",
         "intro": "高山县三任县长皆离奇惨死，身为转业军人的林英临危受命，成为高山县新一任公安局长，是成为黑恶势力的保护伞，还是执政为民，还地方一片净土？一幕幕大戏就此拉开，且看一位女公安局长如何在暗无天日的高山县掀起一场史无前例的扫黑风暴…… （本故事纯属虚构，如有雷同，纯属巧合）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9f64cfee28dfd70f0d988d6ac0edd999~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=Kq1ALr%2BXFZJVVVO0kqSFz0WgBpY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9f64cfee28dfd70f0d988d6ac0edd999~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=V6wJcvO00JeeoCefK4%2Bm65wlLVc%3D",
         "url": "https://fanqienovel.com/page/7646327973087300670",
         "keywords": []
       },
       {
         "title": "公考逆袭：从面试开始一路攀登",
         "author": "元明小阳",
-        "reads": "73.4万",
+        "reads": "73.6万",
         "intro": "人情似纸张张薄，世事如棋局局新，李修远从基层开始做起，带着一颗想要追求进步的心，一步一个脚印，步步登高！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/18712da583cf3f95b76697cac7980c90~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=3T7g1Du7LbIYRkQHjJYKc5MSMkc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/18712da583cf3f95b76697cac7980c90~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=mBD5kpp5YG%2Fer1Da6p5Y22QJNcE%3D",
         "url": "https://fanqienovel.com/page/7501902210347830334",
         "keywords": [
           "逆袭"
@@ -77,9 +84,9 @@
       {
         "title": "开局停职？我转投纪委调查组",
         "author": "江门二爷",
-        "reads": "59.3万",
+        "reads": "58.6万",
         "intro": "领导被查，女友劈腿；小人排挤，被迫停职。 杨东开局迎来至暗时刻，却万万想不到，人生轨迹竟然因为一通电话而改变。 为救领导，借调纪委调查组，却又意外的引出一场惊天风暴。 对此杨东表示，不慌，我先抽颗烟冷静一下！ （不种马，无系统，单女主，正经官文，只为博诸君一笑）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/31efd2153499a33cae8fe6039c290dd8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=0%2BbFOUsKgpjmYAyKE4UbDGvhF7w%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/31efd2153499a33cae8fe6039c290dd8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=WpQKPXjm8hirbqXD7nRTd8%2F9y3U%3D",
         "url": "https://fanqienovel.com/page/7259957689197792297",
         "keywords": [
           "系统"
@@ -88,18 +95,18 @@
       {
         "title": "放弃顶级选调，你说想要去乡镇？",
         "author": "我饿饿饿饿饿了",
-        "reads": "54.8万",
+        "reads": "54.6万",
         "intro": "[评分刚出，懂得都懂。100%纯手搓！200万字正在连载同类型作品保障！] 重回2005 前世，苏鸣按部就班通过学校推荐，忙忙碌碌一生，临退休前才混了个五级干部待遇。 谁说单位越大进步越快的？！ 这一世，苏鸣准备亲自击碎这个传言。 只可惜，很多时候往往事与愿违……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o16ef8fe673948eee0d5053ada1ce6647~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=q1InISD5rcF9l1lw60MmWYniRbw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o16ef8fe673948eee0d5053ada1ce6647~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=2PZOLaIkWiECQQGk%2FOuuPSKOuHY%3D",
         "url": "https://fanqienovel.com/page/7670623561408597016",
         "keywords": []
       },
       {
         "title": "开局公司出事，我升职加薪",
         "author": "砚秋与墨清",
-        "reads": "47.5万",
+        "reads": "44.6万",
         "intro": "背靠大树，原本安安稳稳过日子的马子轩因为一通电话而改变，有人落马，有人升迁，而他的前途，也才刚刚开始。 出道既巅峰的神仙姐姐此刻虽饱受争议，但依旧妥妥的顶流。 原本没有交集的两人一时冲动选择结婚，先婚后爱，两人彼此的依靠，过起了没羞没臊的小日子。 （不种马，无系统，单女主，正经职场文，只为博诸君一笑）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1d4b63289e4a163f9c6d47b7c4f48fb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=zE0mKWyTjmbIWFe4MsFselbPGso%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1d4b63289e4a163f9c6d47b7c4f48fb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=FMpa85AByGrg4lttiahYbuGlUB0%3D",
         "url": "https://fanqienovel.com/page/7693095249815538750",
         "keywords": [
           "系统",
@@ -109,42 +116,30 @@
       {
         "title": "宦海官途",
         "author": "风流小二",
-        "reads": "43.6万",
+        "reads": "43.3万",
         "intro": "身处俗世职场江湖，心怀赤诚坚守底线。一路历经风雨历练，沉稳处事从容前行，在岁月磨砺中沉淀自我，踏稳每一步前行之路。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe412612c83b0a75fde5de3eb51de1812~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=vB5XCtgGm64rg5Qxg4ZANnP9ccQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe412612c83b0a75fde5de3eb51de1812~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=liuieJzjkhjkQLA04h%2FqxS6pbxs%3D",
         "url": "https://fanqienovel.com/page/7212512693792541734",
         "keywords": []
       },
       {
-        "title": "青梅暗恋我十年，还好我重生了",
-        "author": "夜雨i",
-        "reads": "41.8万",
-        "intro": "【恋爱日常】【多女主】 “您现在已经几乎拥有了一切，请问您还有什么遗憾吗？” 记者朝陈白问道。 “感觉很对不起我妈，以前很不懂事，总让她操心。” “爱情方面呢？” “没有。” 陈白斩钉截铁地说。 直到一朝重生，再次见到那张记忆里早已模糊的清冷面庞，那个小时候总说要嫁给自己的青梅；还有曾经为了照顾自己，不惜净身出户的富家大小姐。 他发现自己错了……错得离谱。 …… “陈白，和我绝交那几年……你有在想我吗？” 重生后的陈白垂眸，实话实说道：“有。” “那就好。” 青梅抿嘴一笑，小声道： “我还以为……只有我在偷偷地想你。” …… 高考的失利，虚度的青春，错过的爱情……这是一个弥补遗憾的故事。 原名：《青梅暗恋我十年，还好我重生了》",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2605bbe958a4568339e5afc61f95a1d2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=ezkLhKX2CnXveS5HjVTqTvT49vo%3D",
-        "url": "https://fanqienovel.com/page/7490373272979115070",
-        "keywords": [
-          "重生",
-          "暗恋"
-        ]
-      },
-      {
         "title": "穿书反派，把阴湿女主养成病娇了",
         "author": "二次元的猫",
-        "reads": "41.6万",
+        "reads": "42.1万",
         "intro": "【救赎】+【成长系病娇（轻度的不伤害男主)】+【傻白甜男主vs口嫌体正女主】+【单女主】+【穿书】 祁南穿到了一本名为《京枝归根》的女频书内。 原主是书中的一个反派龙套，因为经常欺负女主夏柠柒，却没想到她的真实身份其实是京城大小姐，最后落了个被抽筋剥皮扔去喂鱼的下场。 — 祁南不想重蹈原主覆辙，于是开始拼命提高夏柠柒的好感度，却没想到用力过猛，事情开始变的不对劲。 — 为了让夏柠柒按照剧情和男主走到一起。 祁南跪下来：“求你了姑奶奶，你去喜欢叶凡吧，他才是你的男主啊!” 却没想到被夏柠柒一把掐住了脖子，语气泛寒，“撩完老娘就想跑?谁给你的权利?” ..... 原书名：《不娶何撩，敢跑我挑断你脚筋》",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od79091090d050756ee48f5a96cbc8dbd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=37KjbcgGRSc7jSJsVZkrrwRNjso%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od79091090d050756ee48f5a96cbc8dbd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=HA%2B2pGMN4nJJsVfY9mq9ykDt1DE%3D",
         "url": "https://fanqienovel.com/page/7645556324868049945",
         "keywords": [
-          "反派",
-          "穿书"
+          "穿书",
+          "反派"
         ]
       },
       {
         "title": "天眼风水师",
         "author": "道之光",
-        "reads": "40.3万",
+        "reads": "41.5万",
         "intro": "【风水类型的小说】【涉及风水，道医，心理学，经济学，看头像，看手机号码】【干货知识】【用科学解释玄学】 师父匆匆教了我预测术，传给我几本书，还没来得及正式上山，就让我下山渡世……这儿上哪儿说理去？ 我在红尘中，渡世修行。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0a2b996f16f47236c6f3f0af6bd9ceb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=W9WJsYCgWFlqTBqTu6O%2B0MRFYNU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0a2b996f16f47236c6f3f0af6bd9ceb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=3vgGJ5mOVQYd%2FV4f1qVv1ZyiwGI%3D",
         "url": "https://fanqienovel.com/page/7326876174989134910",
         "keywords": [
           "玄学",
@@ -152,40 +147,43 @@
         ]
       },
       {
+        "title": "青梅暗恋我十年，还好我重生了",
+        "author": "夜雨i",
+        "reads": "41.4万",
+        "intro": "【恋爱日常】【多女主】 “您现在已经几乎拥有了一切，请问您还有什么遗憾吗？” 记者朝陈白问道。 “感觉很对不起我妈，以前很不懂事，总让她操心。” “爱情方面呢？” “没有。” 陈白斩钉截铁地说。 直到一朝重生，再次见到那张记忆里早已模糊的清冷面庞，那个小时候总说要嫁给自己的青梅；还有曾经为了照顾自己，不惜净身出户的富家大小姐。 他发现自己错了……错得离谱。 …… “陈白，和我绝交那几年……你有在想我吗？” 重生后的陈白垂眸，实话实说道：“有。” “那就好。” 青梅抿嘴一笑，小声道： “我还以为……只有我在偷偷地想你。” …… 高考的失利，虚度的青春，错过的爱情……这是一个弥补遗憾的故事。 原名：《青梅暗恋我十年，还好我重生了》",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2605bbe958a4568339e5afc61f95a1d2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=XT5f%2BLdsGJdl%2FjqcEiB5phoMx04%3D",
+        "url": "https://fanqienovel.com/page/7490373272979115070",
+        "keywords": [
+          "重生",
+          "暗恋"
+        ]
+      },
+      {
         "title": "我做老千的那些年",
         "author": "马小虎",
-        "reads": "40.2万",
+        "reads": "39.8万",
         "intro": "《老千》系列，同名短剧上线红果和番茄了，欢迎打卡观看！ 我是老千。 赌桌上，翻云覆雨的老千 但我想用我的经历，告诉你一个最朴素的道理，远离赌博。 因为，十赌九诈，十赌十输！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3c275ae2d432ab977e984b191910e056~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=m%2FSwHsb5IiaYV3soyfJ64Rn6GYw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3c275ae2d432ab977e984b191910e056~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=ZH1z9fhBKO0IGJWBsJpjWdz32dM%3D",
         "url": "https://fanqienovel.com/page/7020290000730197029",
         "keywords": []
       },
       {
         "title": "重生大一，先向她们坦白",
         "author": "九花淡奶",
-        "reads": "40万",
+        "reads": "38.8万",
         "intro": "上一世，张伟有过三段刻骨铭心的爱情，可是 ，三位挚爱先后因意外，疾病等情况离世。 重生回20年前的大一，张伟做的第一件事，就是找到三女，进行坦白。 “我重生了，来自二十年后，是你们未来的......”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o54c449a07d10eea44a5addbb0bcdab8d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=UIuXEmsOx%2BU5rJNNz%2FYX2NYbURE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o54c449a07d10eea44a5addbb0bcdab8d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=I9RuNGnqsEoB%2Bl0aJW2FoZEaMSs%3D",
         "url": "https://fanqienovel.com/page/7704534297964727321",
         "keywords": [
           "重生"
         ]
       },
       {
-        "title": "股市狂赚五亿，回县城当咸鱼",
-        "author": "牧郎蚂蜂",
-        "reads": "35.7万",
-        "intro": "股市暴富 + 县城躺平。 林晨阳在深市当了五年操盘手，滚出五个亿身家，然后跟老板签了“这辈子不碰股票”的协议，拎着一个背包回了青禾县。 他以为自己回来就能躺平——在县城正中间盘下一栋烂尾楼改酒店，让当律师的表姐替他出头，自己坐在顶层豪华套房喝茶就行。 可县城比股市还热闹。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8555c7b7df352119a82b294527e26cd7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=s7XFjH7nJAB4iICjecd02iZTT8M%3D",
-        "url": "https://fanqienovel.com/page/7666227647269047358",
-        "keywords": []
-      },
-      {
         "title": "都重生了，谁还装富二代啊",
         "author": "爱和美式",
-        "reads": "34.8万",
+        "reads": "35.1万",
         "intro": "【重生+校园+群像+生活流+误会流】 三十一岁那年，陆川死于一场车祸。 死前他还在想，自己那拼命扮演富二代的几年，到底算什么。 再睁眼，他回到了十八岁，一切开始之前。 这一世，他没再走进那些喧闹的酒局。 他买了一台很安静的车，一栋很安静的房子，然后开始学着过一种很安静的生活。 他以为这样就能摆脱过去的影子。 却没想到，当一个人真正开始认真生活时，他本身，就会成为别人眼中最耀眼的光。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0336208dafbebaf312726bd1bde94007~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=7S%2Fp9HDtxytLit5aeRket%2FqFdSw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0336208dafbebaf312726bd1bde94007~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=ltitj3P0t17VXQt3T7g8s8Ma%2BMg%3D",
         "url": "https://fanqienovel.com/page/7630067790849788953",
         "keywords": [
           "重生",
@@ -193,62 +191,71 @@
         ]
       },
       {
+        "title": "股市狂赚五亿，回县城当咸鱼",
+        "author": "牧郎蚂蜂",
+        "reads": "34.7万",
+        "intro": "股市暴富 + 县城躺平。 林晨阳在深市当了五年操盘手，滚出五个亿身家，然后跟老板签了“这辈子不碰股票”的协议，拎着一个背包回了青禾县。 他以为自己回来就能躺平——在县城正中间盘下一栋烂尾楼改酒店，让当律师的表姐替他出头，自己坐在顶层豪华套房喝茶就行。 可县城比股市还热闹。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8555c7b7df352119a82b294527e26cd7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=S8SKVpt2ZLzWokk3Qa9dQ2Imy2Y%3D",
+        "url": "https://fanqienovel.com/page/7666227647269047358",
+        "keywords": []
+      },
+      {
+        "title": "官场：她走后，我青云直上！",
+        "author": "幸运指",
+        "reads": "33.9万",
+        "intro": "陈景承二十多年来一直以为自己是普通人家出身，直到分手后，他才发现原来自己的出身并不普通！ 从基层开始，陈景承不断地追求进步，谱写属于自己的篇章，发出属于自己的声音！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o79bf42c27edf6bf8a1bfadd95b082979~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=lEKNAJCaGEVp7mlTZyNhcfVsL4M%3D",
+        "url": "https://fanqienovel.com/page/7628905846411365400",
+        "keywords": []
+      },
+      {
         "title": "命相实录",
         "author": "道爷慈悲",
-        "reads": "34万",
+        "reads": "33万",
         "intro": "*小说已改编漫剧—— 【江湖中有句话，光尖不腥，到老不中，光腥不尖，到老不沾，腥尖并用，气死神仙。风水、算命、道法修行你了解多少？ 本书会拆解一些江湖套路、小把戏，希望大家引以为戒，但也有一些小妙招，有缘人自悟】 考上大学后，我以为从此天高云阔，却不曾想毕业就意味着失业。 直到黄袍加身，成为外卖小哥的那一刻，我才知道读书并未成为我改变命运的阶梯。 当相恋四年的女友离我而去，工作亦看到不到前景和未来，鬼使神差的我，在路边算了一卦。 却没有想象到，命运的转变自此开始~~",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2717e845f04a51a1d03a1b35b7d5dec2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=Mb6rdVogoT1Bmw9XfJTN0SmemDI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2717e845f04a51a1d03a1b35b7d5dec2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=oKLuZgxZiEh0KqFsDiKNrnMuUHE%3D",
         "url": "https://fanqienovel.com/page/7571044867611036697",
         "keywords": [
           "风水"
         ]
       },
       {
-        "title": "官场：她走后，我青云直上！",
-        "author": "幸运指",
-        "reads": "34万",
-        "intro": "陈景承二十多年来一直以为自己是普通人家出身，直到分手后，他才发现原来自己的出身并不普通！ 从基层开始，陈景承不断地追求进步，谱写属于自己的篇章，发出属于自己的声音！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o79bf42c27edf6bf8a1bfadd95b082979~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=76W2FTsjot%2FoH%2BoyS8%2FWW9%2F6WnA%3D",
-        "url": "https://fanqienovel.com/page/7628905846411365400",
-        "keywords": []
-      },
-      {
         "title": "官场从秘书开始",
         "author": "老冰棍",
-        "reads": "32.1万",
+        "reads": "32.2万",
         "intro": "否极则泰，小往大来，胸怀赤子之心的张俊，机缘巧合之下，从中医研究所坐冷板凳开始，巧妙运用权术、官谋、世情，左右逢源，步步高升。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe9aae487a2cf63e5d5c11fcfee7a8399~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=TcxAD7jc4nfeYEK%2Ff%2FtVZi2NRuM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe9aae487a2cf63e5d5c11fcfee7a8399~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=TnANBjevK9%2BQlqinDx8IOFtvEZI%3D",
         "url": "https://fanqienovel.com/page/7341408148781026366",
         "keywords": []
       },
       {
         "title": "卧底，代死去的黑老大照顾大嫂",
         "author": "我飞扬",
-        "reads": "31.1万",
+        "reads": "31.2万",
         "intro": "【黑道+卧底+腹黑+杀伐果断+绝不圣母+多女主】 黑社会老大突然溺亡，长相相似的卧底警员假扮黑社会老大进入他的生活，占着老大的别墅，花着老大的钞票，照顾着大嫂，号令众多小弟不断开拓进取，在如履薄冰的卧底路上不断勇攀高峰……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4bb929236026b414d044da84dee2e654~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=IJTtspUB3q6P2nzRUqVnoCWv48A%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4bb929236026b414d044da84dee2e654~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=%2FmHrpBjWCDJYjLP7Q3JPgZTbEK8%3D",
         "url": "https://fanqienovel.com/page/7576861317248601150",
         "keywords": []
       },
       {
         "title": "穿书后，我把女主养成病娇了？",
         "author": "谁家少年白衣",
-        "reads": "30.7万",
+        "reads": "30.1万",
         "intro": "【双向救赎】+【微病娇】+【清冷反差】+【高甜日常】 江寻穿进了自己写的那本狗血小说里。 成了一个被人当枪使了全程，到最后都不知道自己怎么得罪了女主的倒霉炮灰。 原著结局：他会被逆袭归来的女主彻底清算，最后落得一个无比悲凉的下场。 为了避开悲剧，江寻开始拼命在女主裴知意面前刷好感度。 可他一个写了三年狗血文的底层写手，没谈过恋爱，哪懂什么正常的相处方式？ 结果好感度是刷上去了，但事情开始往一个他完全没写过的方向跑偏了。 裴知意看他的眼神，越来越不对劲。 “江寻，当初可是你把我写成这样的，你不会……想跑吧？” “既然招惹了我，那就要负责一辈子哦。” “你不会拒绝我的，对吧？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4530e157f731ab850ce66409ff867e0e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=6%2BIfKkUSV8S%2FftGnYp7kwhtqz0w%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4530e157f731ab850ce66409ff867e0e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=YmbjG8wYsV8ab0sZBu6ZKgkHXDY%3D",
         "url": "https://fanqienovel.com/page/7686803251261344830",
         "keywords": [
-          "穿书",
           "炮灰",
+          "穿书",
           "逆袭"
         ]
       },
       {
         "title": "穿书后，我把女主养成病娇了",
         "author": "狂打胰岛素",
-        "reads": "29.5万",
+        "reads": "29.3万",
         "intro": "【单女主+病娇+救赎+偷拍+跟踪监视+过肺+设局】 崔舜穿书了。 穿成嚣张跋扈的纨绔子弟。 最大的特点就是恶。 还有作死。 欺负女主，打骂女主，羞辱女主。 最后，他的下场是被龙傲天男主套麻袋丢海里喂鱼。 为了避免“剧情杀”，崔舜决定从今天开始，对女主好，赚取她的好感度。 然后赶紧把这个烫手山芋扔掉。 计划进展的很顺利，就是女主有点不对劲。 …… 后来，在崔舜走投无路露宿街头之时，一辆车停在自己面前。 车上下来一个衣着华贵的女人。 “你好像没地方去了。” 易若曦望着崔舜的眼中藏着极致的病态爱恋，她露出计谋得逞的微笑： “要不要去我那里？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ee48105dcffaaab7ba642eb8f4af71d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=HWm4lw0DfZdjQY6FPqUJdjm%2FyOk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ee48105dcffaaab7ba642eb8f4af71d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=8M%2B7VGVXwY5Em1lpDP76BaUyvNw%3D",
         "url": "https://fanqienovel.com/page/7487619780287941656",
         "keywords": [
           "穿书"
@@ -257,9 +264,9 @@
       {
         "title": "学姐别怕，我来保护你",
         "author": "隔胳呜呜",
-        "reads": "27.9万",
+        "reads": "27.7万",
         "intro": "【《心跳引擎2：纯白情书》已出版】 [日常轻松]➕[单女主]➕[无系统]➕［不重生］➕[小甜文] 洛野高中暗恋了三年的女孩，甚至考上了跟女孩一样的大学，两人约定好考上一个大学就在一起，可女孩竟然反悔了。 悲痛之下，洛野化身恋爱小说作者，没想到大学还没开学，他写的小说冲上了平台榜首，他竟然火了…… 上大学后，洛野原以为自己再也不会谈恋爱，却偶然相识了高冷学姐。 洛野决定，要偷偷跟学姐谈恋爱，然后惊艳所有人。 等他和高冷学姐手拉手出现在学校里的时候，全校都震惊了。 高冷校花苏白粥的身边竟然出现了男人？ 这时，暗恋三年的女孩却发现自己心里是有他的，于是再次展开了对洛野的追求。 “抱歉，小学弟已经是我的人了。”苏白粥强势的说道。 …… “后来呢？洛野先生，您跟知名漫画家苏白粥是怎么相爱的呢？” 听到此话，洛野摸了摸脑袋，看着那个绝美的身影，轻声笑道:“她偷偷把我的书给漫画改编了……”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/37a5df2d49a9cd490a7e9788fc738166~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=MCdhEmCS03NLRopXL8weM9HG9Kw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/37a5df2d49a9cd490a7e9788fc738166~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=UI8XBG9Q0%2B%2FdWMAax6FIr4vLqOo%3D",
         "url": "https://fanqienovel.com/page/7207072067127086118",
         "keywords": [
           "重生",
@@ -272,7 +279,7 @@
         "author": "吟诗作贼",
         "reads": "26.6万",
         "intro": "（纯手搓，无AI） 杨鹏撞了大运——死了！ 然后没死成，却又查出了可以领盒饭的病。 麻绳专挑细处断，厄运专找苦命人。 就在他以为这辈子就这样草草收尾的时候， 那张他死后在梦里捡到的破黄纸却让生活变得像是开了挂。 以前是被女人左右，现在左右都是女人。 曾经的小青梅风韵犹存，在一场酒后却乱了方寸。 后来的女警花好事成双，一次次巧合后赔个精光。 一桩桩，一件件，都在讲述着一个中登的不老传奇。 闷骚的人生不需要解释！ 浓缩之后只有四个字：牛而逼之！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od14a4a48d4bc1134d201a878d6c0f910~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=Rz2McXnJqcof2aRUtt0aCN9%2BZCI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od14a4a48d4bc1134d201a878d6c0f910~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=XfnLjYfGW0EGhoLQlOcAy%2Br3XJ0%3D",
         "url": "https://fanqienovel.com/page/7695768098426588222",
         "keywords": []
       },
@@ -281,25 +288,16 @@
         "author": "玉溪燃指尖",
         "reads": "26.4万",
         "intro": "原书名《北城枭雄》又名《东北黑道往事》。 都说江湖是人情世故， 但你见过真正的江湖么？ 江湖险，人心更险，春冰薄，人性更薄。 江湖不过一盘棋，进入局中，身不由己。 我用我的亲身经历告诉你， 什么叫做真正的江湖！ 注：本故事纯属“虚构！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8e7be0090d965b466106803e84ea058b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=hOwCbMCwe4gBudJbt8jDAf4u%2FU8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8e7be0090d965b466106803e84ea058b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=uv5ofuY0wQFmx0nBEIqElv6Qt7o%3D",
         "url": "https://fanqienovel.com/page/7249276468415433784",
-        "keywords": []
-      },
-      {
-        "title": "退伍归来，我的身份被妹妹曝光了",
-        "author": "我本沉默本飞扬",
-        "reads": "25.9万",
-        "intro": "放榜日， 林清清的名字，却没有出现在录取名单上！ 得罪权贵， 保送名额被当地富豪的千金女儿顶替， 退伍归来的哥哥林战， 决定为妹妹讨回公道！ 军魂绝对不能被权贵玷污！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obf94ab262249cfb9dda366039837c489~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=k1wHjBzQik4vEAUZdTaMI7thCnA%3D",
-        "url": "https://fanqienovel.com/page/7525744464577432601",
         "keywords": []
       },
       {
         "title": "重活一世，谁还要追她啊？",
         "author": "退役勇者",
-        "reads": "25.9万",
+        "reads": "26.4万",
         "intro": "【重生校园】+【追夫】+【平淡日常文】 百万字老作者新书，质量有保障！ 一场车祸，让陈健基发现了与自己陪伴十年的妻子林清雪留下的日记，也撕开了这场婚姻里所有的粉饰。 一向性子冷淡，说话简短的林清雪，竟然会在日记里写满了对自己的厌恶、愤恨，但对另一个男人写下的文字却又隐忍又温柔。 就连车祸，也是因为参加了竹马的婚礼后导致的心乱失神。 好在上天给了陈健基重活一世的机会。 这一世，他一定会离林清雪远远的。 可原本高冷的林清雪见到陈健基用曾经对自己的方式，去对另一个女孩时，却渐渐觉得不适，不舒服。 直到她回想起上一世发生的事情后，整个人瞬间失控，在无人看到的角落间，她跪在陈健基的面前，红着眼嘶哑地开口。 “求你，不要扔下我。” ...... （简介无力 ，请看正文）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd3f010296921527feb133f52a69d207~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=zgqEhWzSMw05ztz6e5B4TXHvHzo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd3f010296921527feb133f52a69d207~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=qHbnQ9ys0s3MUW3z%2BmjHZMEyMwI%3D",
         "url": "https://fanqienovel.com/page/7641179330722139161",
         "keywords": [
           "重生",
@@ -307,20 +305,29 @@
         ]
       },
       {
+        "title": "退伍归来，我的身份被妹妹曝光了",
+        "author": "我本沉默本飞扬",
+        "reads": "26.2万",
+        "intro": "放榜日， 林清清的名字，却没有出现在录取名单上！ 得罪权贵， 保送名额被当地富豪的千金女儿顶替， 退伍归来的哥哥林战， 决定为妹妹讨回公道！ 军魂绝对不能被权贵玷污！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obf94ab262249cfb9dda366039837c489~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=F%2F%2B3Wq1KTCA1Wb5jKJRtc6PrYQw%3D",
+        "url": "https://fanqienovel.com/page/7525744464577432601",
+        "keywords": []
+      },
+      {
         "title": "官路之谁与争锋",
         "author": "卷帘西风666",
-        "reads": "25.6万",
+        "reads": "25.5万",
         "intro": "官路很窄，窄到你想爬上去，就只能踩着别人的肩膀，官路也很宽，宽到能装得进人间烟火和百姓疾苦，在这条路上，有波诡云谲，有风云变幻，有杀伐决断，更有爱恨情仇......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9cc74835f04cc4e85e24bc6823c22830~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=mh8tSiqkjKtEte57cuNrhXWG4pc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9cc74835f04cc4e85e24bc6823c22830~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=9MolOBJ49nwYWwKxDUOc4loHViA%3D",
         "url": "https://fanqienovel.com/page/7213728821562838049",
         "keywords": []
       },
       {
         "title": "只赚钱不谈情，职业舔狗我最行！",
         "author": "长叹一声",
-        "reads": "24.4万",
+        "reads": "24.1万",
         "intro": "(魅魔+追夫+轻松搞笑＋校园日常＋无系统＋不重生＋甜虐) 好赌的爸，酗酒的妈，生病的妹妹和破碎的他。 陆星为了赚钱，在提供脑力劳动和提供体力劳动之间，选择了提供情绪价值。 ...... 人尽皆知，陆星是清冷校花魏青鱼的卑微追求者，他爱魏青鱼到骨子里，对魏青鱼无微不至！ 魏青鱼本人也这么认为。 可她不知道，陆星还同时是其他好几个人的卑微追求者！ 等赚够了钱，陆星打算走人，快乐人生。 那些人却后悔了！ ...... 多年后。 看到陆星功成名就，众人纷纷请教经验。 “大家都是卑微小丑，凭什么你应有尽有呢？” 陆星微微一笑。 【我比你们高贵，我来这里是赚钱的！】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc37af697961e5c4e6c57afc2551cf60f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=TAYAQMUez13Hrkv%2BocTWU9j5kMk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc37af697961e5c4e6c57afc2551cf60f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=fmRB7Hh6pVNzsYa5XHMG7DnXUaQ%3D",
         "url": "https://fanqienovel.com/page/7366503170765245502",
         "keywords": [
           "重生",
@@ -329,20 +336,29 @@
         ]
       },
       {
+        "title": "官途：一条短信改变命运",
+        "author": "红尘太累",
+        "reads": "23.1万",
+        "intro": "一条分手短信，悄然改写了一位年轻干部的仕途坐标。 官场之上，进退之间，既有人心算计，也有权谋博弈。 李安平站在人生的岔路口，稳稳地迈出了第一步……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5edb6e73a66be2e4d6f17a1716796072~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=UoVeqFbKCkH8XGNbxaIiCCh5ZcQ%3D",
+        "url": "https://fanqienovel.com/page/7611826046119185433",
+        "keywords": []
+      },
+      {
         "title": "龙头至尊",
         "author": "简单的鱼",
-        "reads": "23.8万",
+        "reads": "23.1万",
         "intro": "爱了三年的校花被人害死！ 什么都没做过的陈学文却被人指认入狱！ 老实巴交的父母在申冤路上双双惨死！ 活了十九年，循规蹈矩，遵纪守法的陈学文，终于看清了这个世界的真面目。 “杀人放火金腰带，修桥补路无尸骸！” “别人能杀人放火，我陈学文为何不可？” “别人能草芥人命，我陈学文为何不可？” “别人能高高在上，我陈学文为何不可？” “我既然选择走这条路，那我就要比坏人更坏，比恶人更恶！” “我不要一人之下，我只要万人之上！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o96873b9379ca7bd850aa148489d73d09~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=yrQJy%2FW6oAleXV7QFg5%2BlvEeNNM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o96873b9379ca7bd850aa148489d73d09~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=MqaeHYCiZSSqdmqlE5k6kTtM9VQ%3D",
         "url": "https://fanqienovel.com/page/7309751717405395978",
         "keywords": []
       },
       {
         "title": "睡了姐姐闺蜜，她竟是我大学教授",
         "author": "祈诗安雪",
-        "reads": "23.1万",
+        "reads": "22.4万",
         "intro": "[都市日常+校园+教授+单女主+姐弟恋+甜文撒糖] 许望的天塌了！他遇到一个喝醉酒的女人，带去酒店照顾一夜，转头发现她竟是自家的姐姐的闺蜜，还是他的大学教授！ 温渝也懵了，她和闺蜜的弟弟睡了一夜，对方还是她的学生。 …… 温渝，冷艳御姐系教授，上课端着高冷架子装不熟，下课逮着许望偷偷瞪，被勾掌心撩拨瞬间炸毛，当众喊她姐姐能羞得耳根通红。 她越躲，许望越缠！课堂上有意撩拨，私下里各种借口贴贴，把柄握在手里，冷御教授还想跑？ 许望：姐弟恋我谈定了，这朵高岭之花，迟早是我老婆！ …… 几年后温教授挺着孕肚申请休产假，全校炸锅： “卧槽！许望把温教授娶回家了？！” “同校四年，我们单身狗，你直接抱走女神教授？！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/38eb0ac582a4f91149fbcc77ed7a2896~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=roct9OTkjfk0%2FfObK2BcrgRH1Gs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/38eb0ac582a4f91149fbcc77ed7a2896~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=53S9fkNLgYjvDQYERLHTAnQ2QwE%3D",
         "url": "https://fanqienovel.com/page/7605079869315107864",
         "keywords": [
           "校园",
@@ -350,23 +366,15 @@
         ]
       },
       {
-        "title": "官途：一条短信改变命运",
-        "author": "红尘太累",
-        "reads": "22.7万",
-        "intro": "一条分手短信，悄然改写了一位年轻干部的仕途坐标。 官场之上，进退之间，既有人心算计，也有权谋博弈。 李安平站在人生的岔路口，稳稳地迈出了第一步……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5edb6e73a66be2e4d6f17a1716796072~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=3BpPL8N%2BZ6mXLTZ0O9KseEh6SqA%3D",
-        "url": "https://fanqienovel.com/page/7611826046119185433",
-        "keywords": []
-      },
-      {
-        "title": "穿越黄毛，女主们把我当白月光了",
-        "author": "云上第一人",
-        "reads": "22.3万",
-        "intro": "林晨从酒店醒来，边上有着一个美丽的不像话的女生。 好消息，林晨穿越到了一个名为《恋爱心跳》的恋爱游戏内了。 坏消息，不是男主，是无论哪一条女主时间线都得死的黄毛反派。 原主是游戏里的黄毛富二代反派，因为欺负女主夏听晚，却没有想到对方的真实身份是京城的大小姐，最后落得个混凝土灌嘴沉入海底的结果。 林晨不想落得如此凄惨的下场，于是他直接不玩了，跑路了，直接远离男主跟女主们，去当个潇洒的富二代。 然而在此之前，他得让夏听晚别恨自己了，于是大把撒钱，治疗好她病重的爷爷，猛猛刷好感度。 看过剧情的林晨晓得女主出了车祸，当即推开女主，来了个失忆脱身。 在新的城市里林晨剃光头上的黄毛，看着镜子中的自己。 “以前没得选，我现在想做个好人。” 然而夏听晚却找上门了掐住了林晨的脖子 “林晨，你骗的我好惨啊，撩完我就装失忆玩失踪，你该死啊！” 而原以为是自己挚友的网友见面。 “兄弟，你怎么是个女的啊，还是女主？” “男主呢，男主呢，救一下啊。” 男主：“我的好兄弟，这是你的桃花债，别把血溅我身上了。” 林晨：“这都是你的女朋友啊！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocda40ba5505238d51f7415fc9ad1909c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=vM5YBH%2B5Aa9vJJddcmMCB%2B6%2BT60%3D",
-        "url": "https://fanqienovel.com/page/7669392301726125081",
+        "title": "酒店走错房，她竟是我大学老师",
+        "author": "暴君不暴君",
+        "reads": "21.8万",
+        "intro": "校园恋爱喜剧➕单女主➕姐弟➕反差➕男主马甲 大一开学前一晚，林烨没关酒店房门，结果一个陌生姐姐走错房间，来到了他的房间里，就这样和那个陌生姐姐共度了一夜。 第二天醒来后，那个陌生姐姐丢下一万块，让他永远不要出现在她面前，林烨倒也没多想，只当是毕业季的一场意外。 直到开学第一课。 讲台上站着的苏晚柠，清冷禁欲，是全系公认的冰山教授，连点名都不带半分温度。 但这都不是最重要的，最重要的是苏晚柠正是那晚的陌生姐姐！ 更离谱的是，新生宿舍爆满，他被临时安排进教师宿舍，开门正对她的房门。 所有人都以为苏教授永远生人勿近。 没人知道，她会对着对门的男生弯眼笑，会抢他带的热宵夜，会在熬夜改论文时，跟他碎碎念吐槽。 后来有人笑他一个食堂打工的穷学生，也敢惦记苏教授。 林烨没辩解。 直到他爸随手捐了栋实验楼，他妈拎着高定礼盒来送生活费。 全校才炸了：这哪是穷学生，这是藏得最深的豪门太子！ 再后来，苏晚柠摸着他左臂的旧疤，红了眼眶。 原来十三年前，那个拼尽全力挡在她身前，自己念想了多年的的小男孩，此刻就在身边。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o21c9fe92364d4b67c2d90e1cf17a903d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=T1DBnEJnJplJiTB1c14eatT7g98%3D",
+        "url": "https://fanqienovel.com/page/7680179128426826814",
         "keywords": [
-          "反派"
+          "豪门",
+          "校园"
         ]
       }
     ]
@@ -375,32 +383,39 @@
     {
       "name": "都市日常",
       "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          "酒店走错房，她竟是我大学老师"
+        ],
+        "dropped_books": [
+          {
+            "title": "穿越黄毛，女主们把我当白月光了",
+            "intro": "林晨从酒店醒来，边上有着一个美丽的不像话的女生。 好消息，林晨穿越到了一个名为《恋爱心跳》的恋爱游戏内了。 坏消息，不是男主，是无论哪一条女主时间线都得死的黄毛反派。 原主是游戏里的黄毛富二代反派，因"
+          }
+        ],
         "top_risers": [
           {
+            "title": "官途：一条短信改变命运",
+            "change": "+2"
+          },
+          {
+            "title": "穿书反派，把阴湿女主养成病娇了",
+            "change": "+1"
+          },
+          {
             "title": "天眼风水师",
-            "change": "+2"
-          },
-          {
-            "title": "退伍归来，我的身份被妹妹曝光了",
-            "change": "+2"
-          },
-          {
-            "title": "都重生了，谁还装富二代啊",
             "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "重生大一，先向她们坦白",
+            "title": "青梅暗恋我十年，还好我重生了",
             "change": "-2"
           },
           {
-            "title": "官路之谁与争锋",
-            "change": "-2"
+            "title": "股市狂赚五亿，回县城当咸鱼",
+            "change": "-1"
           },
           {
             "title": "命相实录",
@@ -409,36 +424,36 @@
         ],
         "reads_growth": [
           {
-            "title": "卧底，代死去的黑老大照顾大嫂",
-            "growth": "+7000"
+            "title": "天眼风水师",
+            "growth": "+1.2万"
           },
           {
-            "title": "退伍归来，我的身份被妹妹曝光了",
-            "growth": "+7000"
+            "title": "穿书反派，把阴湿女主养成病娇了",
+            "growth": "+5000"
           },
           {
-            "title": "公考逆袭：从面试开始一路攀登",
-            "growth": "+4000"
+            "title": "重活一世，谁还要追她啊？",
+            "growth": "+5000"
           }
         ],
-        "summary": "《天眼风水师》排名上升+2位；《卧底，代死去的黑老大照顾大嫂》阅读量+7000。"
+        "summary": "新增1本上榜；1本掉出（《穿越黄毛，女主们把我当白月光了》）；《官途：一条短信改变命运》排名上升+2位；《天眼风水师》阅读量+1.2万。"
       },
       "books": [
         {
           "title": "公安局长之扫黑风暴",
           "author": "南至",
-          "reads": "77.4万",
+          "reads": "76.7万",
           "intro": "高山县三任县长皆离奇惨死，身为转业军人的林英临危受命，成为高山县新一任公安局长，是成为黑恶势力的保护伞，还是执政为民，还地方一片净土？一幕幕大戏就此拉开，且看一位女公安局长如何在暗无天日的高山县掀起一场史无前例的扫黑风暴…… （本故事纯属虚构，如有雷同，纯属巧合）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9f64cfee28dfd70f0d988d6ac0edd999~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=Kq1ALr%2BXFZJVVVO0kqSFz0WgBpY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9f64cfee28dfd70f0d988d6ac0edd999~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=V6wJcvO00JeeoCefK4%2Bm65wlLVc%3D",
           "url": "https://fanqienovel.com/page/7646327973087300670",
           "keywords": []
         },
         {
           "title": "公考逆袭：从面试开始一路攀登",
           "author": "元明小阳",
-          "reads": "73.4万",
+          "reads": "73.6万",
           "intro": "人情似纸张张薄，世事如棋局局新，李修远从基层开始做起，带着一颗想要追求进步的心，一步一个脚印，步步登高！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/18712da583cf3f95b76697cac7980c90~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=3T7g1Du7LbIYRkQHjJYKc5MSMkc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/18712da583cf3f95b76697cac7980c90~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=mBD5kpp5YG%2Fer1Da6p5Y22QJNcE%3D",
           "url": "https://fanqienovel.com/page/7501902210347830334",
           "keywords": [
             "逆袭"
@@ -447,9 +462,9 @@
         {
           "title": "开局停职？我转投纪委调查组",
           "author": "江门二爷",
-          "reads": "59.3万",
+          "reads": "58.6万",
           "intro": "领导被查，女友劈腿；小人排挤，被迫停职。 杨东开局迎来至暗时刻，却万万想不到，人生轨迹竟然因为一通电话而改变。 为救领导，借调纪委调查组，却又意外的引出一场惊天风暴。 对此杨东表示，不慌，我先抽颗烟冷静一下！ （不种马，无系统，单女主，正经官文，只为博诸君一笑）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/31efd2153499a33cae8fe6039c290dd8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=0%2BbFOUsKgpjmYAyKE4UbDGvhF7w%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/31efd2153499a33cae8fe6039c290dd8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=WpQKPXjm8hirbqXD7nRTd8%2F9y3U%3D",
           "url": "https://fanqienovel.com/page/7259957689197792297",
           "keywords": [
             "系统"
@@ -458,18 +473,18 @@
         {
           "title": "放弃顶级选调，你说想要去乡镇？",
           "author": "我饿饿饿饿饿了",
-          "reads": "54.8万",
+          "reads": "54.6万",
           "intro": "[评分刚出，懂得都懂。100%纯手搓！200万字正在连载同类型作品保障！] 重回2005 前世，苏鸣按部就班通过学校推荐，忙忙碌碌一生，临退休前才混了个五级干部待遇。 谁说单位越大进步越快的？！ 这一世，苏鸣准备亲自击碎这个传言。 只可惜，很多时候往往事与愿违……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o16ef8fe673948eee0d5053ada1ce6647~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=q1InISD5rcF9l1lw60MmWYniRbw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o16ef8fe673948eee0d5053ada1ce6647~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=2PZOLaIkWiECQQGk%2FOuuPSKOuHY%3D",
           "url": "https://fanqienovel.com/page/7670623561408597016",
           "keywords": []
         },
         {
           "title": "开局公司出事，我升职加薪",
           "author": "砚秋与墨清",
-          "reads": "47.5万",
+          "reads": "44.6万",
           "intro": "背靠大树，原本安安稳稳过日子的马子轩因为一通电话而改变，有人落马，有人升迁，而他的前途，也才刚刚开始。 出道既巅峰的神仙姐姐此刻虽饱受争议，但依旧妥妥的顶流。 原本没有交集的两人一时冲动选择结婚，先婚后爱，两人彼此的依靠，过起了没羞没臊的小日子。 （不种马，无系统，单女主，正经职场文，只为博诸君一笑）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1d4b63289e4a163f9c6d47b7c4f48fb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=zE0mKWyTjmbIWFe4MsFselbPGso%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1d4b63289e4a163f9c6d47b7c4f48fb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=FMpa85AByGrg4lttiahYbuGlUB0%3D",
           "url": "https://fanqienovel.com/page/7693095249815538750",
           "keywords": [
             "系统",
@@ -479,42 +494,30 @@
         {
           "title": "宦海官途",
           "author": "风流小二",
-          "reads": "43.6万",
+          "reads": "43.3万",
           "intro": "身处俗世职场江湖，心怀赤诚坚守底线。一路历经风雨历练，沉稳处事从容前行，在岁月磨砺中沉淀自我，踏稳每一步前行之路。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe412612c83b0a75fde5de3eb51de1812~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=vB5XCtgGm64rg5Qxg4ZANnP9ccQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe412612c83b0a75fde5de3eb51de1812~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=liuieJzjkhjkQLA04h%2FqxS6pbxs%3D",
           "url": "https://fanqienovel.com/page/7212512693792541734",
           "keywords": []
         },
         {
-          "title": "青梅暗恋我十年，还好我重生了",
-          "author": "夜雨i",
-          "reads": "41.8万",
-          "intro": "【恋爱日常】【多女主】 “您现在已经几乎拥有了一切，请问您还有什么遗憾吗？” 记者朝陈白问道。 “感觉很对不起我妈，以前很不懂事，总让她操心。” “爱情方面呢？” “没有。” 陈白斩钉截铁地说。 直到一朝重生，再次见到那张记忆里早已模糊的清冷面庞，那个小时候总说要嫁给自己的青梅；还有曾经为了照顾自己，不惜净身出户的富家大小姐。 他发现自己错了……错得离谱。 …… “陈白，和我绝交那几年……你有在想我吗？” 重生后的陈白垂眸，实话实说道：“有。” “那就好。” 青梅抿嘴一笑，小声道： “我还以为……只有我在偷偷地想你。” …… 高考的失利，虚度的青春，错过的爱情……这是一个弥补遗憾的故事。 原名：《青梅暗恋我十年，还好我重生了》",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2605bbe958a4568339e5afc61f95a1d2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=ezkLhKX2CnXveS5HjVTqTvT49vo%3D",
-          "url": "https://fanqienovel.com/page/7490373272979115070",
-          "keywords": [
-            "重生",
-            "暗恋"
-          ]
-        },
-        {
           "title": "穿书反派，把阴湿女主养成病娇了",
           "author": "二次元的猫",
-          "reads": "41.6万",
+          "reads": "42.1万",
           "intro": "【救赎】+【成长系病娇（轻度的不伤害男主)】+【傻白甜男主vs口嫌体正女主】+【单女主】+【穿书】 祁南穿到了一本名为《京枝归根》的女频书内。 原主是书中的一个反派龙套，因为经常欺负女主夏柠柒，却没想到她的真实身份其实是京城大小姐，最后落了个被抽筋剥皮扔去喂鱼的下场。 — 祁南不想重蹈原主覆辙，于是开始拼命提高夏柠柒的好感度，却没想到用力过猛，事情开始变的不对劲。 — 为了让夏柠柒按照剧情和男主走到一起。 祁南跪下来：“求你了姑奶奶，你去喜欢叶凡吧，他才是你的男主啊!” 却没想到被夏柠柒一把掐住了脖子，语气泛寒，“撩完老娘就想跑?谁给你的权利?” ..... 原书名：《不娶何撩，敢跑我挑断你脚筋》",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od79091090d050756ee48f5a96cbc8dbd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=37KjbcgGRSc7jSJsVZkrrwRNjso%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od79091090d050756ee48f5a96cbc8dbd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=HA%2B2pGMN4nJJsVfY9mq9ykDt1DE%3D",
           "url": "https://fanqienovel.com/page/7645556324868049945",
           "keywords": [
-            "反派",
-            "穿书"
+            "穿书",
+            "反派"
           ]
         },
         {
           "title": "天眼风水师",
           "author": "道之光",
-          "reads": "40.3万",
+          "reads": "41.5万",
           "intro": "【风水类型的小说】【涉及风水，道医，心理学，经济学，看头像，看手机号码】【干货知识】【用科学解释玄学】 师父匆匆教了我预测术，传给我几本书，还没来得及正式上山，就让我下山渡世……这儿上哪儿说理去？ 我在红尘中，渡世修行。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0a2b996f16f47236c6f3f0af6bd9ceb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=W9WJsYCgWFlqTBqTu6O%2B0MRFYNU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0a2b996f16f47236c6f3f0af6bd9ceb4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=3vgGJ5mOVQYd%2FV4f1qVv1ZyiwGI%3D",
           "url": "https://fanqienovel.com/page/7326876174989134910",
           "keywords": [
             "玄学",
@@ -522,40 +525,43 @@
           ]
         },
         {
+          "title": "青梅暗恋我十年，还好我重生了",
+          "author": "夜雨i",
+          "reads": "41.4万",
+          "intro": "【恋爱日常】【多女主】 “您现在已经几乎拥有了一切，请问您还有什么遗憾吗？” 记者朝陈白问道。 “感觉很对不起我妈，以前很不懂事，总让她操心。” “爱情方面呢？” “没有。” 陈白斩钉截铁地说。 直到一朝重生，再次见到那张记忆里早已模糊的清冷面庞，那个小时候总说要嫁给自己的青梅；还有曾经为了照顾自己，不惜净身出户的富家大小姐。 他发现自己错了……错得离谱。 …… “陈白，和我绝交那几年……你有在想我吗？” 重生后的陈白垂眸，实话实说道：“有。” “那就好。” 青梅抿嘴一笑，小声道： “我还以为……只有我在偷偷地想你。” …… 高考的失利，虚度的青春，错过的爱情……这是一个弥补遗憾的故事。 原名：《青梅暗恋我十年，还好我重生了》",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2605bbe958a4568339e5afc61f95a1d2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=XT5f%2BLdsGJdl%2FjqcEiB5phoMx04%3D",
+          "url": "https://fanqienovel.com/page/7490373272979115070",
+          "keywords": [
+            "重生",
+            "暗恋"
+          ]
+        },
+        {
           "title": "我做老千的那些年",
           "author": "马小虎",
-          "reads": "40.2万",
+          "reads": "39.8万",
           "intro": "《老千》系列，同名短剧上线红果和番茄了，欢迎打卡观看！ 我是老千。 赌桌上，翻云覆雨的老千 但我想用我的经历，告诉你一个最朴素的道理，远离赌博。 因为，十赌九诈，十赌十输！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3c275ae2d432ab977e984b191910e056~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691423&x-signature=m%2FSwHsb5IiaYV3soyfJ64Rn6GYw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3c275ae2d432ab977e984b191910e056~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776532&x-signature=ZH1z9fhBKO0IGJWBsJpjWdz32dM%3D",
           "url": "https://fanqienovel.com/page/7020290000730197029",
           "keywords": []
         },
         {
           "title": "重生大一，先向她们坦白",
           "author": "九花淡奶",
-          "reads": "40万",
+          "reads": "38.8万",
           "intro": "上一世，张伟有过三段刻骨铭心的爱情，可是 ，三位挚爱先后因意外，疾病等情况离世。 重生回20年前的大一，张伟做的第一件事，就是找到三女，进行坦白。 “我重生了，来自二十年后，是你们未来的......”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o54c449a07d10eea44a5addbb0bcdab8d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=UIuXEmsOx%2BU5rJNNz%2FYX2NYbURE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o54c449a07d10eea44a5addbb0bcdab8d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=I9RuNGnqsEoB%2Bl0aJW2FoZEaMSs%3D",
           "url": "https://fanqienovel.com/page/7704534297964727321",
           "keywords": [
             "重生"
           ]
         },
         {
-          "title": "股市狂赚五亿，回县城当咸鱼",
-          "author": "牧郎蚂蜂",
-          "reads": "35.7万",
-          "intro": "股市暴富 + 县城躺平。 林晨阳在深市当了五年操盘手，滚出五个亿身家，然后跟老板签了“这辈子不碰股票”的协议，拎着一个背包回了青禾县。 他以为自己回来就能躺平——在县城正中间盘下一栋烂尾楼改酒店，让当律师的表姐替他出头，自己坐在顶层豪华套房喝茶就行。 可县城比股市还热闹。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8555c7b7df352119a82b294527e26cd7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=s7XFjH7nJAB4iICjecd02iZTT8M%3D",
-          "url": "https://fanqienovel.com/page/7666227647269047358",
-          "keywords": []
-        },
-        {
           "title": "都重生了，谁还装富二代啊",
           "author": "爱和美式",
-          "reads": "34.8万",
+          "reads": "35.1万",
           "intro": "【重生+校园+群像+生活流+误会流】 三十一岁那年，陆川死于一场车祸。 死前他还在想，自己那拼命扮演富二代的几年，到底算什么。 再睁眼，他回到了十八岁，一切开始之前。 这一世，他没再走进那些喧闹的酒局。 他买了一台很安静的车，一栋很安静的房子，然后开始学着过一种很安静的生活。 他以为这样就能摆脱过去的影子。 却没想到，当一个人真正开始认真生活时，他本身，就会成为别人眼中最耀眼的光。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0336208dafbebaf312726bd1bde94007~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=7S%2Fp9HDtxytLit5aeRket%2FqFdSw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0336208dafbebaf312726bd1bde94007~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=ltitj3P0t17VXQt3T7g8s8Ma%2BMg%3D",
           "url": "https://fanqienovel.com/page/7630067790849788953",
           "keywords": [
             "重生",
@@ -563,62 +569,71 @@
           ]
         },
         {
+          "title": "股市狂赚五亿，回县城当咸鱼",
+          "author": "牧郎蚂蜂",
+          "reads": "34.7万",
+          "intro": "股市暴富 + 县城躺平。 林晨阳在深市当了五年操盘手，滚出五个亿身家，然后跟老板签了“这辈子不碰股票”的协议，拎着一个背包回了青禾县。 他以为自己回来就能躺平——在县城正中间盘下一栋烂尾楼改酒店，让当律师的表姐替他出头，自己坐在顶层豪华套房喝茶就行。 可县城比股市还热闹。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8555c7b7df352119a82b294527e26cd7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=S8SKVpt2ZLzWokk3Qa9dQ2Imy2Y%3D",
+          "url": "https://fanqienovel.com/page/7666227647269047358",
+          "keywords": []
+        },
+        {
+          "title": "官场：她走后，我青云直上！",
+          "author": "幸运指",
+          "reads": "33.9万",
+          "intro": "陈景承二十多年来一直以为自己是普通人家出身，直到分手后，他才发现原来自己的出身并不普通！ 从基层开始，陈景承不断地追求进步，谱写属于自己的篇章，发出属于自己的声音！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o79bf42c27edf6bf8a1bfadd95b082979~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=lEKNAJCaGEVp7mlTZyNhcfVsL4M%3D",
+          "url": "https://fanqienovel.com/page/7628905846411365400",
+          "keywords": []
+        },
+        {
           "title": "命相实录",
           "author": "道爷慈悲",
-          "reads": "34万",
+          "reads": "33万",
           "intro": "*小说已改编漫剧—— 【江湖中有句话，光尖不腥，到老不中，光腥不尖，到老不沾，腥尖并用，气死神仙。风水、算命、道法修行你了解多少？ 本书会拆解一些江湖套路、小把戏，希望大家引以为戒，但也有一些小妙招，有缘人自悟】 考上大学后，我以为从此天高云阔，却不曾想毕业就意味着失业。 直到黄袍加身，成为外卖小哥的那一刻，我才知道读书并未成为我改变命运的阶梯。 当相恋四年的女友离我而去，工作亦看到不到前景和未来，鬼使神差的我，在路边算了一卦。 却没有想象到，命运的转变自此开始~~",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2717e845f04a51a1d03a1b35b7d5dec2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=Mb6rdVogoT1Bmw9XfJTN0SmemDI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2717e845f04a51a1d03a1b35b7d5dec2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=oKLuZgxZiEh0KqFsDiKNrnMuUHE%3D",
           "url": "https://fanqienovel.com/page/7571044867611036697",
           "keywords": [
             "风水"
           ]
         },
         {
-          "title": "官场：她走后，我青云直上！",
-          "author": "幸运指",
-          "reads": "34万",
-          "intro": "陈景承二十多年来一直以为自己是普通人家出身，直到分手后，他才发现原来自己的出身并不普通！ 从基层开始，陈景承不断地追求进步，谱写属于自己的篇章，发出属于自己的声音！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o79bf42c27edf6bf8a1bfadd95b082979~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=76W2FTsjot%2FoH%2BoyS8%2FWW9%2F6WnA%3D",
-          "url": "https://fanqienovel.com/page/7628905846411365400",
-          "keywords": []
-        },
-        {
           "title": "官场从秘书开始",
           "author": "老冰棍",
-          "reads": "32.1万",
+          "reads": "32.2万",
           "intro": "否极则泰，小往大来，胸怀赤子之心的张俊，机缘巧合之下，从中医研究所坐冷板凳开始，巧妙运用权术、官谋、世情，左右逢源，步步高升。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe9aae487a2cf63e5d5c11fcfee7a8399~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=TcxAD7jc4nfeYEK%2Ff%2FtVZi2NRuM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe9aae487a2cf63e5d5c11fcfee7a8399~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=TnANBjevK9%2BQlqinDx8IOFtvEZI%3D",
           "url": "https://fanqienovel.com/page/7341408148781026366",
           "keywords": []
         },
         {
           "title": "卧底，代死去的黑老大照顾大嫂",
           "author": "我飞扬",
-          "reads": "31.1万",
+          "reads": "31.2万",
           "intro": "【黑道+卧底+腹黑+杀伐果断+绝不圣母+多女主】 黑社会老大突然溺亡，长相相似的卧底警员假扮黑社会老大进入他的生活，占着老大的别墅，花着老大的钞票，照顾着大嫂，号令众多小弟不断开拓进取，在如履薄冰的卧底路上不断勇攀高峰……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4bb929236026b414d044da84dee2e654~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=IJTtspUB3q6P2nzRUqVnoCWv48A%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4bb929236026b414d044da84dee2e654~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=%2FmHrpBjWCDJYjLP7Q3JPgZTbEK8%3D",
           "url": "https://fanqienovel.com/page/7576861317248601150",
           "keywords": []
         },
         {
           "title": "穿书后，我把女主养成病娇了？",
           "author": "谁家少年白衣",
-          "reads": "30.7万",
+          "reads": "30.1万",
           "intro": "【双向救赎】+【微病娇】+【清冷反差】+【高甜日常】 江寻穿进了自己写的那本狗血小说里。 成了一个被人当枪使了全程，到最后都不知道自己怎么得罪了女主的倒霉炮灰。 原著结局：他会被逆袭归来的女主彻底清算，最后落得一个无比悲凉的下场。 为了避开悲剧，江寻开始拼命在女主裴知意面前刷好感度。 可他一个写了三年狗血文的底层写手，没谈过恋爱，哪懂什么正常的相处方式？ 结果好感度是刷上去了，但事情开始往一个他完全没写过的方向跑偏了。 裴知意看他的眼神，越来越不对劲。 “江寻，当初可是你把我写成这样的，你不会……想跑吧？” “既然招惹了我，那就要负责一辈子哦。” “你不会拒绝我的，对吧？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4530e157f731ab850ce66409ff867e0e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=6%2BIfKkUSV8S%2FftGnYp7kwhtqz0w%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4530e157f731ab850ce66409ff867e0e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=YmbjG8wYsV8ab0sZBu6ZKgkHXDY%3D",
           "url": "https://fanqienovel.com/page/7686803251261344830",
           "keywords": [
-            "穿书",
             "炮灰",
+            "穿书",
             "逆袭"
           ]
         },
         {
           "title": "穿书后，我把女主养成病娇了",
           "author": "狂打胰岛素",
-          "reads": "29.5万",
+          "reads": "29.3万",
           "intro": "【单女主+病娇+救赎+偷拍+跟踪监视+过肺+设局】 崔舜穿书了。 穿成嚣张跋扈的纨绔子弟。 最大的特点就是恶。 还有作死。 欺负女主，打骂女主，羞辱女主。 最后，他的下场是被龙傲天男主套麻袋丢海里喂鱼。 为了避免“剧情杀”，崔舜决定从今天开始，对女主好，赚取她的好感度。 然后赶紧把这个烫手山芋扔掉。 计划进展的很顺利，就是女主有点不对劲。 …… 后来，在崔舜走投无路露宿街头之时，一辆车停在自己面前。 车上下来一个衣着华贵的女人。 “你好像没地方去了。” 易若曦望着崔舜的眼中藏着极致的病态爱恋，她露出计谋得逞的微笑： “要不要去我那里？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ee48105dcffaaab7ba642eb8f4af71d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=HWm4lw0DfZdjQY6FPqUJdjm%2FyOk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ee48105dcffaaab7ba642eb8f4af71d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=8M%2B7VGVXwY5Em1lpDP76BaUyvNw%3D",
           "url": "https://fanqienovel.com/page/7487619780287941656",
           "keywords": [
             "穿书"
@@ -627,9 +642,9 @@
         {
           "title": "学姐别怕，我来保护你",
           "author": "隔胳呜呜",
-          "reads": "27.9万",
+          "reads": "27.7万",
           "intro": "【《心跳引擎2：纯白情书》已出版】 [日常轻松]➕[单女主]➕[无系统]➕［不重生］➕[小甜文] 洛野高中暗恋了三年的女孩，甚至考上了跟女孩一样的大学，两人约定好考上一个大学就在一起，可女孩竟然反悔了。 悲痛之下，洛野化身恋爱小说作者，没想到大学还没开学，他写的小说冲上了平台榜首，他竟然火了…… 上大学后，洛野原以为自己再也不会谈恋爱，却偶然相识了高冷学姐。 洛野决定，要偷偷跟学姐谈恋爱，然后惊艳所有人。 等他和高冷学姐手拉手出现在学校里的时候，全校都震惊了。 高冷校花苏白粥的身边竟然出现了男人？ 这时，暗恋三年的女孩却发现自己心里是有他的，于是再次展开了对洛野的追求。 “抱歉，小学弟已经是我的人了。”苏白粥强势的说道。 …… “后来呢？洛野先生，您跟知名漫画家苏白粥是怎么相爱的呢？” 听到此话，洛野摸了摸脑袋，看着那个绝美的身影，轻声笑道:“她偷偷把我的书给漫画改编了……”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/37a5df2d49a9cd490a7e9788fc738166~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691427&x-signature=MCdhEmCS03NLRopXL8weM9HG9Kw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/37a5df2d49a9cd490a7e9788fc738166~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776535&x-signature=UI8XBG9Q0%2B%2FdWMAax6FIr4vLqOo%3D",
           "url": "https://fanqienovel.com/page/7207072067127086118",
           "keywords": [
             "重生",
@@ -642,7 +657,7 @@
           "author": "吟诗作贼",
           "reads": "26.6万",
           "intro": "（纯手搓，无AI） 杨鹏撞了大运——死了！ 然后没死成，却又查出了可以领盒饭的病。 麻绳专挑细处断，厄运专找苦命人。 就在他以为这辈子就这样草草收尾的时候， 那张他死后在梦里捡到的破黄纸却让生活变得像是开了挂。 以前是被女人左右，现在左右都是女人。 曾经的小青梅风韵犹存，在一场酒后却乱了方寸。 后来的女警花好事成双，一次次巧合后赔个精光。 一桩桩，一件件，都在讲述着一个中登的不老传奇。 闷骚的人生不需要解释！ 浓缩之后只有四个字：牛而逼之！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od14a4a48d4bc1134d201a878d6c0f910~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=Rz2McXnJqcof2aRUtt0aCN9%2BZCI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od14a4a48d4bc1134d201a878d6c0f910~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=XfnLjYfGW0EGhoLQlOcAy%2Br3XJ0%3D",
           "url": "https://fanqienovel.com/page/7695768098426588222",
           "keywords": []
         },
@@ -651,25 +666,16 @@
           "author": "玉溪燃指尖",
           "reads": "26.4万",
           "intro": "原书名《北城枭雄》又名《东北黑道往事》。 都说江湖是人情世故， 但你见过真正的江湖么？ 江湖险，人心更险，春冰薄，人性更薄。 江湖不过一盘棋，进入局中，身不由己。 我用我的亲身经历告诉你， 什么叫做真正的江湖！ 注：本故事纯属“虚构！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8e7be0090d965b466106803e84ea058b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=hOwCbMCwe4gBudJbt8jDAf4u%2FU8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8e7be0090d965b466106803e84ea058b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=uv5ofuY0wQFmx0nBEIqElv6Qt7o%3D",
           "url": "https://fanqienovel.com/page/7249276468415433784",
-          "keywords": []
-        },
-        {
-          "title": "退伍归来，我的身份被妹妹曝光了",
-          "author": "我本沉默本飞扬",
-          "reads": "25.9万",
-          "intro": "放榜日， 林清清的名字，却没有出现在录取名单上！ 得罪权贵， 保送名额被当地富豪的千金女儿顶替， 退伍归来的哥哥林战， 决定为妹妹讨回公道！ 军魂绝对不能被权贵玷污！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obf94ab262249cfb9dda366039837c489~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=k1wHjBzQik4vEAUZdTaMI7thCnA%3D",
-          "url": "https://fanqienovel.com/page/7525744464577432601",
           "keywords": []
         },
         {
           "title": "重活一世，谁还要追她啊？",
           "author": "退役勇者",
-          "reads": "25.9万",
+          "reads": "26.4万",
           "intro": "【重生校园】+【追夫】+【平淡日常文】 百万字老作者新书，质量有保障！ 一场车祸，让陈健基发现了与自己陪伴十年的妻子林清雪留下的日记，也撕开了这场婚姻里所有的粉饰。 一向性子冷淡，说话简短的林清雪，竟然会在日记里写满了对自己的厌恶、愤恨，但对另一个男人写下的文字却又隐忍又温柔。 就连车祸，也是因为参加了竹马的婚礼后导致的心乱失神。 好在上天给了陈健基重活一世的机会。 这一世，他一定会离林清雪远远的。 可原本高冷的林清雪见到陈健基用曾经对自己的方式，去对另一个女孩时，却渐渐觉得不适，不舒服。 直到她回想起上一世发生的事情后，整个人瞬间失控，在无人看到的角落间，她跪在陈健基的面前，红着眼嘶哑地开口。 “求你，不要扔下我。” ...... （简介无力 ，请看正文）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd3f010296921527feb133f52a69d207~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=zgqEhWzSMw05ztz6e5B4TXHvHzo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocd3f010296921527feb133f52a69d207~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=qHbnQ9ys0s3MUW3z%2BmjHZMEyMwI%3D",
           "url": "https://fanqienovel.com/page/7641179330722139161",
           "keywords": [
             "重生",
@@ -677,20 +683,29 @@
           ]
         },
         {
+          "title": "退伍归来，我的身份被妹妹曝光了",
+          "author": "我本沉默本飞扬",
+          "reads": "26.2万",
+          "intro": "放榜日， 林清清的名字，却没有出现在录取名单上！ 得罪权贵， 保送名额被当地富豪的千金女儿顶替， 退伍归来的哥哥林战， 决定为妹妹讨回公道！ 军魂绝对不能被权贵玷污！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obf94ab262249cfb9dda366039837c489~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=F%2F%2B3Wq1KTCA1Wb5jKJRtc6PrYQw%3D",
+          "url": "https://fanqienovel.com/page/7525744464577432601",
+          "keywords": []
+        },
+        {
           "title": "官路之谁与争锋",
           "author": "卷帘西风666",
-          "reads": "25.6万",
+          "reads": "25.5万",
           "intro": "官路很窄，窄到你想爬上去，就只能踩着别人的肩膀，官路也很宽，宽到能装得进人间烟火和百姓疾苦，在这条路上，有波诡云谲，有风云变幻，有杀伐决断，更有爱恨情仇......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9cc74835f04cc4e85e24bc6823c22830~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=mh8tSiqkjKtEte57cuNrhXWG4pc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9cc74835f04cc4e85e24bc6823c22830~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=9MolOBJ49nwYWwKxDUOc4loHViA%3D",
           "url": "https://fanqienovel.com/page/7213728821562838049",
           "keywords": []
         },
         {
           "title": "只赚钱不谈情，职业舔狗我最行！",
           "author": "长叹一声",
-          "reads": "24.4万",
+          "reads": "24.1万",
           "intro": "(魅魔+追夫+轻松搞笑＋校园日常＋无系统＋不重生＋甜虐) 好赌的爸，酗酒的妈，生病的妹妹和破碎的他。 陆星为了赚钱，在提供脑力劳动和提供体力劳动之间，选择了提供情绪价值。 ...... 人尽皆知，陆星是清冷校花魏青鱼的卑微追求者，他爱魏青鱼到骨子里，对魏青鱼无微不至！ 魏青鱼本人也这么认为。 可她不知道，陆星还同时是其他好几个人的卑微追求者！ 等赚够了钱，陆星打算走人，快乐人生。 那些人却后悔了！ ...... 多年后。 看到陆星功成名就，众人纷纷请教经验。 “大家都是卑微小丑，凭什么你应有尽有呢？” 陆星微微一笑。 【我比你们高贵，我来这里是赚钱的！】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc37af697961e5c4e6c57afc2551cf60f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=TAYAQMUez13Hrkv%2BocTWU9j5kMk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc37af697961e5c4e6c57afc2551cf60f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=fmRB7Hh6pVNzsYa5XHMG7DnXUaQ%3D",
           "url": "https://fanqienovel.com/page/7366503170765245502",
           "keywords": [
             "重生",
@@ -699,20 +714,29 @@
           ]
         },
         {
+          "title": "官途：一条短信改变命运",
+          "author": "红尘太累",
+          "reads": "23.1万",
+          "intro": "一条分手短信，悄然改写了一位年轻干部的仕途坐标。 官场之上，进退之间，既有人心算计，也有权谋博弈。 李安平站在人生的岔路口，稳稳地迈出了第一步……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5edb6e73a66be2e4d6f17a1716796072~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=UoVeqFbKCkH8XGNbxaIiCCh5ZcQ%3D",
+          "url": "https://fanqienovel.com/page/7611826046119185433",
+          "keywords": []
+        },
+        {
           "title": "龙头至尊",
           "author": "简单的鱼",
-          "reads": "23.8万",
+          "reads": "23.1万",
           "intro": "爱了三年的校花被人害死！ 什么都没做过的陈学文却被人指认入狱！ 老实巴交的父母在申冤路上双双惨死！ 活了十九年，循规蹈矩，遵纪守法的陈学文，终于看清了这个世界的真面目。 “杀人放火金腰带，修桥补路无尸骸！” “别人能杀人放火，我陈学文为何不可？” “别人能草芥人命，我陈学文为何不可？” “别人能高高在上，我陈学文为何不可？” “我既然选择走这条路，那我就要比坏人更坏，比恶人更恶！” “我不要一人之下，我只要万人之上！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o96873b9379ca7bd850aa148489d73d09~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=yrQJy%2FW6oAleXV7QFg5%2BlvEeNNM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o96873b9379ca7bd850aa148489d73d09~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=MqaeHYCiZSSqdmqlE5k6kTtM9VQ%3D",
           "url": "https://fanqienovel.com/page/7309751717405395978",
           "keywords": []
         },
         {
           "title": "睡了姐姐闺蜜，她竟是我大学教授",
           "author": "祈诗安雪",
-          "reads": "23.1万",
+          "reads": "22.4万",
           "intro": "[都市日常+校园+教授+单女主+姐弟恋+甜文撒糖] 许望的天塌了！他遇到一个喝醉酒的女人，带去酒店照顾一夜，转头发现她竟是自家的姐姐的闺蜜，还是他的大学教授！ 温渝也懵了，她和闺蜜的弟弟睡了一夜，对方还是她的学生。 …… 温渝，冷艳御姐系教授，上课端着高冷架子装不熟，下课逮着许望偷偷瞪，被勾掌心撩拨瞬间炸毛，当众喊她姐姐能羞得耳根通红。 她越躲，许望越缠！课堂上有意撩拨，私下里各种借口贴贴，把柄握在手里，冷御教授还想跑？ 许望：姐弟恋我谈定了，这朵高岭之花，迟早是我老婆！ …… 几年后温教授挺着孕肚申请休产假，全校炸锅： “卧槽！许望把温教授娶回家了？！” “同校四年，我们单身狗，你直接抱走女神教授？！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/38eb0ac582a4f91149fbcc77ed7a2896~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=roct9OTkjfk0%2FfObK2BcrgRH1Gs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/38eb0ac582a4f91149fbcc77ed7a2896~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=53S9fkNLgYjvDQYERLHTAnQ2QwE%3D",
           "url": "https://fanqienovel.com/page/7605079869315107864",
           "keywords": [
             "校园",
@@ -720,23 +744,15 @@
           ]
         },
         {
-          "title": "官途：一条短信改变命运",
-          "author": "红尘太累",
-          "reads": "22.7万",
-          "intro": "一条分手短信，悄然改写了一位年轻干部的仕途坐标。 官场之上，进退之间，既有人心算计，也有权谋博弈。 李安平站在人生的岔路口，稳稳地迈出了第一步……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5edb6e73a66be2e4d6f17a1716796072~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=3BpPL8N%2BZ6mXLTZ0O9KseEh6SqA%3D",
-          "url": "https://fanqienovel.com/page/7611826046119185433",
-          "keywords": []
-        },
-        {
-          "title": "穿越黄毛，女主们把我当白月光了",
-          "author": "云上第一人",
-          "reads": "22.3万",
-          "intro": "林晨从酒店醒来，边上有着一个美丽的不像话的女生。 好消息，林晨穿越到了一个名为《恋爱心跳》的恋爱游戏内了。 坏消息，不是男主，是无论哪一条女主时间线都得死的黄毛反派。 原主是游戏里的黄毛富二代反派，因为欺负女主夏听晚，却没有想到对方的真实身份是京城的大小姐，最后落得个混凝土灌嘴沉入海底的结果。 林晨不想落得如此凄惨的下场，于是他直接不玩了，跑路了，直接远离男主跟女主们，去当个潇洒的富二代。 然而在此之前，他得让夏听晚别恨自己了，于是大把撒钱，治疗好她病重的爷爷，猛猛刷好感度。 看过剧情的林晨晓得女主出了车祸，当即推开女主，来了个失忆脱身。 在新的城市里林晨剃光头上的黄毛，看着镜子中的自己。 “以前没得选，我现在想做个好人。” 然而夏听晚却找上门了掐住了林晨的脖子 “林晨，你骗的我好惨啊，撩完我就装失忆玩失踪，你该死啊！” 而原以为是自己挚友的网友见面。 “兄弟，你怎么是个女的啊，还是女主？” “男主呢，男主呢，救一下啊。” 男主：“我的好兄弟，这是你的桃花债，别把血溅我身上了。” 林晨：“这都是你的女朋友啊！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ocda40ba5505238d51f7415fc9ad1909c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798691431&x-signature=vM5YBH%2B5Aa9vJJddcmMCB%2B6%2BT60%3D",
-          "url": "https://fanqienovel.com/page/7669392301726125081",
+          "title": "酒店走错房，她竟是我大学老师",
+          "author": "暴君不暴君",
+          "reads": "21.8万",
+          "intro": "校园恋爱喜剧➕单女主➕姐弟➕反差➕男主马甲 大一开学前一晚，林烨没关酒店房门，结果一个陌生姐姐走错房间，来到了他的房间里，就这样和那个陌生姐姐共度了一夜。 第二天醒来后，那个陌生姐姐丢下一万块，让他永远不要出现在她面前，林烨倒也没多想，只当是毕业季的一场意外。 直到开学第一课。 讲台上站着的苏晚柠，清冷禁欲，是全系公认的冰山教授，连点名都不带半分温度。 但这都不是最重要的，最重要的是苏晚柠正是那晚的陌生姐姐！ 更离谱的是，新生宿舍爆满，他被临时安排进教师宿舍，开门正对她的房门。 所有人都以为苏教授永远生人勿近。 没人知道，她会对着对门的男生弯眼笑，会抢他带的热宵夜，会在熬夜改论文时，跟他碎碎念吐槽。 后来有人笑他一个食堂打工的穷学生，也敢惦记苏教授。 林烨没辩解。 直到他爸随手捐了栋实验楼，他妈拎着高定礼盒来送生活费。 全校才炸了：这哪是穷学生，这是藏得最深的豪门太子！ 再后来，苏晚柠摸着他左臂的旧疤，红了眼眶。 原来十三年前，那个拼尽全力挡在她身前，自己念想了多年的的小男孩，此刻就在身边。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o21c9fe92364d4b67c2d90e1cf17a903d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798776540&x-signature=T1DBnEJnJplJiTB1c14eatT7g98%3D",
+          "url": "https://fanqienovel.com/page/7680179128426826814",
           "keywords": [
-            "反派"
+            "豪门",
+            "校园"
           ]
         }
       ]
